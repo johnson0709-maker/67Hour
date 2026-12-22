@@ -55,11 +55,14 @@ const usable=q=>!q.void&&!q.fig;
 const right=(q,p)=>q.any?p.length===1&&q.ans.includes(p[0]):p.length===q.ans.length&&p.every(x=>q.ans.includes(x));
 const isMulti=q=>q.ans.length>1&&!q.any;
 const find=async k=>{const [a,b]=k.split("/");return subject(a)?(await chapter(a,b)).all.find(q=>q.key===k):null};
-async function chapter(sid,cid){
-  const k=sid+"/"+cid;if(cache[k])return cache[k];
+/* 同一章只抓一次；warm 讓同一科的檔案同時下載，不要一個等一個 */
+const chapter=(sid,cid)=>{const k=sid+"/"+cid;return cache[k]||=load(sid,cid).catch(e=>{delete cache[k];throw e})};
+const warm=(s,l=chapters(s))=>Promise.all(l.filter(c=>c.ready).map(c=>chapter(s.id,c.id)));
+async function load(sid,cid){
+  const k=sid+"/"+cid;
   const c=subject(sid)?.chapters.find(c=>c.id===cid),d="data/"+sid+"/";let notes="",qs=[],figs=[],flow=null;
   /* 各科的「一階國考題」和國考區共用同一批題目，紀錄也共用 */
-  if(c?.nat){const all=[],hit=q=>(!c.tags||q.tags.some(t=>c.tags.includes(t)))&&(!c.not||!q.tags.some(t=>c.not.includes(t)));for(const n of subject("nat-1").chapters)if(n.ready)all.push(...(await chapter("nat-1",n.id)).all.filter(q=>q.b===sid&&hit(q)));return cache[k]={notes:"",all,qs:all.filter(usable),figs:[],cards:[]}}
+  if(c?.nat){const all=[],hit=q=>(!c.tags||q.tags.some(t=>c.tags.includes(t)))&&(!c.not||!q.tags.some(t=>c.not.includes(t)));for(const n of await warm(subject("nat-1")))all.push(...n.all.filter(q=>q.b===sid&&hit(q)));return {notes:"",all,qs:all.filter(usable),figs:[],cards:[]}}
   if(c?.ready){
     if(c.notes!==false)notes=await get(d+cid+".notes.txt");qs=await get(d+cid+".questions.json",1);if(c.flow)flow=await get(d+cid+".flow.json",1);
     for(const f of c.figures||[]){const j=await get(d+f+".figure.json",1);j.id=f;if(j.image.endsWith(".svg"))j.svg=await get(d+j.image);else j.image=d+j.image;figs.push(j)}
@@ -67,7 +70,7 @@ async function chapter(sid,cid){
   const own=packed(sid,cid).filter(p=>p.notes);if(own.length)notes=own.map(p=>p.notes).join("\n\n---\n\n");
   for(const p of packed(sid,cid)){qs=qs.concat(p.questions||[]);figs=figs.concat(p.figures||[])}
   qs=qs.map(q=>({options:[],...q,key:k+"/"+q.id,ans:[].concat(q.answer??[])}));
-  return cache[k]={notes,flow,all:qs,qs:qs.filter(usable),figs,cards:cards(k,notes)};
+  return {notes,flow,all:qs,qs:qs.filter(usable),figs,cards:cards(k,notes)};
 }
 const allReady=()=>IX.subjects.flatMap(s=>chapters(s).filter(c=>c.ready&&!c.nat).map(c=>({s,c})));
 const due=()=>Object.keys(S.cards).filter(k=>S.cards[k].due<=today());
@@ -224,7 +227,7 @@ function figure(f,done){
 
 /* 實力表 */
 const MIN=20;
-const questions=async s=>{const r=[];for(const c of chapters(s))if(c.ready)r.push(...(await chapter(s.id,c.id)).qs);return r};
+const questions=async s=>{await warm(s);const r=[];for(const c of chapters(s))if(c.ready)r.push(...(await chapter(s.id,c.id)).qs);return r};
 function score(qs){const h=qs.map(q=>S.q[q.key]).filter(Boolean),sum=k=>h.reduce((n,x)=>n+x[k],0);
   return {total:qs.length,done:h.length,first:h.length?Math.round(sum("f")/h.length*100):null,now:qs.length?Math.round(sum("l")/qs.length*100):null}}
 const level=x=>!x.done?["","未測"]:x.done<MIN?["","題數不足"]:x.first>=80?["g","穩固"]:x.first>=60?["y","尚可"]:["r","待補"];
@@ -336,7 +339,7 @@ function topics(qs){
   const l=Object.values(t);l.forEach(x=>x.score=(x.past+.5)*(1-(x.good+1)/(x.done+2)));
   return l.sort((a,b)=>(a.k==="綜合")-(b.k==="綜合")||b.score-a.score);
 }
-async function bank(sid,part="all"){const s=subject(sid),qs=[],cs=[];for(const c of inPart(s,chapters(s),part))if(c.ready){const d=await chapter(sid,c.id);qs.push(...d.qs);cs.push(...d.cards)}return{s,qs,cs}}
+async function bank(sid,part="all"){const s=subject(sid),qs=[],cs=[];await warm(s,inPart(s,chapters(s),part));for(const c of inPart(s,chapters(s),part))if(c.ready){const d=await chapter(sid,c.id);qs.push(...d.qs);cs.push(...d.cards)}return{s,qs,cs}}
 /* 每個主題輪流抽，避免整組都考同一塊；考古優先 */
 function spread(qs,n){
   const g={};shuffle(qs).sort((a,b)=>isPast(b)-isPast(a)||(b.rep?.length||0)-(a.rep?.length||0)).forEach(q=>(g[q.tags?.[0]||"其他"]||=[]).push(q));
@@ -454,8 +457,8 @@ async function practice(sid,only){
 const NATN={1:{anat:31,embryo:5,histo:10,physio:27,biochem:27},2:{micro:28,para:7,ph:15,pharm:25,path:25}};
 const MED={1:"醫學（一）",2:"醫學（二）"};
 async function startExam(o){S.ex={ans:{},flag:{},at:0,start:Date.now(),...o};save();if(location.hash==="#/exam/run")route();else location.hash="#/exam/run"}
-async function natPaper(id){const w=+id.slice(-1),l=[];for(const c of Object.keys(NATN[w]))l.push(...(await chapter("nat-1",c)).all.filter(q=>q.id.startsWith(id+"-")));l.sort((a,b)=>a.num-b.num);return startExam({title:`${id.slice(0,-2)} 國考 ${MED[w]}`,keys:l.map(q=>q.key),min:120})}
-async function natMix(w){const l=[];for(const [c,n] of Object.entries(NATN[w]))l.push(...spread((await chapter("nat-1",c)).qs,n));return startExam({title:"國考隨機卷 "+MED[w],keys:l.map(q=>q.key),min:120})}
+async function natPaper(id){await warm(subject("nat-1"));const w=+id.slice(-1),l=[];for(const c of Object.keys(NATN[w]))l.push(...(await chapter("nat-1",c)).all.filter(q=>q.id.startsWith(id+"-")));l.sort((a,b)=>a.num-b.num);return startExam({title:`${id.slice(0,-2)} 國考 ${MED[w]}`,keys:l.map(q=>q.key),min:120})}
+async function natMix(w){await warm(subject("nat-1"));const l=[];for(const [c,n] of Object.entries(NATN[w]))l.push(...spread((await chapter("nat-1",c)).qs,n));return startExam({title:"國考隨機卷 "+MED[w],keys:l.map(q=>q.key),min:120})}
 async function mockPaper(sid,m){
   const {qs}=await bank(sid),used=new Set(qs.filter(q=>isMulti(q)||q.accept).map(q=>q.key)),keys=[],pts=[];
   for(const x of m.sections){const [a]=[x.chapters||[]],p=qs.filter(q=>!used.has(q.key)&&(!a.length||a.some(c=>c==="nat"?isNat(q):q.key.startsWith(sid+"/"+c+"/")))&&(!x.tags||(q.tags||[]).some(t=>x.tags.includes(t))));for(const q of spread(p,x.n)){used.add(q.key);keys.push(q.key);pts.push(x.points/x.n)}}
@@ -519,7 +522,7 @@ const V={
         el("p",{class:"mut"},"流程：摸底 → 必背 → 弱點 → 模擬。考古題優先，答錯的會一直回來，直到你補對兩次。")];
     }
     const t=S.term||IX.now,list=IX.subjects.filter(s=>s.term===t),n=due().length;let next=null,rows=[];
-    for(const s of list){const cs=chapters(s);let done=0,ready=0;for(const c of cs)if(c.ready&&!c.nat&&c.notes!==false){ready++;const k=s.id+"/"+c.id,d=await chapter(s.id,c.id),st=stepsOf(d),miss=st.find(([id])=>!S.step[k]?.[id]);if(miss){next||={s,c,k,d,miss}}else done++}const nat=cs.some(c=>c.nat)||s.id==="nat-1";rows.push([s,cs.length,ready,done,nat])}
+    await Promise.all(list.map(s=>warm(s,chapters(s).filter(c=>!c.nat&&c.notes!==false))));for(const s of list){const cs=chapters(s);let done=0,ready=0;for(const c of cs)if(c.ready&&!c.nat&&c.notes!==false){ready++;const k=s.id+"/"+c.id,d=await chapter(s.id,c.id),st=stepsOf(d),miss=st.find(([id])=>!S.step[k]?.[id]);if(miss){next||={s,c,k,d,miss}}else done++}const nat=cs.some(c=>c.nat)||s.id==="nat-1";rows.push([s,cs.length,ready,done,nat])}
     const old=Object.keys(S.q).length>=30&&Date.now()-(S.saved||0)>14*DAY;
     return [hello(),el("h1",{},"今天讀什麼"),
       el("section",{class:"todo"},
@@ -542,7 +545,7 @@ const V={
     out.push(el("p",{class:"mut"},any?"只統計這個網站收錄的考古題，收得越多越準。":"還沒有考古題。"),any?null:el("a",{class:"btn",href:"#/data"},"匯入教材包"));return out;
   },
   async subject(s){
-    const rows=[];for(const c of inPart(s,chapters(s)))rows.push([`#/${s.id}/${c.id}`,c.title,c.ready?(await chapter(s.id,c.id)).qs:[],c.ready]);
+    const rows=[];await warm(s,inPart(s,chapters(s)));for(const c of inPart(s,chapters(s)))rows.push([`#/${s.id}/${c.id}`,c.title,c.ready?(await chapter(s.id,c.id)).qs:[],c.ready]);
     const all=rows.flatMap(r=>r[2]),calm=S.mode==="calm",path=[],cs=inPart(s,chapters(s));
     if(calm){
       const info=[];for(const c of cs){const d=c.ready?await chapter(s.id,c.id):null;info.push({c,d,n:d?d.qs.length:-1,now:d?score(d.qs).now??101:102})}
@@ -635,7 +638,7 @@ const V={
     /* 英文用單字、中文用相鄰兩字切詞，英文可容許少量拼錯 */
     const tok=t=>(t.toLowerCase().match(/[a-z0-9β-]+|[\u4e00-\u9fff]+/g)||[]).flatMap(w=>/[\u4e00-\u9fff]/.test(w)&&w.length>1?Array.from({length:w.length-1},(_,i)=>w.slice(i,i+2)):[w]);
     const ms=new MiniSearch({fields:["t"],storeFields:["t","u","c"],tokenize:tok,processTerm:x=>x}),docs=[];
-    for(const {s,c} of allReady()){const d=await chapter(s.id,c.id),u=`#/${s.id}/${c.id}`;
+    await Promise.all(allReady().map(({s,c})=>chapter(s.id,c.id)));for(const {s,c} of allReady()){const d=await chapter(s.id,c.id),u=`#/${s.id}/${c.id}`;
       d.notes.split("\n").filter(l=>/[\w\u4e00-\u9fff]/.test(l)).forEach(l=>docs.push({t:l.replace(/==|[*#>|]/g," ").replace(/\s+/g," ").trim(),u,c:c.title}));
       d.qs.forEach(q=>docs.push({t:q.stem+" "+(q.zh?q.zh+" ":"")+q.options.join(" "),u:u+"/quiz",c:"選擇題"}))}
     ms.addAll(docs.map((d,id)=>({id,...d})));
