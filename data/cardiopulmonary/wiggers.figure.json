@@ -1,0 +1,97 @@
+{
+ "title": "心動週期圖（Wiggers diagram）",
+ "image": "wiggers.svg",
+ "note": "自製示意圖，曲線與時間經過簡化。心率 75 次／分。",
+ "labels": [
+  {
+   "id": "w1",
+   "x": 14.72,
+   "y": 3.44,
+   "text": "心房收縮 atrial systole"
+  },
+  {
+   "id": "w2",
+   "x": 22.99,
+   "y": 3.44,
+   "text": "等容收縮 isovolumetric contraction"
+  },
+  {
+   "id": "w3",
+   "x": 31.8,
+   "y": 3.44,
+   "text": "快速射血 rapid ejection"
+  },
+  {
+   "id": "w4",
+   "x": 45.58,
+   "y": 3.44,
+   "text": "減慢射血 reduced ejection"
+  },
+  {
+   "id": "w5",
+   "x": 57.7,
+   "y": 3.44,
+   "text": "等容舒張 isovolumetric relaxation"
+  },
+  {
+   "id": "w6",
+   "x": 68.72,
+   "y": 3.44,
+   "text": "快速充盈 rapid filling"
+  },
+  {
+   "id": "w7",
+   "x": 86.35,
+   "y": 3.44,
+   "text": "減慢充盈 reduced filling"
+  },
+  {
+   "id": "w8",
+   "x": 60.12,
+   "y": 34.02,
+   "text": "左心室壓力 LV pressure"
+  },
+  {
+   "id": "w9",
+   "x": 79.74,
+   "y": 17.37,
+   "text": "主動脈壓力 aortic pressure"
+  },
+  {
+   "id": "w10",
+   "x": 44.47,
+   "y": 43.31,
+   "text": "左心房壓力 LA pressure"
+  },
+  {
+   "id": "w11",
+   "x": 58.36,
+   "y": 13.84,
+   "text": "重搏切跡 dicrotic notch"
+  },
+  {
+   "id": "w12",
+   "x": 34.56,
+   "y": 58.44,
+   "text": "左心室容積 LV volume"
+  },
+  {
+   "id": "w13",
+   "x": 22.21,
+   "y": 86.88,
+   "text": "第一心音 S1（房室瓣關閉）"
+  },
+  {
+   "id": "w14",
+   "x": 54.61,
+   "y": 86.88,
+   "text": "第二心音 S2（半月瓣關閉）"
+  },
+  {
+   "id": "w15",
+   "x": 47.23,
+   "y": 79.38,
+   "text": "T 波（心室再極化）"
+  }
+ ]
+}

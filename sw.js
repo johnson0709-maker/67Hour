@@ -1,0 +1,11 @@
+/* 有網路時抓最新版並存一份，沒網路時用存好的 */
+const C="67h-1",CORE=["./","index.html","assets/style.css","assets/app.js","assets/vendor/marked.min.js","assets/vendor/purify.min.js","assets/vendor/fsrs.js","assets/vendor/minisearch.js","assets/vendor/d3.min.js","assets/vendor/markmap-view.js","data/index.json","manifest.webmanifest","assets/icon-192.png"];
+addEventListener("install",e=>e.waitUntil(caches.open(C).then(async c=>{
+  await c.addAll(CORE);const ix=await (await fetch("data/index.json")).json();
+  for(const s of ix.subjects)for(const h of s.chapters)if(h.ready){const d="data/"+s.id+"/";await c.addAll([d+h.id+".notes.txt",d+h.id+".questions.json",...(h.figures||[]).map(f=>d+f+".figure.json"),...(h.figures||[]).map(f=>d+f+".svg")])}
+}).then(()=>skipWaiting())));
+addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith("67h-")&&x!==C).map(x=>caches.delete(x)))).then(()=>clients.claim())));
+addEventListener("fetch",e=>{
+  if(e.request.method!=="GET"||new URL(e.request.url).origin!==location.origin)return;
+  e.respondWith(fetch(e.request).then(r=>{if(r.ok){const x=r.clone();caches.open(C).then(c=>c.put(e.request,x))}return r}).catch(async()=>await caches.match(e.request,{ignoreSearch:true})||Response.error()));
+});

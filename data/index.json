@@ -1,0 +1,512 @@
+{
+ "title": "67Hour",
+ "subjects": [
+  {
+   "id": "micro-immuno",
+   "title": "微生物與免疫學",
+   "en": "Microbiology and immunology",
+   "term": "2-1",
+   "chapters": []
+  },
+  {
+   "id": "biochem",
+   "title": "生物化學",
+   "en": "Biochemistry",
+   "term": "2-1",
+   "chapters": []
+  },
+  {
+   "id": "parasitology",
+   "title": "寄生蟲學",
+   "en": "Parasitology",
+   "term": "2-1",
+   "chapters": []
+  },
+  {
+   "id": "epidemiology",
+   "title": "流行病學",
+   "en": "Epidemiology",
+   "term": "2-1",
+   "chapters": []
+  },
+  {
+   "id": "intro-human",
+   "title": "人體概論",
+   "en": "Introduction to human body",
+   "chapters": [
+    {
+     "id": "body-overview",
+     "title": "人體結構概論"
+    },
+    {
+     "id": "gamete-week12",
+     "title": "配子生成與第一、二週"
+    },
+    {
+     "id": "week3-folding",
+     "title": "第三週與胚胎摺疊"
+    },
+    {
+     "id": "cavity-week48",
+     "title": "體腔與第 4–8 週"
+    },
+    {
+     "id": "fetal-placenta",
+     "title": "胎兒期、胎盤與胎膜"
+    },
+    {
+     "id": "pharyngeal-arch",
+     "title": "咽弓器官"
+    },
+    {
+     "id": "synapse",
+     "title": "突觸傳遞與神經傳導物質"
+    },
+    {
+     "id": "histo-general",
+     "title": "組織學總論與結締組織"
+    }
+   ],
+   "term": "2-2"
+  },
+  {
+   "id": "musculoskeletal",
+   "title": "骨骼肌肉系統",
+   "en": "Musculoskeletal system",
+   "chapters": [
+    {
+     "id": "bone-skull",
+     "title": "骨骼系統導論、關節與頭骨"
+    },
+    {
+     "id": "axial",
+     "title": "中軸骨"
+    },
+    {
+     "id": "appendicular",
+     "title": "附肢骨與關節"
+    },
+    {
+     "id": "membrane",
+     "title": "細胞膜運輸與細胞興奮性"
+    },
+    {
+     "id": "muscle-general",
+     "title": "肌肉系統總論"
+    },
+    {
+     "id": "head-back",
+     "title": "頭頸部與背部肌肉"
+    },
+    {
+     "id": "upper-limb",
+     "title": "上肢肌肉"
+    },
+    {
+     "id": "trunk",
+     "title": "呼吸肌、腹後壁與骨盆肌"
+    },
+    {
+     "id": "lower-limb",
+     "title": "大腿、小腿與足部肌肉"
+    },
+    {
+     "id": "bone-histo",
+     "title": "骨形成與軟骨、硬骨組織"
+    },
+    {
+     "id": "muscle-histo",
+     "title": "肌肉組織"
+    },
+    {
+     "id": "muscle-physio",
+     "title": "肌肉生理學"
+    },
+    {
+     "id": "msk-embryo",
+     "title": "骨骼肌肉系統發育"
+    }
+   ],
+   "term": "2-2"
+  },
+  {
+   "id": "cardiopulmonary",
+   "title": "呼吸循環系統",
+   "en": "Cardiopulmonary system",
+   "chapters": [
+    {
+     "id": "cardiac-cycle",
+     "title": "心臟動力學：心動週期",
+     "ready": true,
+     "figures": [
+      "wiggers"
+     ]
+    },
+    {
+     "id": "heart-anat",
+     "title": "心臟解剖"
+    },
+    {
+     "id": "arteries",
+     "title": "體循環動脈"
+    },
+    {
+     "id": "cv-histo",
+     "title": "心臟與血管組織"
+    },
+    {
+     "id": "cv-embryo",
+     "title": "心血管系統胚胎"
+    },
+    {
+     "id": "blood",
+     "title": "血液組織與血液生理"
+    },
+    {
+     "id": "lymphatic",
+     "title": "淋巴系統"
+    },
+    {
+     "id": "resp-anat",
+     "title": "呼吸系統解剖與肺的血液供應"
+    },
+    {
+     "id": "resp-histo",
+     "title": "呼吸與淋巴系統組織"
+    },
+    {
+     "id": "resp-physio",
+     "title": "呼吸生理"
+    },
+    {
+     "id": "resp-control",
+     "title": "呼吸調節與呼吸生理實驗"
+    }
+   ],
+   "term": "2-2"
+  },
+  {
+   "id": "neuroscience",
+   "title": "神經系統",
+   "en": "Nervous system",
+   "chapters": [
+    {
+     "id": "neuro-intro",
+     "title": "神經系統介紹與胚胎發育"
+    },
+    {
+     "id": "cn-eye",
+     "title": "嗅神經、眼球構造與眼球相關神經"
+    },
+    {
+     "id": "cn-578",
+     "title": "三叉神經下頷支、顏面神經、聽神經"
+    },
+    {
+     "id": "cn-9to12",
+     "title": "舌咽、迷走、副神經與舌下神經"
+    },
+    {
+     "id": "pns",
+     "title": "周邊神經系統與脊神經叢"
+    },
+    {
+     "id": "memory",
+     "title": "意識、學習與記憶"
+    },
+    {
+     "id": "eye",
+     "title": "眼睛"
+    },
+    {
+     "id": "ear",
+     "title": "耳朵"
+    },
+    {
+     "id": "ans",
+     "title": "自主神經系統"
+    },
+    {
+     "id": "motor",
+     "title": "運動控制"
+    },
+    {
+     "id": "sensory",
+     "title": "感覺生理"
+    },
+    {
+     "id": "limbic",
+     "title": "下視丘與邊緣系統"
+    },
+    {
+     "id": "eeg",
+     "title": "腦電波實驗"
+    }
+   ],
+   "term": "2-2"
+  },
+  {
+   "id": "digestive",
+   "title": "消化系統",
+   "en": "Digestive system",
+   "chapters": [
+    {
+     "id": "skin",
+     "title": "皮膚"
+    },
+    {
+     "id": "gi-anat-1",
+     "title": "消化系統解剖（一）"
+    },
+    {
+     "id": "gi-anat-2",
+     "title": "消化系統解剖（二）"
+    },
+    {
+     "id": "gi-histo",
+     "title": "消化系統組織"
+    },
+    {
+     "id": "gi-physio",
+     "title": "消化生理"
+    }
+   ],
+   "term": "2-2"
+  },
+  {
+   "id": "renal-endo-repro",
+   "title": "泌尿、內分泌與生殖系統",
+   "en": "Renal, endocrine and reproductive systems",
+   "chapters": [
+    {
+     "id": "renal-anat",
+     "title": "泌尿系統解剖"
+    },
+    {
+     "id": "renal-histo",
+     "title": "泌尿系統組織與胚胎"
+    },
+    {
+     "id": "renal-physio",
+     "title": "腎臟生理"
+    },
+    {
+     "id": "male-repro",
+     "title": "男性生殖系統"
+    },
+    {
+     "id": "female-repro",
+     "title": "女性生殖系統"
+    },
+    {
+     "id": "endo-anat",
+     "title": "內分泌腺體解剖、組織與胚胎"
+    },
+    {
+     "id": "endo-physio",
+     "title": "內分泌生理"
+    }
+   ],
+   "term": "2-2"
+  },
+  {
+   "id": "gi-disease",
+   "title": "消化系統疾病",
+   "en": "",
+   "term": "3-1",
+   "chapters": []
+  },
+  {
+   "id": "infection-immunity",
+   "title": "感染與免疫",
+   "en": "",
+   "term": "3-1",
+   "chapters": []
+  },
+  {
+   "id": "general-intro",
+   "title": "綜合概論",
+   "en": "",
+   "term": "3-1",
+   "chapters": []
+  },
+  {
+   "id": "anatomy-lab",
+   "title": "大體解剖實驗",
+   "en": "",
+   "term": "3-1",
+   "chapters": []
+  },
+  {
+   "id": "env-health",
+   "title": "環境衛生",
+   "en": "",
+   "term": "3-1",
+   "chapters": []
+  },
+  {
+   "id": "cardiopulm-disease",
+   "title": "呼吸循環系統疾病",
+   "en": "",
+   "term": "3-2",
+   "chapters": []
+  },
+  {
+   "id": "msk-disease",
+   "title": "骨骼肌肉系統疾病",
+   "en": "",
+   "term": "3-2",
+   "chapters": []
+  },
+  {
+   "id": "neuroanatomy",
+   "title": "神經解剖學",
+   "en": "",
+   "term": "3-2",
+   "chapters": []
+  },
+  {
+   "id": "general-medicine",
+   "title": "一般醫學概論",
+   "en": "",
+   "term": "3-2",
+   "chapters": []
+  },
+  {
+   "id": "surgery-intro",
+   "title": "外科概論",
+   "en": "",
+   "term": "3-2",
+   "chapters": []
+  },
+  {
+   "id": "endocrine-disease",
+   "title": "內分泌系統疾病",
+   "en": "",
+   "term": "4-1",
+   "chapters": []
+  },
+  {
+   "id": "neuro-disease",
+   "title": "神經系統疾病",
+   "en": "",
+   "term": "4-1",
+   "chapters": []
+  },
+  {
+   "id": "hem-onc",
+   "title": "血液腫瘤系統疾病",
+   "en": "",
+   "term": "4-1",
+   "chapters": []
+  },
+  {
+   "id": "male-uro-disease",
+   "title": "男性泌尿生殖系統疾病",
+   "en": "",
+   "term": "4-1",
+   "chapters": []
+  },
+  {
+   "id": "female-repro-disease",
+   "title": "女性生殖系統疾病",
+   "en": "",
+   "term": "4-1",
+   "chapters": []
+  },
+  {
+   "id": "med-psych",
+   "title": "醫學心理學",
+   "en": "",
+   "term": "4-1",
+   "chapters": []
+  },
+  {
+   "id": "adv-internal",
+   "title": "進階內科學",
+   "en": "",
+   "term": "4-2",
+   "chapters": []
+  },
+  {
+   "id": "adv-surgery",
+   "title": "進階外科學",
+   "en": "",
+   "term": "4-2",
+   "chapters": []
+  },
+  {
+   "id": "pediatrics",
+   "title": "小兒及遺傳疾病",
+   "en": "",
+   "term": "4-2",
+   "chapters": []
+  },
+  {
+   "id": "emergency",
+   "title": "急重症醫學",
+   "en": "",
+   "term": "4-2",
+   "chapters": []
+  },
+  {
+   "id": "psychiatry",
+   "title": "精神科學",
+   "en": "",
+   "term": "4-2",
+   "chapters": []
+  },
+  {
+   "id": "community-geriatrics",
+   "title": "社區及老人醫學",
+   "en": "",
+   "term": "4-2",
+   "chapters": []
+  },
+  {
+   "id": "nat-1",
+   "title": "一階國考",
+   "en": "",
+   "term": "nat",
+   "chapters": []
+  },
+  {
+   "id": "nat-2",
+   "title": "二階國考",
+   "en": "",
+   "term": "nat",
+   "chapters": []
+  }
+ ],
+ "terms": [
+  {
+   "id": "2-1",
+   "title": "大二上"
+  },
+  {
+   "id": "2-2",
+   "title": "大二下"
+  },
+  {
+   "id": "3-1",
+   "title": "大三上"
+  },
+  {
+   "id": "3-2",
+   "title": "大三下"
+  },
+  {
+   "id": "4-1",
+   "title": "大四上"
+  },
+  {
+   "id": "4-2",
+   "title": "大四下"
+  },
+  {
+   "id": "nat",
+   "title": "國考"
+  }
+ ],
+ "now": "2-2"
+}
