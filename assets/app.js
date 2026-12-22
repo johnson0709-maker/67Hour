@@ -689,6 +689,11 @@ async function route(){
   document.title=(main.querySelector("h1")?.textContent||"")+"｜"+IX.title;badge();
 }
 addEventListener("hashchange",()=>{route().then(()=>{scrollTo(0,0);main.focus({preventScroll:true});Find.land()})});
+/* 板塊跟著游標傾斜，越寬的板塊角度越小 */
+{const Q=".tiles a,.sc,.hello,.todo,.flash,form.start";let cur=null;const off=()=>{if(cur){cur.classList.remove("on");cur=null}};
+if(matchMedia("(hover:hover)").matches){addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return;const c=e.target.closest?.(Q);if(c!==cur){off();if(!c)return;cur=c;c.classList.add("lift");void c.offsetWidth;c.classList.add("on");cur.box=c.getBoundingClientRect()}if(!c)return;
+  const b=c.box,m=Math.min(8,2200/b.width),x=Math.max(0,Math.min(1,(e.clientX-b.left)/b.width))-.5,y=Math.max(0,Math.min(1,(e.clientY-b.top)/b.height))-.5;c.style.setProperty("--ry",(x*m).toFixed(2)+"deg");c.style.setProperty("--rx",(-y*m).toFixed(2)+"deg")},{passive:true});
+document.documentElement.addEventListener("pointerleave",off);addEventListener("scroll",off,{passive:true})}}
 /* 資料還沒載好就按搜尋時先記住，載好再打開 */
 let early=0;const ask=()=>window.IXok?Find.open():early=1;
 addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"||e.key==="/"&&!e.target.matches("input,textarea,select")&&!document.querySelector("dialog[open]")){e.preventDefault();ask()}});$("#sbtn").onclick=ask;
