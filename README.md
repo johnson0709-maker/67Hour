@@ -45,6 +45,28 @@
 
 `subjects` 和 `sources` 可以省略。同名教材包再匯入一次會取代舊的。
 
+## 國考題
+
+`data/nat-1/` 是 110–115 年醫師一階國考，共 24 卷 2,400 題。國家考試試題依著作權法第 9 條不受著作權保護。
+
+- 官方來源：[考選部考畢試題查詢平臺](https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx)。
+- 電子文字取自 [Study Hub](https://github.com/yienlyu/study-hub) 公開的整理，已和官方 PDF 逐題比對。答案（含更正答案）與官方 2,400 題一致，掉字的題目照官方修正。
+- 一律給分的題目標 `void`、多個答案都給分的標 `any`、需要看原卷附圖的標 `fig`。`void` 和 `fig` 不會出現在練習裡，只出現在真卷。
+- `b`（屬於哪個 Block）和 `tags`（主題）由關鍵字自動分類，會有少數放錯。
+- 目前沒有詳解。
+
+## 模擬考配分
+
+教材包或 `data/index.json` 可以加 `mocks`：
+
+```json
+{"mocks": [{"subject": "cardiopulmonary", "title": "期中模擬考", "minutes": 80, "sections": [
+  {"title": "心臟動力學", "points": 10, "n": 8, "chapters": ["cardiac-cycle"]},
+  {"title": "國考題", "points": 20, "n": 10, "chapters": ["nat"], "tags": ["血壓與循環"]}]}]}
+```
+
+看圖打答案的題目用 `accept` 取代 `options`：`{"id": "p1", "stem": "這是什麼？", "image": "data:image/…", "accept": ["Paneth cell", "潘氏細胞"]}`。
+
 ## 使用的開源專案
 
 授權全文在 `licenses/`。

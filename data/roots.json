@@ -1,0 +1,442 @@
+[
+{
+"title": "方向與位置",
+"rows": [
+[
+"ante-／pre-",
+"前面",
+"antebrachium 前臂、prevertebral 椎前"
+],
+[
+"post-／retro-",
+"後面",
+"retroperitoneal 腹膜後"
+],
+[
+"supra-／epi-",
+"上方",
+"supraspinatus 棘上肌、epidural 硬膜外"
+],
+[
+"infra-／sub-／hypo-",
+"下方",
+"infraspinatus 棘下肌、subclavian 鎖骨下、hypodermis 皮下"
+],
+[
+"inter-",
+"之間",
+"intercostal 肋間"
+],
+[
+"intra-／endo-",
+"內部",
+"endocardium 心內膜"
+],
+[
+"peri-",
+"周圍",
+"pericardium 心包膜"
+],
+[
+"para-",
+"旁邊",
+"parathyroid 副甲狀腺"
+],
+[
+"trans-",
+"穿越",
+"transpyloric plane 橫幽門面"
+],
+[
+"ipsi-／contra-",
+"同側／對側",
+"contralateral 對側"
+],
+[
+"ab-／ad-",
+"離開／靠近",
+"abduct 外展、adduct 內收"
+],
+[
+"circum-",
+"環繞",
+"circumflex artery 迴旋動脈"
+]
+]
+},
+{
+"title": "骨骼肌肉",
+"rows": [
+[
+"oste-／os",
+"骨",
+"osteoblast 成骨細胞"
+],
+[
+"chondr-",
+"軟骨",
+"chondrocyte 軟骨細胞、hypochondriac 季肋部"
+],
+[
+"my-／sarco-",
+"肌肉／肉",
+"myofibril 肌原纖維、sarcomere 肌節"
+],
+[
+"arthr-",
+"關節",
+"arthritis 關節炎"
+],
+[
+"syn-／sym-",
+"合在一起",
+"syndesmosis 韌帶聯合、symphysis 聯合"
+],
+[
+"cost-",
+"肋骨",
+"costal cartilage 肋軟骨"
+],
+[
+"brachi-",
+"上臂",
+"brachialis 肱肌"
+],
+[
+"carp-／tars-",
+"腕／跗",
+"metacarpal 掌骨、metatarsal 蹠骨"
+],
+[
+"genu",
+"膝",
+"geniculate 膝狀"
+],
+[
+"pollex／hallux",
+"拇指／大腳趾",
+"flexor pollicis 屈拇、flexor hallucis 屈大趾"
+],
+[
+"digit-",
+"指、趾",
+"flexor digitorum 屈指肌"
+],
+[
+"teres／quadratus／rhomboid",
+"圓／方／菱形",
+"teres major 大圓肌、quadratus lumborum 腰方肌"
+],
+[
+"-ceps",
+"頭",
+"biceps 二頭肌、triceps 三頭肌"
+],
+[
+"levator／depressor",
+"提／降",
+"levator scapulae 提肩胛肌"
+]
+]
+},
+{
+"title": "心肺與血液",
+"rows": [
+[
+"cardi-",
+"心",
+"myocardium 心肌"
+],
+[
+"vas-／angi-",
+"血管",
+"vasodilation 血管擴張、angiogenesis 血管新生"
+],
+[
+"phleb-／ven-",
+"靜脈",
+"phlebitis 靜脈炎、venule 小靜脈"
+],
+[
+"hem-／-emia",
+"血",
+"hemoglobin 血紅素、anemia 貧血"
+],
+[
+"erythr-／leuk-",
+"紅／白",
+"erythrocyte 紅血球、leukocyte 白血球"
+],
+[
+"thromb-",
+"血栓、凝塊",
+"thrombocyte 血小板"
+],
+[
+"pneum-／pulmon-",
+"肺、氣",
+"pneumocyte 肺泡細胞、pulmonary 肺的"
+],
+[
+"-pnea",
+"呼吸",
+"dyspnea 呼吸困難、apnea 呼吸中止"
+],
+[
+"sten-",
+"狹窄",
+"aortic stenosis 主動脈狹窄"
+],
+[
+"brady-／tachy-",
+"慢／快",
+"bradycardia 心搏過慢、tachycardia 心搏過速"
+],
+[
+"scler-",
+"變硬",
+"atherosclerosis 動脈粥狀硬化"
+]
+]
+},
+{
+"title": "神經與感覺",
+"rows": [
+[
+"encephal-／cerebr-",
+"腦／大腦",
+"encephalitis 腦炎、cerebrum 大腦"
+],
+[
+"myel-",
+"脊髓、髓鞘、骨髓",
+"myelin 髓鞘、myelitis 脊髓炎"
+],
+[
+"gli-",
+"膠",
+"astroglia 星狀膠細胞"
+],
+[
+"ophthalm-／ocul-",
+"眼",
+"oculomotor 動眼"
+],
+[
+"ot-／aur-／acous-",
+"耳／聽",
+"otitis 耳炎、acoustic 聽覺的"
+],
+[
+"gloss-／lingu-",
+"舌",
+"glossopharyngeal 舌咽、lingual 舌的"
+],
+[
+"-esthesia",
+"感覺",
+"anesthesia 麻醉、paresthesia 感覺異常"
+],
+[
+"-plegia／-paresis",
+"麻痺／無力",
+"hemiplegia 半身麻痺、hemiparesis 半身無力"
+],
+[
+"a-／dys-",
+"沒有／異常",
+"aphasia 失語、dysphagia 吞嚥困難"
+],
+[
+"hemi-／quadri-",
+"半／四",
+"hemianopia 半盲"
+]
+]
+},
+{
+"title": "消化與泌尿",
+"rows": [
+[
+"gastr-",
+"胃",
+"gastrin 胃泌素"
+],
+[
+"enter-",
+"腸",
+"enterocyte 腸細胞"
+],
+[
+"hepat-",
+"肝",
+"hepatocyte 肝細胞"
+],
+[
+"chol-",
+"膽",
+"cholecystokinin 膽囊收縮素（cyst 囊）"
+],
+[
+"col-／proct-",
+"結腸／直腸肛門",
+"colitis 結腸炎"
+],
+[
+"stoma-",
+"口",
+"stomatitis 口腔炎"
+],
+[
+"lip-／steat-",
+"脂肪",
+"lipase 脂肪酶、steatosis 脂肪變性"
+],
+[
+"nephr-／ren-",
+"腎",
+"nephron 腎元、renin 腎素"
+],
+[
+"-uria",
+"尿",
+"proteinuria 蛋白尿、oliguria 少尿"
+],
+[
+"cyst-",
+"囊、膀胱",
+"cystitis 膀胱炎"
+],
+[
+"natri-／kal-",
+"鈉／鉀",
+"hyponatremia 低血鈉、hyperkalemia 高血鉀"
+],
+[
+"-stalsis",
+"收縮推進",
+"peristalsis 蠕動"
+]
+]
+},
+{
+"title": "內分泌、生殖與胚胎",
+"rows": [
+[
+"aden-",
+"腺",
+"adenohypophysis 腺性腦下腺（前葉）"
+],
+[
+"-tropin／-tropic",
+"刺激、趨向",
+"corticotropin 促腎上腺皮質素"
+],
+[
+"gluc-／glyc-",
+"糖",
+"glucagon 升糖素、glycogen 肝醣"
+],
+[
+"hyster-／metr-",
+"子宮",
+"endometrium 子宮內膜"
+],
+[
+"oophor-／ovari-",
+"卵巢",
+"oophorectomy 卵巢切除"
+],
+[
+"orchi-／test-",
+"睪丸",
+"testosterone 睪固酮"
+],
+[
+"gyn-／andr-",
+"女／男",
+"androgen 雄性素"
+],
+[
+"blast-",
+"芽、未成熟",
+"blastocyst 囊胚、fibroblast 纖維母細胞"
+],
+[
+"-genesis",
+"生成",
+"spermatogenesis 精子生成"
+],
+[
+"ecto-／meso-／endo-",
+"外／中／內",
+"ectoderm 外胚層、mesoderm 中胚層、endoderm 內胚層"
+],
+[
+"morph-",
+"形狀",
+"morphogenesis 形態發生"
+]
+]
+},
+{
+"title": "病理與臨床",
+"rows": [
+[
+"-itis",
+"發炎",
+"appendicitis 闌尾炎"
+],
+[
+"-oma",
+"腫瘤、腫塊",
+"adenoma 腺瘤（granuloma 肉芽腫不是腫瘤）"
+],
+[
+"-osis",
+"狀態、病變",
+"fibrosis 纖維化"
+],
+[
+"-pathy",
+"病變",
+"neuropathy 神經病變"
+],
+[
+"-ectomy／-otomy／-ostomy",
+"切除／切開／造口",
+"appendectomy 闌尾切除、colostomy 結腸造口"
+],
+[
+"-algia／-odynia",
+"痛",
+"neuralgia 神經痛"
+],
+[
+"hyper-／hypo-",
+"過高／過低",
+"hypertrophy 肥大、hypotonic 低張"
+],
+[
+"necr-",
+"死亡",
+"necrosis 壞死"
+],
+[
+"-plasia",
+"生長、形成",
+"hyperplasia 增生、metaplasia 化生"
+],
+[
+"carcin-／sarc-",
+"上皮癌／肉瘤",
+"carcinoma 癌、osteosarcoma 骨肉瘤"
+],
+[
+"eu-",
+"正常、良好",
+"eupnea 正常呼吸"
+]
+]
+}
+]
