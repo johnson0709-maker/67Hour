@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>67Hour 搬家了</title><link rel="canonical" href="https://67hour.github.io/">
+<style>body{font:18px/1.7 system-ui,sans-serif;max-width:520px;margin:18vh auto;padding:0 20px}a{color:#24664b;font-weight:700}@media(prefers-color-scheme:dark){body{background:#17171a;color:#eee}a{color:#8fd3b2}}</style></head>
+<body><h1>67Hour 搬家了</h1><p id="t">正在把你的進度帶過去…</p><p><a id="a" href="https://67hour.github.io/">前往新網址</a></p>
+<script>
+(async()=>{
+  const N=window.NEW||"https://67hour.github.io/",h=location.hash;let to=N+(h.startsWith("#/")?h:"");
+  try{
+    (await navigator.serviceWorker?.getRegistrations?.()||[]).forEach(r=>r.unregister());
+    const s=localStorage.getItem("bs");
+    if(s&&(!localStorage.getItem("moved")||h==="#again")){
+      let p=[];
+      try{p=await new Promise((ok,no)=>{const r=indexedDB.open("bs",1);r.onupgradeneeded=()=>r.result.createObjectStore("packs",{keyPath:"name"});r.onerror=()=>no();r.onsuccess=()=>{const q=r.result.transaction("packs").objectStore("packs").getAll();q.onsuccess=()=>ok(q.result);q.onerror=()=>no()}})}catch{}
+      const zip=async o=>{const b=new Uint8Array(await new Response(new Blob([JSON.stringify(o)]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer());let t="";for(let i=0;i<b.length;i+=8192)t+=String.fromCharCode(...b.subarray(i,i+8192));return btoa(t).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")};
+      const S=JSON.parse(s);let z=await zip({s:S,p});if(z.length>1.5e6)z=await zip({s:S});
+      localStorage.setItem("moved","1");to=N+"#move="+z;
+    }
+  }catch(e){}
+  document.getElementById("a").href=to;location.replace(to);
+})();
+</script></body></html>

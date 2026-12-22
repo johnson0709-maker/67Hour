@@ -1,34 +1,21 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>67Hour</title>
-<meta name="description" content="67Hour：平時扎實讀、考前快速衝刺。重點、心智圖、必背卡、圖像辨識與考古題">
-<link rel="icon" href="assets/icon-192.png">
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#17252a">
-<link rel="apple-touch-icon" href="assets/icon-192.png">
-<script>try{var b=JSON.parse(localStorage.getItem("bs")||"{}"),d=document.documentElement.dataset;d.mode=b.mode||"calm";d.theme=(b.theme&&b.theme!=="auto"?b.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches)?"dark":"light"}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=15">
-</head>
-<body>
-<a class="skip" href="#main">跳到主要內容</a>
-<header>
-  <a class="brand" href="#/">67Hour</a>
-  <div id="mode" role="group" aria-label="學習模式"><button value="calm">平時</button><button value="sprint">衝刺</button></div>
-  <nav aria-label="主選單"><span id="links"></span></nav>
-  <div class="tool"><button id="sbtn" type="button" aria-label="搜尋（Ctrl K）"><span class="lb">搜尋</span><kbd>Ctrl K</kbd></button><a id="acc" href="#/account" hidden>登入</a><button id="theme" type="button"></button><button id="mbtn" type="button" aria-label="音樂" title="音樂" aria-expanded="false" aria-controls="music"></button></div>
-</header>
-<main id="main" tabindex="-1"><p>載入中…</p></main>
-<footer><a href="#/data">教材與備份</a><a href="#/roots">字根表</a><a href="https://github.com/johnson0709-maker/67Hour/issues/new" target="_blank" rel="noopener">回報問題</a></footer>
-<aside id="music" aria-label="音樂播放器" hidden></aside>
-<script src="assets/vendor/marked.min.js"></script>
-<script src="assets/vendor/purify.min.js"></script>
-<script src="assets/vendor/fsrs.js"></script>
-<script src="assets/cloud.js?v=15"></script>
-<script src="assets/app.js?v=15"></script>
-<script src="assets/cell.js?v=15"></script>
-<script src="assets/search.js?v=15"></script>
-</body>
-</html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>67Hour 搬家了</title><link rel="canonical" href="https://67hour.github.io/">
+<style>body{font:18px/1.7 system-ui,sans-serif;max-width:520px;margin:18vh auto;padding:0 20px}a{color:#24664b;font-weight:700}@media(prefers-color-scheme:dark){body{background:#17171a;color:#eee}a{color:#8fd3b2}}</style></head>
+<body><h1>67Hour 搬家了</h1><p id="t">正在把你的進度帶過去…</p><p><a id="a" href="https://67hour.github.io/">前往新網址</a></p>
+<script>
+(async()=>{
+  const N=window.NEW||"https://67hour.github.io/",h=location.hash;let to=N+(h.startsWith("#/")?h:"");
+  try{
+    (await navigator.serviceWorker?.getRegistrations?.()||[]).forEach(r=>r.unregister());
+    const s=localStorage.getItem("bs");
+    if(s&&(!localStorage.getItem("moved")||h==="#again")){
+      let p=[];
+      try{p=await new Promise((ok,no)=>{const r=indexedDB.open("bs",1);r.onupgradeneeded=()=>r.result.createObjectStore("packs",{keyPath:"name"});r.onerror=()=>no();r.onsuccess=()=>{const q=r.result.transaction("packs").objectStore("packs").getAll();q.onsuccess=()=>ok(q.result);q.onerror=()=>no()}})}catch{}
+      const zip=async o=>{const b=new Uint8Array(await new Response(new Blob([JSON.stringify(o)]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer());let t="";for(let i=0;i<b.length;i+=8192)t+=String.fromCharCode(...b.subarray(i,i+8192));return btoa(t).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")};
+      const S=JSON.parse(s);let z=await zip({s:S,p});if(z.length>1.5e6)z=await zip({s:S});
+      localStorage.setItem("moved","1");to=N+"#move="+z;
+    }
+  }catch(e){}
+  document.getElementById("a").href=to;location.replace(to);
+})();
+</script></body></html>
