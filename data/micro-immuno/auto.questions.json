@@ -1,5 +1,86 @@
 [
 {
+"id": "slide04",
+"source": "今年投影片練習題（自體免疫 第 18 頁）",
+"stem": "某些微生物感染會引起自體免疫疾病，其致病機轉為何？",
+"options": [
+"引起人體特殊 HLA 抗原的表現，進而導致自體免疫性",
+"由於感染抗原與組織抗原之分子類似性（molecular mimicry），導致自體免疫性",
+"高內皮小靜脈細胞（HEV）被活化，進而導致自體免疫性",
+"胸腺之中央移除（central deletion）機轉受影響，進而導致自體免疫性"
+],
+"answer": 1,
+"explain": "上課四大誘發途徑：隱蔽抗原釋出、分子擬態、MHC II 不當表現、多株 B 細胞活化。微生物抗原與宿主抗原相似 → 交叉反應。",
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+],
+"slide": 1,
+"rep": [
+"114 期末 第 43 題"
+]
+},
+{
+"id": "slide03",
+"source": "今年投影片練習題（自體免疫 第 15 頁）",
+"stem": "張先生 50 餘歲，雙手近端指間關節、腕關節、膝關節腫痛，診斷為類風濕性關節炎，類風濕因子（rheumatoid factor）價數頗高。此因子是下列哪一項？",
+"options": [
+"細胞激素（cytokine）",
+"自體抗體（autoantibody）",
+"調節性 T 細胞（Treg）產生之調控因子",
+"補體複合體（complement complex）"
+],
+"answer": 1,
+"explain": "RF 是 IgM 型自體抗體，結合自身 IgG 的 Fc 區形成免疫複合物，沉積關節 → Type III 與慢性發炎。RA 好發 40–60 歲女性。",
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+],
+"slide": 1
+},
+{
+"id": "slide02",
+"source": "今年投影片練習題（自體免疫 第 11 頁）",
+"stem": "張太太的女兒現年 10 歲，自上學期中就開始經常口渴，有消瘦現象。有一天昏倒送醫之後，診斷為第一型糖尿病，胰臟 β 細胞破壞嚴重，缺乏胰島素，血糖過高。這個疾病的成因為何？",
+"options": [
+"感染症破壞胰臟腺體，引起胰臟功能過高",
+"攝取糖份過多，引起胰臟功能衰竭",
+"產生自體免疫反應 T 細胞，破壞胰臟 β 細胞所致的自體免疫疾病",
+"電解質代謝失常，引起胰臟功能衰竭"
+],
+"answer": 2,
+"explain": "T1DM（IDDM）是器官專一性自體免疫病：自體反應性 T 細胞（Type IV）加上自體抗體＋補體／FcR（Type II）破壞 β 細胞。上課提到 β 細胞會不當表現 MHC II。",
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+],
+"slide": 1,
+"rep": [
+"114 期末 第 41 題"
+]
+},
+{
+"id": "slide01",
+"source": "今年投影片練習題（自體免疫 第 7 頁）",
+"stem": "下列何者並非針對單一器官的自體免疫疾病？",
+"options": [
+"格雷武司氏病（Graves’ disease）",
+"全身性紅斑性狼瘡（systemic lupus erythematosus）",
+"重症肌無力（myasthenia gravis）",
+"多發性硬化症（multiple sclerosis）"
+],
+"answer": 1,
+"explain": "SLE 的自體抗體針對 DNA、組蛋白這些到處都有的成分，免疫複合物沉積在腎、皮膚、關節。其他三個分別針對甲狀腺、神經肌肉接合處、中樞神經。",
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+],
+"slide": 1,
+"rep": [
+"114 期末 第 42 題"
+]
+},
+{
 "id": "w14-6",
 "source": "考古 W14",
 "num": 6,
@@ -60,6 +141,13 @@
 "tags": [
 "耐受性與自體免疫",
 "過敏與自體免疫"
+],
+"zh": "下列哪些機制可達成免疫耐受？",
+"ozh": [
+"免疫特權部位的主動抑制",
+"發育過程中的株落刪除",
+"靠主動的免疫調節維持耐受",
+"以上皆是"
 ]
 },
 {
@@ -100,7 +188,8 @@
 "tags": [
 "耐受性與自體免疫",
 "過敏與自體免疫"
-]
+],
+"zh": "免疫耐受具有抗原專一性。"
 },
 {
 "id": "n12",
@@ -182,6 +271,78 @@
 ],
 "answer": 2,
 "explain": "SLE 的免疫複合物沉積在全身多處。其他三個都侷限在單一器官或構造。",
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+]
+},
+{
+"id": "t54",
+"source": "依今年上課內容出的新題",
+"stem": "小朋友眼睛被球砸傷，晶體蛋白釋出後發生自體免疫。這屬於哪一種打破耐受性的途徑？",
+"options": [
+"非 APC 不當表現 MHC class II",
+"Molecular mimicry",
+"隱蔽（孤立）抗原釋放",
+"Polyclonal B cell activation"
+],
+"answer": 2,
+"explain": "晶體蛋白平時被隔絕，對應 T 細胞沒有被 negative selection 刪除。沒有外來病原序列相似，也沒有 LPS／EBV。",
+"note": "對照：逐字稿 358212 34:11",
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+]
+},
+{
+"id": "t55",
+"source": "依今年上課內容出的新題",
+"stem": "IDDM 病人的 pancreatic beta cell 表現 MHC class II，進而活化 autoreactive Th1。誘發這個表現的主要 cytokine 是？",
+"options": [
+"IFN-γ",
+"IL-5",
+"IL-10",
+"TGF-β"
+],
+"answer": 0,
+"explain": "胰臟感染或外傷後 T 細胞出 IFN-γ，讓 beta cell 表現 MHC-II，變成自己的 APC。IL-10、TGF-β 是抑制性。",
+"note": "對照：逐字稿 358212 42:28",
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+]
+},
+{
+"id": "t56",
+"source": "依今年上課內容出的新題",
+"stem": "EBV 或 LPS 引起自體免疫的機制，下列何者正確？",
+"options": [
+"不經 T 細胞直接活化多株 B，產生以 IgM 為主的抗體",
+"使 beta cell 表現 MHC class I，被 NK 攻擊",
+"使胸腺 negative selection 失效，釋出 CD8 T",
+"經 Th2 幫助活化單株 B，產生以 IgE 為主的抗體"
+],
+"answer": 0,
+"explain": "Polyclonal activation 沒有 T 細胞幫助，所以沒有 class switch，停在 IgM。",
+"note": "對照：逐字稿 358212 44:41",
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+]
+},
+{
+"id": "t57",
+"source": "依今年上課內容出的新題",
+"stem": "關於 Graves’ disease 與 Hashimoto’s thyroiditis，下列何者正確？",
+"options": [
+"兩者都屬於 non-organ-specific 疾病",
+"Graves 的抗體持續刺激 TSH receptor，造成亢進",
+"Hashimoto 的抗體持續刺激 TSH receptor，造成低下",
+"Graves 的抗體認識 thyroglobulin，造成低下"
+],
+"answer": 1,
+"explain": "Hashimoto 抗 TG／TPO，功能低下。兩者都是 organ-specific；non-organ-specific 記 SLE、RA。",
+"note": "對照：逐字稿 358212 18:27",
 "tags": [
 "耐受性與自體免疫",
 "過敏與自體免疫"

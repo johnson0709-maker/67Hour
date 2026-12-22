@@ -203,5 +203,215 @@
 "tags": [
 "反轉錄病毒與 prion"
 ]
+},
+{
+"id": "f114-27",
+"source": "114 期末記題",
+"num": 27,
+"stem": "AIDS 的病原體屬於哪一類？",
+"options": [
+"病毒",
+"細菌",
+"原蟲",
+"立克次體"
+],
+"answer": 0,
+"explain": "AIDS（後天免疫缺乏症候群）的病原是 HIV，屬反轉錄病毒科的慢病毒屬。",
+"tags": [
+"反轉錄病毒與 prion"
+],
+"note": "題幹沒有記到，從前後題推測是問 AIDS，選項照錄。 記題沒有附官方答案，答案依課本和今年講義推論。"
+},
+{
+"id": "f114-28",
+"source": "114 期末記題",
+"num": 28,
+"stem": "下列何者不是 HIV 的傳染途徑？",
+"options": [
+"血液",
+"性行為",
+"母子垂直",
+"親密接觸（擁抱、親吻）"
+],
+"answer": 3,
+"explain": "HIV 靠血液、性行為、母子垂直（懷孕、生產、哺乳）傳染。一般接觸不會傳染。",
+"tags": [
+"反轉錄病毒與 prion"
+],
+"note": "題幹沒有記到，由選項推測。 記題沒有附官方答案，答案依課本和今年講義推論。"
+},
+{
+"id": "f114-29",
+"source": "114 期末記題",
+"num": 29,
+"stem": "關於反轉錄病毒，何者錯誤？",
+"options": [
+"有兩條單股 RNA",
+"DNA 分子會與宿主結合形成 provirus",
+"帶有 reverse transcriptase",
+"Simple retrovirus 帶有 gag、env、pol 及調節基因（tat、rev、tax、rex）"
+],
+"answer": 3,
+"explain": "簡單型只有 gag、pol、env 三個基因。tat、rev（HIV）和 tax、rex（HTLV）是複雜型才有的調節基因。",
+"tags": [
+"反轉錄病毒與 prion"
+],
+"note": "題幹沒有記到，由選項推測是問何者錯誤。 記題沒有附官方答案，答案依課本和今年講義推論。"
+},
+{
+"id": "f114-30",
+"source": "114 期末記題",
+"num": 30,
+"stem": "關於反轉錄病毒的複製，何者錯誤？",
+"options": [
+"DNA 只結合固定區域",
+"基因體為兩套 RNA",
+"以宿主 tRNA 當作引子",
+"帶有 reverse transcriptase"
+],
+"answer": 0,
+"explain": "嵌入酶把病毒 DNA 插進宿主染色體，位置大致隨機，沒有固定區域。其餘三項都對。",
+"tags": [
+"反轉錄病毒與 prion"
+],
+"note": "題幹沒有記到，由選項推測是問何者錯誤。 記題沒有附官方答案，答案依課本和今年講義推論。"
+},
+{
+"id": "f114-31",
+"source": "114 期末記題",
+"num": 31,
+"stem": "下列關於 HIV 感染過程敘述何者錯誤？",
+"options": [
+"急性感染期時 CD8 T cell 可以有效殺死受感染的細胞",
+"HIV 感染過程不會有任何抗體產生，因此容易導致受感染細胞死亡",
+"在急性期之後，病程進入潛伏期（latent period），此時血液內病毒量下降並為無症狀時期",
+"到感染後期，CD4 T cell 量低於一個程度後無法維持 CD8 T cell 活性，病毒大量增加，最終導致免疫缺陷"
+],
+"answer": 1,
+"explain": "HIV 感染會產生抗體，篩檢就是驗抗體。問題是病毒一直突變，抗體壓不住它。",
+"tags": [
+"反轉錄病毒與 prion"
+],
+"note": "記題沒有附官方答案，答案依課本和今年講義推論。"
+},
+{
+"id": "f114-32",
+"source": "114 期末記題",
+"num": 32,
+"stem": "有關 PrPᶜ 跟 PrPˢᶜ，何者錯誤？",
+"options": [
+"兩者其實只差在構型",
+"兩者皆具有 protease resistance",
+"PrPˢᶜ 會導致羊搔癢症",
+"PrPᶜ 轉換率（protein turnover）較高"
+],
+"answer": 1,
+"explain": "只有致病型 PrPˢᶜ 抗蛋白酶，正常型 PrPᶜ 會被分解。所以 PrPᶜ 更新快，PrPˢᶜ 更新慢而堆積。",
+"tags": [
+"反轉錄病毒與 prion"
+],
+"note": "原檔第四項寫成「PrPˢᶜ 轉型率較高」。照那樣寫它也是錯的，會有兩個答案，所以這裡改回 PrPᶜ。 記題沒有附官方答案，答案依課本和今年講義推論。"
+},
+{
+"id": "t21",
+"source": "依今年上課內容出的新題",
+"stem": "HIV 感染後期 CD4 T 細胞快速下降，與下列何者最有關？",
+"options": [
+"nef 缺失使 CD4 表現增加",
+"gag 突變使 capsid 更穩定",
+"pol 突變使 reverse transcriptase 失去活性",
+"env 突變使 gp120 改用 CXCR4"
+],
+"answer": 3,
+"explain": "從 CCR5（M-tropic）轉為 CXCR4（T-tropic），幾乎所有 CD4 T 都可感染。",
+"note": "對照：逐字稿 354952 47:43",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "t22",
+"source": "依今年講義出的新題",
+"stem": "HIV 進入細胞時，主要負責促成膜融合的蛋白是？",
+"options": [
+"gp120",
+"gp41",
+"integrase",
+"p24"
+],
+"answer": 1,
+"explain": "gp120 接 CD4 與 co-receptor。gp41 是穿膜蛋白，負責 fusion。p24 是 capsid。",
+"note": "對照：講義 p12、p14",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "t23",
+"source": "依今年上課內容出的新題",
+"stem": "關於 HIV 感染者體內的抗體，下列何者正確？",
+"options": [
+"只在 AIDS 期才開始出現抗體",
+"因為 CD4 T 細胞受損，完全不會產生抗體",
+"會產生 anti-HIV 抗體，但無法清除病毒",
+"抗體出現後病毒會被完全清除"
+],
+"answer": 2,
+"explain": "抗體從早期就出現並持續存在，但 gp120 會突變、高度醣化，病毒還能細胞間傳播，所以清不掉。",
+"note": "對照：逐字稿 354952 50:20",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "t24",
+"source": "依今年上課內容出的新題",
+"stem": "HTLV-1 的 Tax 蛋白如何促成白血病？",
+"options": [
+"把病毒自帶的 oncogene 插入宿主基因",
+"活化 IL-2 與其受體基因，並抑制 checkpoint 和 DNA repair",
+"直接溶解 CD4 T 細胞，使骨髓代償增生",
+"切斷 p24，使病毒顆粒成熟"
+],
+"answer": 1,
+"explain": "HTLV-1 不 cytolytic，也沒有自帶 oncogene，靠 Tax 間接轉形，所以潛伏期很長。",
+"note": "對照：逐字稿 354952 01:06:26",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "t25",
+"source": "依今年講義出的新題",
+"stem": "下列何者是 PrPSc 的特徵（相對於 PrPC）？",
+"options": [
+"β-sheet 為主、單體、可被 protease 分解",
+"α-helix 為主、單體、抗 protease",
+"α-helix 為主、多聚體、位於細胞膜",
+"β-sheet 為主、多聚體、抗 protease"
+],
+"answer": 3,
+"explain": "PrPC 是 α-helix、單體、在細胞膜、可被分解、幾小時就更新。PrPSc 相反。",
+"note": "對照：講義 p42",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "t26",
+"source": "依今年上課內容出的新題",
+"stem": "關於 prion 病，下列何者錯誤？",
+"options": [
+"對輻射與 formaldehyde 有抗性",
+"致病物質不含核酸",
+"感染後會引起明顯的 interferon 反應",
+"潛伏期可長達數十年"
+],
+"answer": 2,
+"explain": "Prion 是宿主自己的蛋白錯摺，沒有免疫反應、interferon 或發炎。",
+"note": "對照：逐字稿 354952 01:21:48",
+"tags": [
+"反轉錄病毒與 prion"
+]
 }
 ]

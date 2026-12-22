@@ -1,4 +1,15 @@
-> **依據：** 去年期末共筆 BOOK3（113.12，授課老師林秋烽）與考古 W15。**今年的腫瘤免疫共筆還沒找到**，請用今年講義再對一次。期末配分 8 分。
+> **依據：** 今年上課逐字稿與講義（腫瘤免疫 12/16，授課老師林秋烽）、去年期末共筆 BOOK3 與考古 W15。期末配分 8 分。
+
+## 老師上課說
+
+**會考或要求記住：**
+
+- 毒殺腫瘤的細胞「一定要把它記下來」：CD4、CD8、γδ T、NKT、NK、macrophage
+- TME（tumor microenvironment）「這個字一定要記起來」
+
+**說過不考：**
+
+- 最後的 IFN-γ／JAK-STAT 訊息傳遞段「不列入考試範圍」
 
 ## 一頁重點
 
@@ -52,3 +63,37 @@
 【必懂】IFN-γ 抗腫瘤：誘導 ==MHC== 表現、促 Th1、讓腫瘤凋亡。腫瘤用==SOCS1/3、SHP2== 關掉它的 JAK–STAT1 訊號。
 
 【必懂】母胎耐受：滋胚層沒有典型 MHC I／II，但有==HLA-G== 抑制 NK 細胞；再加上 IDO、IL-10、Neurokinin B。
+
+## 今年上課內容
+
+【必懂】 3E 理論：Elimination（免疫清除）→ Equilibrium（平衡，變異累積但相安無事）→ Escape（脫逃，臨床看得到的腫瘤）。
+
+【必背】 超過 50% 的惡性腫瘤丟掉或低表達 MHC class I，等於拿掉 T cell 的 signal 1。
+
+【必懂】 有 MHC-I 的腫瘤靠 T cell 對付，在 nude mice（無胸腺）會一直長。沒有 MHC-I 的腫瘤靠 NK，在 nude mice 反而長得慢。
+
+【必背】 抗腫瘤免疫的兩個特性：memory 和 specificity。打過死的紅腫瘤，只能擋活的紅腫瘤，擋不住藍腫瘤。
+
+【必背】 TME 的抑制因子：IDO、TGF-β、IL-10、PD-L1、galectin、Treg、MDSC、M2 macrophage、纖維化外殼。
+
+【必懂】 IDO 分解 tryptophan，T cell 沒有這個必需胺基酸就無法增生。胎盤和腫瘤都用這招。
+
+【必背】 Treg：CD3+ CD4+ CD25+ CD127− FOXP3+。癌症病人偏高，自體免疫病人偏低。
+
+【必背】 M1：抗微生物、抗腫瘤、促發炎。M2：修補、促血管新生，IL-10 會促進它。
+
+【必懂】 三個訊號：① TCR–MHC ② CD28–CD80/86（B7.1/B7.2）③ cytokine。CTLA-4 搶 CD80/86，使 T cell anergy；PD-1 在活化後的 T cell 上，遇到 PD-L1 就被抑制。
+
+【必背】 刺激型：CD28、OX40、GITR、CD137、CD27。抑制型：CTLA-4、PD-1、TIM-3、VISTA。抗腫瘤要給前者 agonistic、後者 blocking 抗體。
+
+【必背】 James Allison → CTLA-4；Honjo（本庶佑）→ PD-1。
+
+【必背】 抗腫瘤抗體標靶：CD19/CD20（B cell lymphoma，CAR-T 常用）、HER2/neu（乳癌、卵巢癌，RTK）。anti-CD20 也用於自體免疫；anti-CD3 用於抗排斥。
+
+【必懂】 CAR-T：單鏈抗體（scFv）直接認抗原，不需要 MHC。第一代只有 CD3 訊號，用完就死（AICD）；第二代加 CD28 等共刺激；第三代再加 TNF receptor 家族分子。血液腫瘤效果好，實體瘤差；主要副作用是 cytokine storm。
+
+【必懂】 IFN-γ 不直接殺細胞。它提高 MHC-I 和死亡相關基因的表現；失去 IFN-γ sensitivity 的腫瘤對免疫療法反應差。
+
+【必背】 AFP：懷孕時升高，男性或非懷孕女性升高要懷疑癌症。胎盤免疫特權：trophoblast 沒有 MHC-I／II（避開 T cell），但有 HLA-G（避開 NK）；另有 IDO、IL-10、neurokinin B、Treg；血型抗體 IgM 太大過不了胎盤。
+
+【易錯陷阱】 Hallmarks 圖把 avoiding immune destruction 放在後面，但老師強調免疫辨識從基因變異一開始就啟動。
