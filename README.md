@@ -120,3 +120,7 @@
 5. 在 GitHub 打開 `data/cloud.json` 編輯，填成 `{"url":"https://xxxx.supabase.co","key":"sb_publishable_…"}`。
 
 每個人只能讀寫自己的那一列（資料表已開 Row Level Security）。免費專案一週沒人用會暫停，到後台按 Restore 就會恢復。
+
+## 小紅血球
+
+句子在 `data/cell.json`，依時機分組（`ok5` 連對 5 題、`bad3` 連錯 3 題、`yes`／`no` 每題作答後、`night` 半夜……），每組分成 `g` 鼓勵、`q` 情勒、`r` 嗆、`x` 衝刺模式用的兇版。改句子只動這個檔。出現頻率在 `assets/cell.js` 的 `gap`。使用者可在頁尾選「混著來、只鼓勵、只情勒、只嗆、安靜」。

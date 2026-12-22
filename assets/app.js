@@ -22,7 +22,7 @@ function plan(key,ok){
 function grade(key,ok,again){
   const h=S.q[key];if(h){h.n++;h.l=+ok}else S.q[key]={n:1,f:+ok,l:+ok};
   const t=today();(S.day[t]||=[0,0])[ok?0:1]++;S.log.push([key,Date.now(),+ok]);if(S.log.length>5000)S.log.splice(0,500);
-  if(!again)plan(key,ok);
+  if(!again)plan(key,ok);window.Cell?.mark(ok);
 }
 
 /* 較大的套件用到才載入 */
@@ -105,7 +105,7 @@ function drill(items,done){
   const onkey=e=>{if(!box.isConnected){removeEventListener("keydown",onkey);return}if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.metaKey||e.ctrlKey)return;keys(e)};
   addEventListener("keydown",onkey);
   function next(){
-    if(!q.length){removeEventListener("keydown",onkey);box.replaceChildren(el("p",{class:"big"},`完成 ${total} 項，第一次就對 ${first.ok} 項。`));save();done?.(first);return}
+    if(!q.length){removeEventListener("keydown",onkey);box.replaceChildren(el("p",{class:"big"},`完成 ${total} 項，第一次就對 ${first.ok} 項。`),window.Cell?.score(first.ok/Math.max(1,first.n))||"");save();done?.(first);return}
     const it=q.shift(),clock=el("span",{class:"mut"}),score=el("span",{},"");
     const tick=()=>{const n=Math.floor((Date.now()-t0)/1e3);clock.textContent=Math.floor(n/60)+":"+String(n%60).padStart(2,"0");if(clock.isConnected)setTimeout(tick,1e3)};
     const tally=()=>score.replaceChildren(el("b",{class:"g","aria-label":"答對 "+hit},"✓ "+hit)," ",el("b",{class:"b","aria-label":"答錯 "+miss},"✗ "+miss));
@@ -139,7 +139,7 @@ function drill(items,done){
       opts.forEach((b,i)=>{b.disabled=true;b.removeAttribute("aria-pressed");if(x.ans.includes(i))b.classList.add("ok");else if(sel.has(i))b.classList.add("no")});conf?.remove();
       ok?hit++:miss++;tally();grade(x.key,ok,it.seen!=null);back(it,ok);save();
       const n=el("button",{class:"pri",onclick:next},"下一題",kbd("Enter"));
-      out.replaceChildren(explain(x,ok),n,report(x));n.focus();keys=()=>{};
+      out.replaceChildren(window.Cell?.side(ok)||"",explain(x,ok),n,report(x));n.focus();keys=()=>{};
     }
   }
   /* 翻卡：自己判斷會不會 */
@@ -196,7 +196,7 @@ function quiz(qs,after,fin){
       grade(q.key,ok);
     });
     const w=Object.entries(weak).sort((a,b)=>b[1]-a[1]).slice(0,3).map(x=>x[0]);
-    msg.textContent=`答對 ${good} / ${qs.length}（${Math.round(good/qs.length*100)}%）`+(w.length?"。待補強："+w.join("、"):"");
+    msg.textContent=`答對 ${good} / ${qs.length}（${Math.round(good/qs.length*100)}%）`+(w.length?"。待補強："+w.join("、"):"");const qp=window.Cell?.score(good/qs.length);if(qp)f0(msg,qp);
     go.textContent=after?"下一步":"重新作答";save();fin?.();if(after)go.onclick=()=>after(good);
   }},"交卷批改");
   return [box,el("div",{class:"stick"},go,msg)];
@@ -515,12 +515,17 @@ function curves(){
 const terms=t=>el("div",{class:"tabs terms",role:"group","aria-label":"選擇學期"},IX.terms.map(x=>el("button",{"aria-pressed":String(x.id===t),onclick(){S.term=x.id;save();route()}},x.title)));
 /* 首頁小紅血球和語錄：點一下換一句 */
 let QT=["你已經打開網站了，這就贏過昨天的自己。"];
-const FACE=[["M34 54q5 5 10 0M56 54q5 5 10 0","M42 66q8 8 16 0"],["M35 50v6M61 50v6","M44 66q6 5 12 0"],["M34 52h10M56 52h10","M46 68q4-4 8 0"],["M34 50l8 4-8 4M66 50l-8 4 8 4","M42 65q8 10 16 0z"]];
+const FACE=[["M34 54q5 5 10 0M56 54q5 5 10 0","M42 66q8 8 16 0"],["M35 50v6M61 50v6","M44 66q6 5 12 0"],["M34 52h10M56 52h10","M46 68q4-4 8 0"],["M34 50l8 4-8 4M66 50l-8 4 8 4","M42 65q8 10 16 0z"],["M28 40l16 9M72 40l-16 9M38 56v3M62 56v3","M40 74q10-11 20 0"],["M28 40l16 9M72 40l-16 9M38 56v3M62 56v3","M39 66h22v10h-22zM46 66v10M54 66v10"]];
+/* 紅血球的圖，第 i 種表情。平時是正常的雙凹圓盤，衝刺（4 以後）是長刺的棘狀紅血球 */
+const SPIKE="M50.0 12.2L59.0 21.7L72.1 17.0L75.1 29.1L89.1 30.2L85.3 42.2L97.1 49.0L87.5 58.0L94.4 68.8L81.1 72.9L81.5 85.3L67.6 83.5L61.4 94.6L50.0 87.3L38.6 94.6L32.4 83.5L18.5 85.3L18.9 72.9L5.6 68.8L12.5 58.0L2.9 49.0L14.7 42.2L10.9 30.2L24.9 29.1L27.9 17.0L41.0 21.7z";
+const rbcs=i=>`<svg viewBox="0 0 100 100">${i>3?`<path d="${SPIKE}" class="c1 sp"/>`:`<ellipse cx="50" cy="54" rx="44" ry="38" class="c1"/>`}<ellipse cx="50" cy="55" rx="31" ry="25" class="c2"/><circle cx="28" cy="64" r="5" class="ck"/><circle cx="72" cy="64" r="5" class="ck"/><path d="${FACE[i][0]}" class="ey"/><path d="${FACE[i][1]}" class="mo"/></svg>`;
+const rbc=i=>{const f=el("span",{class:"cell","aria-hidden":"true"});f.innerHTML=rbcs(i);return f};
+const f0=(m,q)=>{m.nextElementSibling?.classList.contains("quip")&&m.nextElementSibling.remove();m.after(q)};
 function hello(small){
   let last=-1;const q=el("p",{class:"qt","aria-live":"polite"}),f=el("span",{class:"cell","aria-hidden":"true"});
-  const spin=()=>{let i;do i=Math.floor(Math.random()*QT.length);while(QT.length>1&&i===last);last=i;q.textContent=QT[i];const [e,m]=FACE[Math.floor(Math.random()*FACE.length)];
-    f.innerHTML=`<svg viewBox="0 0 100 100"><ellipse cx="50" cy="54" rx="44" ry="38" class="c1"/><ellipse cx="50" cy="55" rx="31" ry="25" class="c2"/><circle cx="28" cy="64" r="5" class="ck"/><circle cx="72" cy="64" r="5" class="ck"/><path d="${e}" class="ey"/><path d="${m}" class="mo"/></svg>`;f.classList.remove("hop");void f.offsetWidth;f.classList.add("hop")};
-  spin();return el("button",{type:"button",class:"hello"+(small?" sm":""),onclick:spin,title:"換一句"},f,q,el("span",{class:"mut"},"點我換一句"));
+  const mad=small&&window.Cell?.L&&Cell.mad(),QS=mad?Cell.L.home.x:QT;
+  const spin=()=>{let i;do i=Math.floor(Math.random()*QS.length);while(QS.length>1&&i===last);last=i;q.textContent=QS[i];f.innerHTML=rbcs(mad?4+Math.floor(Math.random()*2):Math.floor(Math.random()*4));f.classList.remove("hop");void f.offsetWidth;f.classList.add("hop")};
+  spin();return el("button",{type:"button",class:"hello"+(small?" sm":"")+(mad?" mad":""),onclick:spin,title:"換一句"},f,q,el("span",{class:"mut"},"點我換一句"));
 }
 const V={
   cram,
@@ -639,7 +644,7 @@ const V={
     const items=[];
     for(const k of due()){const [a,b]=k.split("/");if(!subject(a))continue;try{const d=await chapter(a,b),q=d.qs.find(q=>q.key===k),card=d.cards.find(c=>c.key===k);if(q)items.push({q});else if(card)items.push({card})}catch{}}
     const total=Object.keys(S.cards).length;
-    return [el("h1",{},"今日複習"),items.length?drill(items.slice(0,60),()=>badge()):el("p",{},total?`今天沒有到期的項目。排程裡有 ${total} 項，到期當天會出現在這裡。`:"還沒有複習排程。做過的題目和必背卡會自動排進來。"),items.length?null:el("a",{class:"btn",href:"#/"},"回首頁")];
+    return [el("h1",{},"今日複習"),items.length?drill(items.slice(0,60),()=>badge()):el("p",{},total?`今天沒有到期的項目。排程裡有 ${total} 項，到期當天會出現在這裡。`:"還沒有複習排程。做過的題目和必背卡會自動排進來。"),!items.length&&total?window.Cell?.quip("free",3):null,items.length?null:el("a",{class:"btn",href:"#/"},"回首頁")];
   },
   async search(){setTimeout(()=>Find.open());return V.home()},
   async find(g,v){g=decodeURIComponent(g||"");v=decodeURIComponent(v||"");const l=await Find.set(g,v);return [el("h1",{},g==="one"?"練這一題":`「${v}」的${g}`),l.length?drill(l.map(q=>({q}))):el("p",{},"找不到這些題目。",el("button",{class:"btn",onclick:()=>Find.open(g==="one"?"":v)},"重新搜尋"))]},
@@ -669,7 +674,7 @@ const V={
       Cloud.sign(kind,em.value.trim(),pw.value).then(x=>{if(x==="confirm"){say("註冊完成，請到信箱點確認連結後再登入。");return}return Cloud.sync(S,use).then(route)}).catch(e=>say(/invalid login/i.test(e.message)?"信箱或密碼不對。":/already/i.test(e.message)?"這個信箱已經註冊過，請直接登入。":"沒有成功："+e.message,1))}},
       el("div",{class:"fld"},el("label",{for:"em"},"Email"),em),el("div",{class:"fld"},el("label",{for:"pw"},"密碼（至少 8 碼，不要和其他網站共用）"),pw),el("div",{class:"tabs"},el("button",{class:"pri",value:"in"},"登入"),el("button",{value:"up"},"註冊新帳號"))),msg];
   },
-  none(){return [el("h1",{},"找不到這一頁"),el("a",{class:"btn",href:"#/"},"回首頁")]}
+  none(){return [el("h1",{},"找不到這一頁"),window.Cell?.quip("none",2),el("a",{class:"btn",href:"#/"},"回首頁")]}
 };
 function checkPack(p){
   if(!p||typeof p.name!=="string"||!p.name||!Array.isArray(p.chapters))return "缺少 name 或 chapters。";
@@ -706,4 +711,4 @@ addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()===
 $(".skip").onclick=e=>{e.preventDefault();main.focus()};
 if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
 (async()=>{try{IX=await get("data/index.json",1);BASE=IX.subjects;$(".brand").textContent=IX.title;await loadPacks();try{QT=await get("data/quotes.json",1)}catch{}const acc=$("#acc"),lab=()=>{acc.textContent=!Cloud.user?"登入":{busy:"同步中",err:"同步失敗",ok:"已同步"}[Cloud.state]||"帳號"};try{Cloud.init(await get("data/cloud.json",1),lab)}catch{}acc.hidden=!Cloud.ready;lab();window.IXok=1;Cloud.sync(S,m=>{S={...S,...m};save();route()}).catch(()=>{});$("#mbtn").onclick=music;$("#mbtn").replaceChildren(ICON("music"));$("#sbtn").prepend(ICON("search"));$("#sbtn").onpointerenter=()=>Find.build().catch(()=>{});$("#theme").onclick=()=>{S.theme=dark()?"light":"dark";save();mode();if(/\/map$/.test(location.hash))route()};sysDark.onchange=()=>mode();mode();
-  document.querySelectorAll("#mode button").forEach(b=>b.onclick=()=>{mode(b.value);if(location.hash==="#/"||!location.hash)route();else location.hash="#/"});if(early)Find.open();await route()}catch(e){main.textContent="網站資料載入失敗，請重新整理。"}})();
+  document.querySelectorAll("#mode button").forEach(b=>b.onclick=()=>{mode(b.value);if(location.hash==="#/"||!location.hash)route();else location.hash="#/"});if(early)Find.open();await Cell.start();await route()}catch(e){main.textContent="網站資料載入失敗，請重新整理。"}})();

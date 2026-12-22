@@ -201,3 +201,15 @@ footer{max-width:980px;margin:0 auto;padding:18px 20px 34px;display:flex;flex-wr
 .scs{margin-bottom:14px}
 
 .scope{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}.sw{display:inline-flex;align-items:center;gap:10px;cursor:pointer;min-height:44px;font-size:16px}.sw input{position:absolute;opacity:0;width:1px;height:1px}.sw i{width:46px;height:27px;flex:none;border-radius:14px;background:var(--line);position:relative;transition:background .18s}.sw i::after{content:"";position:absolute;left:3px;top:3px;width:21px;height:21px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.35);transition:transform .18s}.sw input:checked+i{background:var(--vein)}.sw input:checked+i::after{transform:translateX(19px)}.sw input:focus-visible+i{outline:3px solid var(--vein);outline-offset:3px}.start .sw+p{margin:0}
+
+/* 小紅血球：窄畫面蓋在頁首上，寬畫面站在右下空白處，都不會蓋到題目 */
+.quip{display:flex;align-items:center;gap:12px;margin:14px 0;font-weight:600}.quip .cell{flex:0 0 44px}.pets{color:var(--mut);margin-left:auto}.pets select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:2px 6px}
+.pop{position:fixed;z-index:20;top:4px;left:50%;width:min(520px,calc(100vw - 12px));min-height:46px;display:flex;align-items:center;gap:10px;padding:4px 6px 4px 12px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 6px 20px #0003;transform:translateX(-50%);animation:popin .32s cubic-bezier(.2,.9,.3,1.2)}
+.pop .cell{flex:0 0 36px}.pop p{margin:0;flex:1;font-size:15px;line-height:1.35;font-weight:600}.pop button{min-width:40px;min-height:40px;padding:0;border:0;background:none;color:var(--mut)}.pop.bye{opacity:0;transition:opacity .24s}
+@keyframes popin{from{opacity:0;margin-top:-50px}}
+@media(min-width:1500px){.pop{top:auto;left:auto;right:18px;bottom:18px;width:232px;transform:none;flex-wrap:wrap;padding:12px}.pop .cell{flex-basis:52px}.pop button{margin-left:auto;order:-1;position:absolute;top:4px;right:4px}.pop p{flex-basis:100%}@keyframes popin{from{opacity:0;translate:0 30px}}}
+@media(prefers-reduced-motion:reduce){.pop{animation:none}}@media print{.pop,.quip{display:none}}
+.pets{white-space:nowrap}.pets select{width:auto;display:inline-block;min-height:0}@media(max-width:560px){.pets{margin-left:0}}
+/* 衝刺模式：生氣的紅血球 */
+.mad .c1{fill:#c4281d}.mad .c2{fill:#a31c13}.pop.mad{border:2px solid #c4281d}.pop.mad .cell,.hello.mad:hover .cell svg{animation:grr .09s linear 5 alternate}@keyframes grr{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}@media(prefers-reduced-motion:reduce){.pop.mad .cell,.hello.mad:hover .cell svg{animation:none}}
+.c1.sp{stroke:#c4281d;stroke-width:5;stroke-linejoin:round}.ans~div .quip,.drill .qcard .quip{margin:12px 0 4px}.quip .cell{animation:hopin .3s}.quip.mad .cell{animation:grr .09s linear 5 alternate}@keyframes hopin{from{transform:translateY(10px) scale(.8)}}@media(prefers-reduced-motion:reduce){.quip .cell,.quip.mad .cell{animation:none}}
