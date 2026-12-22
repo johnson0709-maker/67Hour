@@ -1,0 +1,437 @@
+[
+{
+"id": "w13a-1",
+"source": "考古 W13上",
+"num": 1,
+"stem": "Five days ago a 65-year-old woman with lower urinary tract infection began taking ampicillin. She now has a fever and severe diarrhea. Of the organisms listed, which one is MOST likely to be the cause of the diarrhea?",
+"options": [
+"Clostridium difficile",
+"Bacteroides fragilis",
+"Proteus mirabilis",
+"Bordetella pertussis"
+],
+"answer": 0,
+"explain": "用抗生素後腹瀉 → C. difficile。抗生素殺掉正常菌叢，抗藥的它趁機長大並產生 toxin A、B。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-2",
+"source": "考古 W13上",
+"num": 2,
+"stem": "Each of the following statements concerning clostridia is correct EXCEPT:",
+"options": [
+"Pathogenic clostridia are found both in the soil and in the normal flora of the colon.",
+"Antibiotic-associated (pseudomembrane) colitis is due to a toxin produced by Clostridium difficile.",
+"Anaerobic conditions at the wound site are not required to cause tetanus, because spores will form in the presence of oxygen.",
+"Botulism, which is caused by ingesting preformed toxin, can be prevented by boiling food prior to eating."
+],
+"answer": 2,
+"explain": "破傷風菌是絕對厭氧菌，傷口必須**缺氧**，孢子才會萌發並產毒。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-3",
+"source": "考古 W13上",
+"num": 3,
+"stem": "The MOST important protective function of the antibody stimulated by tetanus immunization is:",
+"options": [
+"To opsonize the pathogen (Clostridium tetani)",
+"To prevent growth of the pathogen",
+"To prevent adherence of the pathogen",
+"To neutralize the toxin of the pathogen"
+],
+"answer": 3,
+"explain": "破傷風是毒素病，疫苗是類毒素 (toxoid)，誘導**中和毒素**的 IgG。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-4",
+"source": "考古 W13上",
+"num": 4,
+"stem": "A 70-year-old man who underwent bowel surgery for colon cancer 3 days ago. He now has a fever and abdominal pain. You are concerned that he may have peritonitis. Which one of the following pairs of organisms is MOST likely to be cause?",
+"options": [
+"Bacteroides fragilis and Klebsiella pneumoniae",
+"Bordetella pertussis and Salmonella enteritidis",
+"Actinomyces israelli and Yersinia enterocolitica",
+"Clostridium botulinum and Shigella dysenteriae"
+],
+"answer": 0,
+"explain": "腸手術後腹膜炎是混合感染：厭氧的 B. fragilis 加上兼性厭氧的腸內菌（Klebsiella、E. coli）。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-5",
+"source": "考古 W13上",
+"num": 5,
+"stem": "A young man suffers major soft tissue injury and open fractures of his right leg after a motorcycle accident. One day later, he has a temperature of 38°C, increased heart rate, sweating, and restlessness. On examination the leg is swollen and tense, with thin, dark serous fluid draining from white, and shining. Crepitus can be felt in the leg. His hematocrit is 20% (approximately 50% of normal) while his circulating hemoglobin is normal. His serum shows free hemoglobin. Which of the following microorganisms is the MOST likely cause of this infection?",
+"options": [
+"Clostridium tetani",
+"Staphylococcus aureus",
+"Bacillus anthracis",
+"Streptococcus pyogene",
+"Clostridium perfringens"
+],
+"answer": 4,
+"explain": "開放性骨折＋捻髮音 (crepitus)＋溶血 → 氣性壞疽，C. perfringens 的 **alpha toxin (lecithinase)** 分解細胞膜。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-6",
+"source": "考古 W13上",
+"num": 6,
+"stem": "What is the pathogenesis of subunit A of diphtheria toxin that kills cells?",
+"options": [
+"Inactivating EF-2 and therefore inhibits protein synthesis",
+"Inhibiting GTPase",
+"Inhibiting RNA polymerase",
+"Activating adenylyl cyclase (AC)"
+],
+"answer": 0,
+"explain": "白喉毒素 A 次單元把 EF-2 ADP-ribosylate，停掉蛋白質合成。Pseudomonas exotoxin A 機轉相同。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-7",
+"source": "考古 W13上",
+"num": 7,
+"stem": "Which of the following statements about Clostridium tetani causing neonatal tetanus is correct?",
+"options": [
+"Infection through mother’s placenta at the time of birth",
+"Infection through the mother’s birth canal at the time of birth",
+"Infection through the mother’s stool at the time of birth",
+"Infection through the mother’s urine at the time of birth",
+"Infection through the umbilical cord at the time of birth"
+],
+"answer": 4,
+"explain": "新生兒破傷風從**臍帶殘端**感染，常因不潔器械剪臍。母親有抗體（IgG 過胎盤）可保護。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-8",
+"source": "考古 W13上",
+"num": 8,
+"stem": "Five hours after eating fried rice at a restaurant, a 24-year-old woman and her husband both developed nausea, vomiting, and diarrhea. Which one of the following organism is the MOST likely to be involved?",
+"options": [
+"Clostridium perfringens",
+"Enterotoxigenic Escherichia coli",
+"Bacillus cereus",
+"Salmonella typhi"
+],
+"answer": 2,
+"explain": "炒飯＋數小時內嘔吐腹瀉 → Bacillus cereus，毒素耐熱。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-9",
+"source": "考古 W13上",
+"num": 9,
+"stem": "造成 pseudomembranous enterocolitis 之主要病原菌為：",
+"options": [
+"Clostridium perfringens",
+"Clostridium botulinum",
+"Clostridium tetani",
+"Clostridium difficile"
+],
+"answer": 3,
+"explain": "偽膜性結腸炎 = C. difficile。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-10",
+"source": "考古 W13上",
+"num": 10,
+"stem": "下列有關 Botulinum neurotoxin 之敘述何者不正確？",
+"options": [
+"Neurotoxin",
+"Acid stable",
+"Protease resistant",
+"100°C stable"
+],
+"answer": 3,
+"explain": "肉毒毒素**不耐熱**，100°C 煮沸 10 分鐘就破壞；它耐酸、耐蛋白酶，所以能通過胃。耐熱的是孢子。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-11",
+"source": "考古 W13上",
+"num": 11,
+"stem": "Infant botulism 是由於 infection by Clostridium botulinum，則細菌產生的毒素在何處最多？",
+"options": [
+"血清",
+"唾液",
+"腸道",
+"呼吸道"
+],
+"answer": 2,
+"explain": "嬰兒肉毒症是吃進**孢子**（如蜂蜜），在腸道萌發產毒，所以毒素在腸道最多。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-12",
+"source": "考古 W13上",
+"num": 12,
+"stem": "Clostridium difficile 引起之 pseudomembranous enterocolitis 用何種藥物治療最佳？",
+"options": [
+"Vancomycin",
+"Penicillin",
+"Kanamycin",
+"Streptomycin"
+],
+"answer": 0,
+"explain": "Vancomycin 口服不吸收，直接作用在腸腔。現行指引首選 fidaxomicin 或口服 vancomycin。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-13",
+"source": "考古 W13上",
+"num": 13,
+"stem": "Infection caused by anaerobes are:",
+"options": [
+"Usually confined to abdomen",
+"Never seen in lungs because of its excellent blood supply",
+"Mixed",
+"Rapidly progressive"
+],
+"answer": 2,
+"explain": "厭氧菌感染常是多菌混合：好氧菌先耗掉氧氣，替厭氧菌鋪路。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-14",
+"source": "考古 W13上",
+"num": 14,
+"stem": "Specific organisms that are considered strict anaerobes include:",
+"options": [
+"E.coli and Streptococcus pneumonia",
+"Bacteroides and Klebsiella",
+"Fusobacterium and Clostridium",
+"Peptostreptococcus and Nocardia"
+],
+"answer": 2,
+"explain": "Fusobacterium 與 Clostridium 都是絕對厭氧菌。Klebsiella、E. coli 兼性厭氧；Nocardia 絕對需氧。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-15",
+"source": "考古 W13上",
+"num": 15,
+"stem": "Which of the following about Clostridium botulinum is not correct?",
+"options": [
+"Botulism toxin is the most poisonous substance known",
+"Botulism toxin is heat resistant",
+"Infant botulism may cause infant death",
+"Adult food-born botulism need long term care for recovery"
+],
+"answer": 1,
+"explain": "肉毒毒素怕熱。它是已知最毒的生物毒素。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-16",
+"source": "考古 W13上",
+"num": 16,
+"stem": "Which of the following about Clostridium tetani is not correct?",
+"options": [
+"Terminal spore and drumstick appearance",
+"Opisthotonos is a characteristic in tetanus patients",
+"Clinical tetanus does not induce immunity",
+"No vaccine available for preventing tetanus"
+],
+"answer": 3,
+"explain": "破傷風有類毒素疫苗（DTaP、Td）。得過病不會免疫，因為毒素量太少，不足以引起免疫反應。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-17",
+"source": "考古 W13上",
+"num": 17,
+"stem": "Which of the following about Clostridium perfringens is not correct?",
+"options": [
+"Spores are almost never seen",
+"Produce gas in tissue",
+"Grow well in simple nutrient media",
+"Few granulocytes in wound"
+],
+"answer": 2,
+"explain": "厭氧菌需要含還原劑的營養培養基，簡單培養基長不好。傷口中白血球少，是因為毒素溶解了它們。",
+"note": "C. perfringens 其實生長很快、在血液培養基上有雙層溶血環；這題照共筆選 (C)。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "w13a-18",
+"source": "考古 W13上",
+"num": 18,
+"stem": "Which of the following about pseudomembranous enterocolitis is not correct?",
+"options": [
+"Also known as antibiotic-associated diarrhea",
+"95% caused by C.difficile",
+"Diagnosis by endoscope",
+"Enterotoxin A is more toxic than cytotoxin (toxin B)"
+],
+"answer": 3,
+"explain": "Toxin B（細胞毒素）的毒性比 toxin A（腸毒素）強很多。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "f108-27",
+"source": "108 期末考古",
+"num": 27,
+"stem": "Which of following bacteria is not anaerobe?",
+"options": [
+"Clostridium difficile",
+"Porphyromonas gingivalis",
+"Propionibacterium acnes",
+"Leptospira interrogans"
+],
+"answer": 3,
+"explain": "Leptospira 是絕對需氧菌。另外三者厭氧或耐氧厭氧。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "f108-28",
+"source": "108 期末考古",
+"num": 28,
+"stem": "Which is the major pathogen for causing antibiotic-associated diarrhea?",
+"options": [
+"Clostridium difficile",
+"Clostridium perfringens",
+"Clostridium tetani",
+"Clostridium botulinum"
+],
+"answer": 0,
+"explain": "抗生素相關腹瀉 → C. difficile。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "f108-29",
+"source": "108 期末考古",
+"num": 29,
+"stem": "Which is the major diagnosis tool for “Tetanus” in clinic?",
+"options": [
+"Ab-Ag based technique",
+"Bacterial culture",
+"Microscopic observation",
+"Clinical presentation"
+],
+"answer": 3,
+"explain": "破傷風靠**臨床表現**診斷（牙關緊閉、角弓反張），菌難養、毒素難測。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "f108-30",
+"source": "108 期末考古",
+"num": 30,
+"stem": "What is the action of botulinum toxin?",
+"options": [
+"Inhibition of the neurotransmitter, GABA",
+"Inhibition of the neurotransmitter, Acetylcholine",
+"Activation of the neurotransmitter, GABA",
+"Activation of the neurotransmitter, Acetylcholine"
+],
+"answer": 1,
+"explain": "肉毒毒素切斷 SNARE，抑制 **acetylcholine** 釋放 → 弛緩性麻痺。破傷風毒素抑制 GABA／glycine 釋放 → 痙攣性麻痺。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "f108-31",
+"source": "108 期末考古",
+"num": 31,
+"stem": "About Clostridium perfringens, which of following statement is WRONG?",
+"options": [
+"Gram-positive anaerobe",
+"Contain flagella",
+"Cause gas gangrene",
+"Have many lethal toxins for damaging tissue"
+],
+"answer": 1,
+"explain": "C. perfringens **沒有鞭毛**、不會動。會游走的是 C. septicum、C. tetani。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+},
+{
+"id": "f108-32",
+"source": "108 期末考古",
+"num": 32,
+"stem": "About Bacteroides fragilis, which of following statement is WRONG?",
+"options": [
+"Gram-positive anaerobe",
+"Can be isolated on bacteroides bile-esculin agar.",
+"A normal flora in human gastrointestinal tract",
+"Can cause pleuropulmonary, intraabdominal, genital, and skin and soft-tissue infections characterized. by abscess formation"
+],
+"answer": 0,
+"explain": "B. fragilis 是革蘭氏**陰性**厭氧桿菌，莢膜促成膿瘍，耐 20% 膽汁。",
+"tags": [
+"梭菌與厭氧菌",
+"革蘭氏陽性桿菌與厭氧菌"
+]
+}
+]

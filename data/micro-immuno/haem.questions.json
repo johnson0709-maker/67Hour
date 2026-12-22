@@ -1,0 +1,512 @@
+[
+{
+"id": "w121-1",
+"source": "考古 W12-1",
+"num": 1,
+"stem": "Which of the following bacterium is a small gram-negative bacillus with capsule that leads bacterial meningitis in infants before development of its vaccine?",
+"options": [
+"Brucella abortus",
+"Francisella tularensis",
+"Pasteurella multocida",
+"Neisseria meningitides",
+"Haemphilus influenzae Type b"
+],
+"answer": 4,
+"explain": "幼兒腦膜炎＋小型 G(−) 桿菌＋莢膜 → Hib，結合型疫苗普及後大減。",
+"note": "選項 (D) 的腦膜炎雙球菌是球菌，不是桿菌。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-3",
+"source": "考古 W12-1",
+"num": 3,
+"stem": "軟性下疳是一種經由性行為傳染的疾病，生殖器周圍會有破爛性潰傷，有明顯腫脹及觸痛產生，下列何者正確？",
+"options": [
+"病原 Neisseria gonorrhoeae",
+"利用 VDRL 或來 RPR 偵測患者體內有無特殊抗體",
+"病原為 Haemophilus ducreyi",
+"病原為 Treponema pallidum subspecies pallidum"
+],
+"answer": 0,
+"explain": "軟性下疳 (chancroid) 由 H. ducreyi 造成，**會痛**。硬下疳 (chancre) 是梅毒，不痛。VDRL／RPR 是梅毒的篩檢。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-4",
+"source": "考古 W12-1",
+"num": 4,
+"stem": "All of the following are cause of sexually transmitted disease except:",
+"options": [
+"Francisella",
+"Neisseria",
+"Haemophilus",
+"All of above"
+],
+"answer": 0,
+"explain": "Francisella 造成兔熱病，靠接觸動物與蜱蟲。Neisseria → 淋病；H. ducreyi → 軟性下疳。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-5",
+"source": "考古 W12-1",
+"num": 5,
+"stem": "生長繁殖時，需要 X、V 因子的細菌是：",
+"options": [
+"Haemophilus",
+"Yersinia",
+"Bordetella",
+"Legionella"
+],
+"answer": 1,
+"explain": "X factor = hemin；V factor = NAD。Haemophilus 需要這兩者，所以用巧克力培養基。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-6",
+"source": "考古 W12-1",
+"num": 6,
+"stem": "感染後會造成軟性下疳 (chancroid) 的細菌是：",
+"options": [
+"Actinetobacter",
+"Haemophilus",
+"Bordetella",
+"Brucella"
+],
+"answer": 1,
+"explain": "H. ducreyi → chancroid。\"ducreyi\" 可記成「度可瑞」，You **do cry** with ducreyi（會痛）。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-7",
+"source": "考古 W12-1",
+"num": 7,
+"stem": "在培養基上可以讓流感嗜血桿菌 (Haemophilus influenzae) 形成衛星現象的細菌是：",
+"options": [
+"Pseudomonas aeruginosa",
+"Staphylococcus aureus",
+"Actinetobacter baumanii",
+"Streptococcus pyogenes"
+],
+"answer": 0,
+"explain": "S. aureus 溶血釋出 X factor，自己又分泌 V factor，H. influenzae 就長在它旁邊，稱 satellite phenomenon。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-8",
+"source": "考古 W12-1",
+"num": 8,
+"stem": "針對流感嗜血桿菌 (Haemophilus influenzae) type b capsule 所造成幼兒細菌性腦膜炎的疫苗接種，建議在幼兒的出生後的什麼時候施打較為合適？",
+"options": [
+"出生後兩個月",
+"三歲以上",
+"六歲以上",
+"十歲以上"
+],
+"answer": 2,
+"explain": "Hib **結合型疫苗**從 2 個月開始打。純多醣疫苗對 18 個月以下無效，因為嬰兒對多醣（T-independent）抗原反應差。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-9",
+"source": "考古 W12-1",
+"num": 9,
+"stem": "針對流感嗜血桿菌 (Haemophilus influenzae) type b capsule 的成分不包括下列哪一項？",
+"options": [
+"Ribose",
+"Phosphate",
+"Xylose",
+"Ribitol"
+],
+"answer": 1,
+"explain": "Hib 莢膜是 PRP：polyribosyl-**ribitol phosphate**，成分是核糖、核糖醇、磷酸。沒有木糖 (xylose)。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-10",
+"source": "考古 W12-1",
+"num": 10,
+"stem": "布氏桿菌 (Brucella) 感染在豬身上的菌種是下列哪一種？",
+"options": [
+"Brucella abortus",
+"Brucella suis",
+"Brucella ovis",
+"Brucella canis"
+],
+"answer": 1,
+"explain": "B. suis → 豬；abortus → 牛；melitensis → 羊；canis → 狗。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-11",
+"source": "考古 W12-1",
+"num": 11,
+"stem": "Haemophilus influenzae 中致病力最強之血清型為：",
+"options": [
+"Serotype a",
+"Serotype b",
+"Serotype c",
+"Serotype d"
+],
+"answer": 2,
+"explain": "Type b 的 PRP 莢膜抗吞噬，侵襲力最強。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-12",
+"source": "考古 W12-1",
+"num": 12,
+"stem": "以下有關流感嗜血桿菌敘述，下列何者正確？",
+"options": [
+"常引起兒童之流行性感冒",
+"不屬於人類上呼吸道之正常菌叢",
+"可引起幼兒腦膜炎",
+"此菌之毒力來自外毒素"
+],
+"answer": 1,
+"explain": "H. influenzae 不引起流感，名字是歷史誤會。它是上呼吸道常見菌叢，毒力靠莢膜與 LPS，不是外毒素。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-13",
+"source": "考古 W12-1",
+"num": 13,
+"stem": "流感嗜血性桿菌 (Haemophilus influenzae) 可導致：",
+"options": [
+"小兒風溼性心臟病",
+"小兒上呼吸道感染及腦膜炎",
+"化膿性咽喉炎",
+"非典型肺炎"
+],
+"answer": 2,
+"explain": "小兒上呼吸道感染與腦膜炎。風濕性心臟病與化膿性咽炎是 S. pyogenes；非典型肺炎是 Mycoplasma 等。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-14",
+"source": "考古 W12-1",
+"num": 14,
+"stem": "軟性下疳的致病菌為何？",
+"options": [
+"博德氏桿菌",
+"布魯氏桿菌",
+"杜克氏嗜血桿菌",
+"法蘭西氏桿菌"
+],
+"answer": 2,
+"explain": "杜克氏嗜血桿菌 (H. ducreyi)。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-15",
+"source": "考古 W12-1",
+"num": 15,
+"stem": "下列有關流感嗜血性桿菌之敘述，何者不正確？",
+"options": [
+"革蘭氏陰性桿菌",
+"為引起小孩腦膜炎之重要病原菌之一",
+"以 A 型引起的感染最嚴重",
+"目前已有利用菌體製作而成的死疫苗"
+],
+"answer": 1,
+"explain": "最嚴重的是 **b 型**，不是 A 型。",
+"note": "(D) 寫「菌體死疫苗」也不精確，現用的是莢膜多醣結合型疫苗。最明顯的錯誤是 (C)。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-16",
+"source": "考古 W12-1",
+"num": 16,
+"stem": "金黃色葡萄球菌能夠溶解紅血球而提供生長 H. influenzae 所需的物質，請問這種現象稱為：",
+"options": [
+"Transformation phenomenon",
+"Satellite phenomenon",
+"Enhancement phenomenon",
+"Conjugation phenomenon"
+],
+"answer": 0,
+"explain": "S. aureus 旁邊長出 H. influenzae 小菌落 = satellite phenomenon。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-17",
+"source": "考古 W12-1",
+"num": 17,
+"stem": "A 2-year-old boy who missed several scheduled immunizations presents a high fever, irritability, and a stiff neck. Fluid from a spinal tap reveals 20,000 white blood cells per milliliter with 85% polymorphonuclear cells. Gram-stain evaluation of the fluid reveals small pleomorphic gram-negative rods that grow on chocolate agar. Which of the following agents is the most likely cause?",
+"options": [
+"Haemophilus Influenzae type b",
+"Brucella abortus",
+"Francisella tularensis",
+"Pasteurella multocida",
+"Neisseria meningitides"
+],
+"answer": 2,
+"explain": "未完整接種的 2 歲男孩＋化膿性腦膜炎＋多形性小 G(−) 桿菌＋巧克力培養基 → Hib。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-18",
+"source": "考古 W12-1",
+"num": 18,
+"stem": "Which of the following statements for Pasteurellaceae Family is FALSE?",
+"options": [
+"Small gram-negative bacilli or cocco-bacilli.",
+"Fastidious grown pathogens need to culture on enriched media for isolation.",
+"Haemophilus species including H. ducreyi and H. aegyptius are mouth flora and will not cause human diseases.",
+"Aggregatibacter species mouth flora and occasionally causes subacute endocarditis.",
+"Pasteurella multocida infects human by bites from cats and dog."
+],
+"answer": 2,
+"explain": "H. ducreyi（軟性下疳）和 H. aegyptius（化膿性結膜炎）都會致病。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-19",
+"source": "考古 W12-1",
+"num": 19,
+"stem": "Which of the following statements for whooping cough is FALSE?",
+"options": [
+"The causative agent of whooping cough is Bordetella pertussis.",
+"It was one of the major pediatric diseases, but current infections are found in adolescents and adults.",
+"The highly contagious phase is the paroxysmal phase.",
+"The causative pathogen produces toxins to increase respiratory secretion.",
+"Prophylaxis for family members of a symptomatic patient is necessary because the illness is usually unrecognized during contagious period."
+],
+"answer": 2,
+"explain": "百日咳傳染力最強的是**黏膜期 (catarrhal phase)**，那時像感冒，最容易忽略。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-20",
+"source": "考古 W12-1",
+"num": 20,
+"stem": "Which of the following statements of toxins produced by Bordetella pertussis is TRUE?",
+"options": [
+"Pertactin binds to lipid receptors on ciliated respiratory cells.",
+"Only lipid A is found in lipopolysaccharides of Bordetella pertussis.",
+"S1 subunit of pertussis toxin down-regulates the activity of adenylate cyclase to promote mucus production.",
+"Tracheal cytotoxin targets to ciliated epithelial cells and impair the regeneration of damaged cells.",
+"Dermonecrotic toxin stimulates cytokine release."
+],
+"answer": 3,
+"explain": "TCT 是 peptidoglycan 片段，讓纖毛停擺並抑制細胞再生。(C) 錯在方向：S1 讓 Giα 失效，adenylate cyclase 活性**上升**。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-21",
+"source": "考古 W12-1",
+"num": 21,
+"stem": "Which of the following statements for tularemia and brucellosis is TRUE?",
+"options": [
+"Major transmission for both is caused by domestic cat/dog bite or scratch.",
+"Both causing agents are genetic closely related and zoonotic pathogens.",
+"Specimen inoculation on a blood agar for overnight culture is a standard method for lab diagnosis.",
+"The most common symptom of tularemia is ulcer glandular with cutaneous ulcer and swollen lymph node and that of brucellosis is undulant fever.",
+"These two diseases are common in Taiwan."
+],
+"answer": 3,
+"explain": "兔熱病最常見是 ulceroglandular 型；布氏桿菌病是波狀熱。兩菌在分類上無親緣關係，也都長得慢，隔夜培養看不到。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "w121-22",
+"source": "考古 W12-1",
+"num": 22,
+"stem": "Which of the following statements for Legionella pneumophilia is FALSE?",
+"options": [
+"An intracellular pathogen can survive inside of macrophage.",
+"Can cause Pontiac fever with high mortality in the elder people.",
+"Fastidious bacteria can grow in the media with L-cysteine and iron.",
+"Natural habitats are in the water.",
+"Sporadic and epidemic legionellosis has worldwide distribution."
+],
+"answer": 1,
+"explain": "Pontiac fever 是**輕症、自限**，不會死人。高死亡率的是 Legionnaires' disease（肺炎）。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "f108-1",
+"source": "108 期末考古",
+"num": 1,
+"stem": "Which of the following statements for Pasteurellaceae Family is False？",
+"options": [
+"Small gram-negative cocci or cocco-bacilli",
+"Pasteurella multocida infects human by bites from ticks of cats or dogs",
+"Aggregatibacter species is the mouth flora and occasionally cause subacute endocarditis",
+"Pathogens need to culture on simple complex media for isolation",
+"Haemophilus species including H. ducreyi and H. aegyptius are mouth flora and cause human diseases in occasion"
+],
+"answer": [
+1,
+3
+],
+"any": 1,
+"explain": "Pasteurella multocida 靠貓狗**咬傷、抓傷**傳染，不是蜱。",
+"note": "(D) 說用 simple media 也錯，Pasteurellaceae 挑剔，要營養豐富的培養基。兩個都是錯誤敘述。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "f108-2",
+"source": "108 期末考古",
+"num": 2,
+"stem": "Which of the following statements for whooping cough is True？",
+"options": [
+"The causative agent of whooping cough is Brucella pertussis",
+"The paroxysmal phase is highly contagious",
+"It is one of major pediatric diseases because of the lack of prevention",
+"The causative pathogen contains endotoxins to stimulate cytokines releases",
+"Prophylaxis for family members of a symptomatic patient is necessary because the illness is usually unrecognized during contagious period"
+],
+"answer": [
+3,
+4
+],
+"any": 1,
+"explain": "(D) 百日咳菌的 LPS 可刺激細胞激素；(E) 傳染期症狀不明顯，家人需要預防性投藥。(A) 菌名錯；(B) 傳染力最強是黏膜期；(C) 有疫苗。",
+"note": "共筆答案是 D、E 都對。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "f108-3",
+"source": "108 期末考古",
+"num": 3,
+"stem": "Which of following statements of Haemophilus species is FALSE？",
+"options": [
+"H. ducreyi transmits by droplet and leads to the respiratory tract infection",
+"H. aegyptius is one of the cause agents of conjunctivitis",
+"H. influenzae type b results in epiglottitis",
+"H. parainfluenzae is the predominant in the mouth",
+"H. influenzae type b is rarely isolated in healthy children"
+],
+"answer": 0,
+"explain": "H. ducreyi 靠性接觸傳染，造成軟性下疳，和呼吸道無關。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "f108-4",
+"source": "108 期末考古",
+"num": 4,
+"stem": "Which of the following statements for tularemia and brucellosis is FALSE？",
+"options": [
+"Major transmission for both is mediated by contact of infected animals",
+"Both causing agents are potential agents of bioterrorism",
+"The most common symptom of tularemia us ulceroglandular with cutaneous ulcer and swollen lymph node and that of brucellosis is undulant fever",
+"Specimen inoculation on a blood agar for overnight culture is a standard method to diagnose both bacteria",
+"These two diseases are rare in Taiwan"
+],
+"answer": 3,
+"explain": "兩菌都長得慢（≥3 天到一週以上），Francisella 還需要 cysteine，隔夜血液培養看不到。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "f108-5",
+"source": "108 期末考古",
+"num": 5,
+"stem": "Which of the following statement for Legionella pneumophilia is TRUE？",
+"options": [
+"A bacterial pathogen can be destroyed by phagocytes",
+"Can cause Pontiac fever with high mortality in the elder people",
+"Sporadic and epidemic legionellosis has worldwide distribution",
+"Fastidious bacteria can only grow in the media with hemin and NAD",
+"Natural habitats are in the respiratory tract of human"
+],
+"answer": 2,
+"explain": "Legionella 散發與群聚都遍及全球。它在巨噬細胞內存活；需要 cysteine 與鐵（不是 hemin、NAD）；棲地是水。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+},
+{
+"id": "f108-6",
+"source": "108 期末考古",
+"num": 6,
+"stem": "A 2-year-old boy who missed several scheduled immunizations presents classical symptom of meningitis. Gram stain evaluation of the fluid reveals small pleomorphic gram-negative rods that grow on chocolate agar. It is known that this pathogen contains antiphagocytic capsule. What is the composition of capsule？",
+"options": [
+"Peptidoglycan",
+"Polyribitol phosphate",
+"Polypeptides",
+"Glycolipids"
+],
+"answer": 1,
+"explain": "這是 Hib，莢膜是 polyribitol phosphate (PRP)。",
+"tags": [
+"嗜血桿菌、博德氏菌與其他 G(−) 桿菌",
+"其他革蘭氏陰性菌"
+]
+}
+]

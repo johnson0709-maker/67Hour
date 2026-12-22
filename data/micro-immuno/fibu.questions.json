@@ -1,0 +1,334 @@
+[
+{
+"id": "w10a-14",
+"source": "考古 W10",
+"num": 14,
+"stem": "The viral genomic RNAs are divided into several segments within the viral particle, EXCEPT:",
+"options": [
+"Influenza A virus",
+"Hantavirus",
+"Lassa fever virus",
+"Ebola virus"
+],
+"answer": 3,
+"explain": "絲狀病毒（Ebola、Marburg）**不分段**。分段的記法：流感 8、hantavirus 3、arenavirus 2、reovirus 10–12。",
+"rep": [
+"考古 W10 第 1 題"
+],
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w10c-4",
+"source": "考古 W10",
+"num": 4,
+"stem": "Bats play important roles in the ecology of the following viruses EXCEPT ____.",
+"options": [
+"Hantavirus",
+"Ebola virus",
+"Rabies virus",
+"MERS CoV (Middle East respiratory syndrome coronavirus)"
+],
+"answer": 0,
+"explain": "Hantavirus 的宿主是**齧齒類**。Ebola、狂犬病、MERS-CoV 都和蝙蝠有關。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w10c-5",
+"source": "考古 W10",
+"num": 5,
+"stem": "Which of the following viruses is a neurotropic virus, and is associated with human psychiatric disorders, including schizophrenia（精神分裂）?",
+"options": [
+"Arenavirus",
+"Rabies virus",
+"Borna Disease Virus (BDV)",
+"Measles virus",
+"West Nile encephalitis virus"
+],
+"answer": 2,
+"explain": "Borna disease virus 具嗜神經性，曾被研究和精神疾病的關聯。",
+"note": "BDV 與思覺失調症的關聯目前證據不支持；考試照題意選 (C)。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w10c-6",
+"source": "考古 W10",
+"num": 6,
+"stem": "Arenavirdae, Bunyavirdae, and Filoviridae are virus with ____.",
+"options": [
+"＋RNA",
+"－RNA",
+"＋/－RNA",
+"All of the above",
+"None of the above"
+],
+"answer": 1,
+"explain": "三科都是有套膜的 (−)ssRNA。Arenavirus 與部分 bunyavirus 有 ambisense 片段，分類仍算負股。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w10c-7",
+"source": "考古 W10",
+"num": 7,
+"stem": "In the family of Arenaviridae, several strains of virus are the Old world subgenus such as .",
+"options": [
+"LCMV",
+"Lassa virus",
+"Lujo virus",
+"All of the above",
+"None of the above"
+],
+"answer": 3,
+"explain": "舊世界：LCMV、Lassa、Lujo。新世界：Junin、Machupo、Guanarito。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w10c-8",
+"source": "考古 W10",
+"num": 8,
+"stem": "Hantavirus causes a life threatening breathing problem called Hantavirus pulmonary syndrome. This virus is transmitted by ____.",
+"options": [
+"Mosquitos",
+"Tick",
+"Sandfly",
+"Rodent",
+"laboratory-acquire"
+],
+"answer": 3,
+"explain": "Hantavirus 是 bunyavirus 中的例外：不靠節肢動物，而是吸入**鼠類排泄物**的氣膠。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w10c-9",
+"source": "考古 W10",
+"num": 9,
+"stem": "Please answer the virus infection causing viral hemorrhagic fever.",
+"options": [
+"Hantavirus",
+"Lassa virus",
+"Ebola virus",
+"All of the above",
+"None of the above"
+],
+"answer": 3,
+"explain": "病毒性出血熱可由 arena-、bunya-、filo-、flavivirus 造成，三者都是。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w10c-10",
+"source": "考古 W10",
+"num": 10,
+"stem": "Rotavirus is the Reoviridae family of viruses. Please answer which description is INCORRECT?",
+"options": [
+"non-enveloped",
+"double capsid",
+"＋/－RNA",
+"vaccine available",
+"non-fatal"
+],
+"answer": 4,
+"explain": "輪狀病毒的水瀉可導致嚴重脫水**致死**，在開發中國家是幼兒死亡的重要原因。它無套膜、dsRNA、有口服疫苗。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w10c-11",
+"source": "考古 W10",
+"num": 11,
+"stem": "Marburg virus is the Filoviridae family of viruses. Please answer which description is INCORRECT:",
+"options": [
+"Helical nucleocapsid",
+"Cause hemorrhagic fever",
+"Vaccine available",
+"RNA virus",
+"Niemann-Pick C1 (NPC1) cholesterol transporter protein-mediated infection"
+],
+"answer": 2,
+"explain": "Marburg 沒有核准的疫苗。絲狀病毒靠 GP 結合內體的 NPC1 進入細胞質。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w10c-12",
+"source": "考古 W10",
+"num": 12,
+"stem": "Different hemorrhagic fever viruses act on the body in different ways, resulting to different symptoms. Which virus may cause the hemorrhagic fever with renal syndrome (HFRS)?",
+"options": [
+"Hantavirus",
+"Lassa fever virus",
+"Ebola virus",
+"Yellow fever virus"
+],
+"answer": 0,
+"explain": "Hantaan virus → HFRS（出血熱合併腎症候群）。Sin Nombre virus → HPS（肺症候群）。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w10c-13",
+"source": "考古 W10",
+"num": 13,
+"stem": "Due to the absence of vaccine against the virus and the impractical control of the rodent host population, keeping rodents out of homes and food supplies are improved are important for prevention the spread of ____.",
+"options": [
+"Ebola virus",
+"Norovirus",
+"Lassa fever virus",
+"Rotavirus"
+],
+"answer": 2,
+"explain": "題幹說「沒有疫苗、無法控制鼠群、要把老鼠隔在屋外」→ Lassa fever virus，宿主是老鼠。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w10c-14",
+"source": "考古 W10",
+"num": 14,
+"stem": "Which of the following viruses is the major cause of infantile gastroenteritis?",
+"options": [
+"Adenovirus",
+"Enterovirus",
+"Norovirus",
+"Rotavirus"
+],
+"answer": 3,
+"explain": "嬰幼兒嚴重腸胃炎的主因是 rotavirus；成人與全年齡群聚是 norovirus。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w10c-15",
+"source": "考古 W10",
+"num": 15,
+"stem": "Visions are spherical to pleomorphic, with a lipid envelope. A variable number of ribosome are generally present within virus particles. The viral genome consists of two single stranded, ambisense RNA molecules, L and B. What’s that virus?",
+"options": [
+"Hantavirus",
+"Lassa fever virus",
+"Norovirus",
+"Rotavirus"
+],
+"answer": 1,
+"explain": "顆粒內有**宿主核糖體**（電顯像沙粒）、兩段、ambisense → arenavirus，選項中是 Lassa。",
+"note": "題幹的 \"L and B\" 應為 **L and S**。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w10c-16",
+"source": "考古 W10",
+"num": 16,
+"stem": "下列何者病毒的核酸具有雙極性 RNA 的特徵？",
+"options": [
+"Hantavirus",
+"Ebola virus",
+"Lassa fever virus",
+"Retrovirus"
+],
+"answer": 2,
+"explain": "Ambisense：同一段 RNA 上兩個基因方向相反。Arenavirus（Lassa）與部分 bunyavirus（Phlebovirus）有此特徵。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w11-5",
+"source": "考古 W11",
+"num": 5,
+"stem": "Which of the following virus is the major cause of adult viral gastroenteritis?",
+"options": [
+"Rotavirus",
+"Enterovirus",
+"Hepatitis E virus",
+"Norovirus",
+"Adenovirus"
+],
+"answer": 3,
+"explain": "成人病毒性腸胃炎主因是 **norovirus**；嬰幼兒才是 rotavirus。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "f108-69",
+"source": "108 期末考古",
+"num": 69,
+"stem": "The worldwide primary viral cause of morbidity and mortality from diarrhea (108 官方答案)?",
+"accept": [
+"Norovirus",
+"Noroviruses",
+"諾羅病毒"
+],
+"explain": "108 期末的答案是 norovirus。若問**嬰幼兒**則是 rotavirus。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "f108-71",
+"source": "108 期末考古",
+"num": 71,
+"stem": "The most likely natural host for Ebola virus?",
+"accept": [
+"Bat",
+"Bats",
+"蝙蝠",
+"果蝠"
+],
+"explain": "自然宿主是蝙蝠，人與猴是意外宿主。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "f108-74",
+"source": "108 期末考古",
+"num": 74,
+"stem": "大多數 Bunyaviridae 是 arbovirus，唯一不靠節肢動物的例外是哪一種病毒？",
+"accept": [
+"Hantavirus",
+"漢他病毒",
+"Hanta virus"
+],
+"explain": "Hantavirus 的宿主是齧齒類，靠吸入排泄物的氣膠傳染。",
+"tags": [
+"絲狀、呼腸孤、本洋與沙狀病毒",
+"RNA 病毒"
+]
+}
+]

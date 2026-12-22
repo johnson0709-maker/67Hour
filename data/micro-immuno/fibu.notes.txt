@@ -1,0 +1,50 @@
+> **依據：** 今年共筆 W10-2（授課老師吳珊瑩）。期末配分 8 分。
+
+## 一頁重點
+
+【必背】分段數：filovirus ==不分段==；reovirus ==10–12 段==（rotavirus ==11==）；bunyavirus ==3 段 (L、M、S)==；arenavirus ==2 段 (L、S)==。
+
+【必背】四科中唯一沒有套膜、又是雙股 RNA 的是==reovirus==。
+
+【必背】Bunyavirus 多由節肢動物傳播，例外是==hantavirus==，靠吸入==鼠類排泄物==的氣膠。
+
+【必背】Hantaan virus → ==HFRS（出血熱腎症候群）==；Sin Nombre virus → ==HPS（肺症候群）==，宿主是==鹿鼠==。
+
+【必背】Arenavirus 顆粒內有==宿主核糖體==，電顯像沙粒；基因表現是==ambisense==。
+
+【必背】Rotavirus 腹瀉的毒素是==NSP4==，使 Ca²⁺ 湧入腸細胞、水分外流。
+
+【必背】Rotavirus 分型：==VP7== 決定 G 型、==VP4== 決定 P 型、==VP6== 決定 A–G 群（人類多為==A 群==）。
+
+【必背】Rotavirus 疫苗是==口服==，第一劑最早滿==6 週==。Rotarix 打==2 劑==、RotaTeq ==3 劑==。
+
+【必背】Ebola 與 Marburg 的宿主是==蝙蝠==，要在==BSL-4==操作，致死率 50–90%。
+
+【易錯陷阱】嬰幼兒腸胃炎主因是==rotavirus==，成人是==norovirus==。
+
+【易錯陷阱】LCMV 會侵犯==CNS==；Lassa 等出血熱==不會==造成 CNS 病灶。
+
+## 四科比較表
+
+| 科 | 套膜 | 核酸 | 段數 | 傳播 | 代表病 |
+|---|---|---|---|---|---|
+| Filovirus | 有 | (−)ssRNA | 1 | 蝙蝠、體液 | Ebola、Marburg 出血熱 |
+| Reovirus | 無 | dsRNA | 10–12 | 糞口；蜱 | 嬰兒腹瀉、Colorado tick fever |
+| Bunyavirus | 有 | (−)ssRNA | 3 | 蚊、蜱、蠅；鼠 (hanta) | HFRS、HPS、CCHF、La Crosse 腦炎 |
+| Arenavirus | 有 | ambisense ssRNA | 2 | 鼠類排泄物 | LCM、Lassa fever |
+
+## Ebola 為什麼會休克
+
+病毒感染單核球、巨噬細胞、樹突細胞 → 大量細胞激素 (cytokine storm)；同時破壞內皮細胞並抑制黏附蛋白 → 血管滲漏 → 水腫、出血、低血容量休克。最常見的出血在**腸胃道**。
+
+## Rotavirus 的活化
+
+飯後胃酸被緩衝，病毒活著到腸道 → 蛋白酶把 VP4 切成 VP5＋VP8 → 形成 **ISVP**，感染力大增 → 進入絨毛柱狀上皮 → 絨毛變鈍、NSP4 造成水瀉。脫水是致死原因，治療是補水與電解質。
+
+## Ambisense 怎麼運作
+
+S RNA 上兩個基因方向相反、中間有髮夾。先由基因體直接轉錄出 **N protein** 的 mRNA；要先複製出互補股 (antigenome)，才能轉錄**醣蛋白**的 mRNA。所以 N 是早期、醣蛋白是晚期。
+
+【臨床連結】Colorado tick fever 有==雙峰熱==，病毒躲在==紅血球==裡，病毒血症可持續數週到數月，所以康復後不能馬上捐血。
+
+【必懂】Lassa fever 可用==ribavirin==；預防靠把老鼠隔離在食物與住家之外。

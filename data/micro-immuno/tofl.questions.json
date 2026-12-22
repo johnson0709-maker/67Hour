@@ -1,0 +1,243 @@
+[
+{
+"id": "w9-12",
+"source": "考古 W9",
+"num": 12,
+"stem": "會發生 immune enhancement 的病毒為? (Which of the following has immune enhancement?)",
+"options": [
+"EBV 病毒",
+"日本腦炎病毒(Encephalitis virus)",
+"德國麻疹病毒(Rubella virus)",
+"登革熱病毒(Dengue virus)"
+],
+"answer": 3,
+"explain": "Antibody-dependent enhancement (ADE)：第二次感染不同血清型時，非中和抗體帶著病毒經 Fc receptor 進入單核球，感染反而加重。代表是登革病毒。",
+"tags": [
+"披膜病毒與黃病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w9-25",
+"source": "考古 W9",
+"num": 25,
+"stem": "某孕婦在懷孕 2 個月時出現發燒、流鼻水、頭疼及全身性丘疹等症狀，於 1 星期後痊癒。8 個月後，順利產下一名男嬰，此男嬰於 20 天後出現血小板低下(thrombocytopenia)、先天性心臟病以及腦室鈣化等病徵，該男嬰經心臟手術後情況不錯，依據以上之敘述，該母親於懷孕 2 個月時可能被何病原菌所感染？(國考)",
+"options": [
+"巨細胞病毒(cytomegalovirus)",
+"德國麻疹病毒(rubella virus)",
+"流行性感冒病毒 A 型(influenza virus A)",
+"單純疱疹病毒(herpes simplex virus)"
+],
+"answer": 1,
+"explain": "孕早期發燒出疹，嬰兒有**先天性心臟病**、血小板低下 → 先天性德國麻疹。CMV 也會有血小板低下與腦鈣化，但典型是腦室旁鈣化與聽損，少有心臟病。",
+"tags": [
+"披膜病毒與黃病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w9-28",
+"source": "考古 W9",
+"num": 28,
+"stem": "某農家飼養了許多家禽(雞、鴨與豬等)，隨著夏天的到來經常高溫多雨，家中之老二今年 6 歲，放學回家後開始頭疼、嘔吐，1 天後出現嗜睡，經過 2 至 3 日，症狀加劇，嘔吐、意識模糊、抽搐、情緒激動、神智不清以及下肢麻痺等症狀，於 1 星期後退燒,但呈現運動及智能退化的現象，此孩童之病徵是由何病毒感染所引起的？(國考)",
+"options": [
+"疱疹病毒(herpesvirus)",
+"狂犬病病毒(rabies virus)",
+"日本腦炎病毒(Japanese encephalitis virus)",
+"登革病毒(dengue virus)"
+],
+"answer": 2,
+"explain": "夏天＋豬與禽類＋孩童急性腦炎＋神經後遺症 → 日本腦炎。豬是增幅宿主，媒介是三斑家蚊。",
+"tags": [
+"披膜病毒與黃病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w10a-16",
+"source": "考古 W10",
+"num": 16,
+"stem": "Which virus is classified in the same family with Chikungunya virus?",
+"options": [
+"Measles (Rubeola)",
+"DFV (Dengue Fever Virus)",
+"Rubella virus",
+"Lassa fever virus",
+"HCV"
+],
+"answer": 2,
+"explain": "Togaviridae：Alphavirus（Chikungunya）與 Rubella。登革與 HCV 是 Flaviviridae。",
+"note": "新分類已把 rubella 移到 Matonaviridae，老師與考古仍放在 Togaviridae。",
+"tags": [
+"披膜病毒與黃病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w10a-17",
+"source": "考古 W10",
+"num": 17,
+"stem": "The infection route of rubella virus is ____.",
+"options": [
+"Oral-fecal",
+"Respiratory tract",
+"Sexual activity",
+"Blood infusion",
+"Mosquito bite"
+],
+"answer": 1,
+"explain": "Rubella 雖在 togavirus 科，卻不靠節肢動物，走**呼吸道**飛沫。",
+"tags": [
+"披膜病毒與黃病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w10a-27",
+"source": "考古 W10",
+"num": 27,
+"stem": "下列何種 RNA 病毒可造成胎兒感染及嚴重的先天性畸形發育？",
+"options": [
+"巨細胞病毒（CMV）",
+"德國麻疹病毒（rubella virus）",
+"人類細小病毒（parvovirus）B19",
+"水痘-帶狀皰疹病毒（VZV）"
+],
+"answer": 1,
+"explain": "題目限定 RNA 病毒，四個選項中只有 rubella 是 RNA 病毒；其他三個都是 DNA 病毒。",
+"tags": [
+"披膜病毒與黃病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w11-9",
+"source": "考古 W11",
+"num": 9,
+"stem": "The structure of Chikungunya virus is similar to ____.",
+"options": [
+"Dengue fever virus",
+"Hantavirus",
+"Hepatitis C virus",
+"Rubella virus",
+"Measles virus"
+],
+"answer": 3,
+"explain": "Chikungunya 與 rubella 同屬 Togaviridae。",
+"tags": [
+"披膜病毒與黃病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "w13b-15",
+"source": "考古 W13下",
+"num": 15,
+"stem": "下列何者最有可能引起白內障（cataract）、心臟缺陷及耳聾等先天性異常現象？",
+"options": [
+"德國麻疹病毒（Rubella virus）",
+"巨細胞病毒（cytomegalovirus）",
+"弓漿蟲（Toxoplasma gondii）",
+"梅毒螺旋體（Treponema pallidum）"
+],
+"answer": 0,
+"explain": "白內障＋心臟缺陷＋耳聾 = 先天性德國麻疹三聯症。",
+"tags": [
+"披膜病毒與黃病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "f108-58",
+"source": "108 期末考古",
+"num": 58,
+"stem": "What is the family of Chikungunya virus?",
+"options": [
+"Flaviviridae",
+"Togaviridae",
+"Picornaviridae",
+"All of the above",
+"None of the above"
+],
+"answer": 1,
+"explain": "Chikungunya：Togaviridae，Alphavirus 屬。",
+"tags": [
+"披膜病毒與黃病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "f108-59",
+"source": "108 期末考古",
+"num": 59,
+"stem": "Chikungunya virus is transmitted by mosquitues, so called:",
+"options": [
+"arbovirus",
+"robovirus",
+"tibovirus",
+"All of the above",
+"None of the above"
+],
+"answer": 0,
+"explain": "Arbovirus = **ar**thropod-**bo**rne virus。",
+"tags": [
+"披膜病毒與黃病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "f108-60",
+"source": "108 期末考古",
+"num": 60,
+"stem": "What is the family of dengue virus?",
+"options": [
+"Flaviviridae",
+"Togaviridae",
+"Picornaviridae",
+"All of the above",
+"None of the above"
+],
+"answer": 0,
+"explain": "登革病毒：Flaviviridae。",
+"tags": [
+"披膜病毒與黃病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "f108-61",
+"source": "108 期末考古",
+"num": 61,
+"stem": "Secondary infection of dengue virus may cause severe dengue diseases regarding the induction of:",
+"options": [
+"Complement-dependent cytotoxicity",
+"Antibody-dependent enhancement",
+"Cytokine-dependent infection",
+"All of the above",
+"None of the above"
+],
+"answer": 1,
+"explain": "第二次感染不同血清型 → ADE → 重症登革。",
+"tags": [
+"披膜病毒與黃病毒",
+"RNA 病毒"
+]
+},
+{
+"id": "n33",
+"source": "原創新題",
+"stem": "下列何種病毒與孕期感染造成胎兒小頭症最相關，且可經斑蚊與性行為傳播？",
+"options": [
+"Dengue virus",
+"Zika virus",
+"Japanese encephalitis virus",
+"West Nile virus"
+],
+"answer": 1,
+"explain": "茲卡病毒感染胎兒的神經前驅細胞，孕期越早越嚴重。",
+"tags": [
+"披膜病毒與黃病毒",
+"RNA 病毒"
+]
+}
+]

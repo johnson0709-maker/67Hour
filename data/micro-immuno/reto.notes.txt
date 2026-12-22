@@ -1,0 +1,66 @@
+> **依據：** 今年共筆 W11-2（授課老師吳珊瑩）。期末配分 7 分。
+
+## 一頁重點
+
+【必背】反轉錄病毒：有套膜、==兩條相同的 (+)ssRNA==，帶反轉錄酶、整合酶、蛋白酶，用宿主==tRNA==當引子。
+
+【必背】三大基因：==gag== 做殼體與基質、==pol== 做酵素（RT、integrase、protease）、==env== 做 gp120 與 gp41。
+
+【必背】gp120 負責==附著 (CD4)==；gp41 負責==膜融合==。
+
+【必背】共受體：初期用==CCR5==（M-tropic，巨噬細胞）；晚期出現用==CXCR4==（T-tropic）的病毒。
+
+【必背】AIDS 的定義：CD4 T 細胞 < ==200 / µL==。最具指標性的伺機感染是==PJP（肺囊蟲肺炎）==。
+
+【必背】六個附屬蛋白：==Tat== 促轉錄、==Rev== 運出 RNA、==Nef== 降低 CD4、==Vif== 對抗宿主抗病毒蛋白 (APOBEC3G)、==Vpr== 協助入核、==Vpu== 促釋放。
+
+【必背】HAART 是至少==三種==藥：以兩種==NRTI==為骨幹，再加一種其他類。
+
+【必背】Rous sarcoma virus 帶==src== 癌基因，屬==急性==致癌；HTLV-1 靠==Tax== 蛋白，屬==慢性==致癌，約 5% 在 30–50 年後得 ==ATLL==。
+
+【必背】Prion：只有==構形改變==（α-helix → ==β-sheet==），胺基酸序列不變；==沒有核酸==、==不引起免疫反應==。
+
+【易錯陷阱】HIV 是 (+)RNA，但進入細胞後先==反轉錄成 DNA==，不是直接轉譯。
+
+【易錯陷阱】蛋白酶抑制劑擋的是==出芽之後的成熟==，不是進入。
+
+## 複製週期與藥物
+
+| 步驟 | 病毒成分 | 藥物 |
+|---|---|---|
+| 結合與融合 | gp120、CCR5、gp41 | maraviroc、enfuvirtide |
+| 反轉錄 | RT | NRTI：AZT、3TC、tenofovir；NNRTI：nevirapine、efavirenz |
+| 整合 | integrase | raltegravir、dolutegravir |
+| 出芽後成熟 | protease | ritonavir、darunavir、atazanavir |
+
+【延伸補充】Maraviroc、enfuvirtide 兩個藥名共筆沒有列，是補充。
+
+## HIV 三個階段
+
+1. **急性感染**：病毒量暴增、CD4 下降、類單核球增多症。CD8 T 細胞出現後病毒量下降。
+2. **臨床潛伏期**：幾乎沒症狀，但淋巴結內持續複製，CD4 慢慢掉。
+3. **AIDS**：CD4 < 200，CD8 失去輔助、病毒量再上升，伺機感染與腫瘤出現。
+
+**CD4 T 細胞怎麼死？** 活化的（permissive）細胞被病毒複製裂解；靜止的（nonpermissive）細胞反轉錄卡在一半，半成品 DNA 活化 caspase-1 → **pyroptosis**，還會吸引更多 CD4 T 細胞來。
+
+## 伺機感染表
+
+| 類別 | 病原 | 表現 |
+|---|---|---|
+| 真菌 | Pneumocystis、Candida | PJP、鵝口瘡 |
+| 病毒 | CMV、EBV、HHV-8 | 視網膜炎、毛樣白斑、Kaposi sarcoma |
+| 細菌 | MAC、M. tuberculosis | 瀰漫性感染 |
+| 寄生蟲 | Toxoplasma、Cryptosporidium | 腦病灶、慢性腹瀉 |
+
+## Prion 對照表
+
+| 項目 | PrPᶜ 正常 | PrPˢᶜ 致病 |
+|---|---|---|
+| 結構 | 單體、α-helix 多 | 多聚體、β-sheet 多 |
+| 蛋白酶 | 會被分解 | 抗性 |
+| 位置 | 細胞膜 | 胞質囊泡、細胞外 |
+| 代謝 | 數小時 | 數天 |
+
+【必背】動物：==scrapie（羊）、BSE（狂牛症）==。人類：==CJD、GSS、FFI、Kuru==。Kuru 因==食用人腦==傳播。
+
+【必懂】Prion 抗熱、甲醛、輻射，因為這些手段主要破壞==核酸==。

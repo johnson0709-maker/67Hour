@@ -1,0 +1,276 @@
+[
+{
+"id": "w10c-2",
+"source": "考古 W10",
+"num": 2,
+"stem": "The structure of Norovirus is much more similar to ____.",
+"options": [
+"Rotavirus",
+"Hepatits A virus",
+"Hepatits B virus",
+"Hepatits D virus",
+"Hepatits E virus"
+],
+"answer": 4,
+"explain": "Norovirus (Caliciviridae) 與 HEV 都是無套膜、(+)ssRNA、二十面體，表面有杯狀凹陷。HEV 以前就放在 calicivirus。",
+"rep": [
+"考古 W11 第 1 題"
+],
+"tags": [
+"肝炎病毒"
+]
+},
+{
+"id": "w10c-3",
+"source": "考古 W10",
+"num": 3,
+"stem": "The following viruses could be transmitted during sexual intercourse, EXCEPT ____.",
+"options": [
+"Human papillomavirus (HPV)",
+"HIV",
+"Hepatits B virus",
+"Reovirus"
+],
+"answer": 3,
+"explain": "Reovirus 走糞口途徑。HPV、HIV、HBV 都可經性行為傳染。",
+"rep": [
+"考古 W11 第 7 題"
+],
+"tags": [
+"肝炎病毒"
+]
+},
+{
+"id": "w11-2",
+"source": "考古 W11",
+"num": 2,
+"stem": "Mrs. Wang complained of being easily fatigued and exhibiting abnormality of the liver functions including aminotransferase (High serum AST and ALT levels) during a routine health check last month. Which laboratory diagnosis may suggest that the patient has been infected by HCV?",
+"options": [
+"Isolation of HCV viral particles from the patient’s serum",
+"The detection of HCV viral Ags in patient’s serum by Western blotting",
+"The detection of anti HCV antibodies enzyme immunoassay",
+"The detection of both anti HCV IgM and HCV viral Ags in patient’s serum by enzyme immune assay"
+],
+"answer": 2,
+"explain": "HCV 難培養，篩檢用 ELISA 測 **anti-HCV**，確認用 PCR 測 HCV RNA。",
+"tags": [
+"肝炎病毒"
+]
+},
+{
+"id": "w11-3",
+"source": "考古 W11",
+"num": 3,
+"stem": "Which of the following is enveloped virus?",
+"options": [
+"Human papillomavirus",
+"Parvovirus",
+"Hepatitis B virus",
+"Reovirus"
+],
+"answer": 2,
+"explain": "HBV 是有套膜的 DNA 病毒。無套膜 DNA 病毒：adeno-、papilloma-、polyoma-、parvovirus。",
+"tags": [
+"肝炎病毒"
+]
+},
+{
+"id": "w11-6",
+"source": "考古 W11",
+"num": 6,
+"stem": "Which of the following market is NOT usually present in a Hepatitis B carrier with chronic active hepatitis?",
+"options": [
+"HBs Ag",
+"HBe Ag",
+"Anti HBs Ab",
+"HBV DNA"
+],
+"answer": 2,
+"explain": "慢性帶原者持續有 HBsAg，測不到 **anti-HBs**。一旦出現 anti-HBs 就代表清除或免疫。",
+"tags": [
+"肝炎病毒"
+]
+},
+{
+"id": "w11-8",
+"source": "考古 W11",
+"num": 8,
+"stem": "A virus isolated from a patient with liver disease is detergent resistant and its genome is infectious. Which virus do these findings describe?",
+"options": [
+"Human papillomavirus",
+"Herpes simplex virus HSV",
+"Hepatitis A virus",
+"Hepatitis C virus"
+],
+"answer": 2,
+"explain": "Detergent resistant = 無套膜；genome infectious = (+)ssRNA；肝病 → HAV。HCV 有套膜，怕清潔劑。",
+"tags": [
+"肝炎病毒"
+]
+},
+{
+"id": "w11-11",
+"source": "考古 W11",
+"num": 11,
+"stem": "Which of the following is similar to HCV of the Flavivirus-like genome?",
+"options": [
+"HAV",
+"HBV",
+"HDV",
+"HEV",
+"HGV"
+],
+"answer": 4,
+"explain": "HGV (GBV-C) 與 HCV 同屬 Flaviviridae。五種肝炎病毒 A–E 都不同科。",
+"tags": [
+"肝炎病毒"
+]
+},
+{
+"id": "w11-12",
+"source": "考古 W11",
+"num": 12,
+"stem": "下列有關肝病毒的敘述何者錯誤？",
+"options": [
+"HAV 與克沙奇病毒的構造與傳播方式均類似",
+"HBV 與 Human T cell leukemia virus 同屬反轉錄病毒",
+"HCV 與 DFV（Dengue fever virus）同屬黃病毒",
+"HDV 近似類病毒（Viroid），為有複製缺陷 RNA 病毒"
+],
+"answer": 1,
+"explain": "HBV 有反轉錄酶，但屬 **Hepadnaviridae**：它是 DNA 病毒，且沒有 integrase。反轉錄病毒要「反轉錄＋整合」兩者兼具。",
+"tags": [
+"肝炎病毒"
+]
+},
+{
+"id": "w11-13",
+"source": "考古 W11",
+"num": 13,
+"stem": "關於 A 型肝炎病毒（HAV）的敘述，何者錯誤？",
+"options": [
+"HAV 也被稱為腸病毒 72 型",
+"HAV 不會造成慢性肝炎",
+"病人血清中有 Anti HAV IgG 是急性 HAV 感染的最好佐證",
+"HAV 經常藉由文蛤、牡蠣的汙染引起 A 型肝炎的流行"
+],
+"answer": 2,
+"explain": "急性 HAV 看 **IgM**。IgG 代表曾感染或打過疫苗，有保護力。",
+"tags": [
+"肝炎病毒"
+]
+},
+{
+"id": "w11-14",
+"source": "考古 W11",
+"num": 14,
+"stem": "Which of the following statements is false?",
+"options": [
+"There are more HBV infections worldwide than HCV infections",
+"Chronic carriers of HAV and HEV occur most frequently in countries without antiviral treatment for these viruses",
+"Among the hepatitis viruses, only HBV and HCV can cause liver cancer",
+"HDV infection can be prevented by vaccination against HBV"
+],
+"answer": 1,
+"explain": "HAV 與 HEV 走糞口、只造成急性肝炎，沒有慢性帶原。",
+"note": "免疫低下者（如移植病人）感染 HEV genotype 3 可能慢性化，屬例外，考試不考。",
+"rep": [
+"108 期末考古 第 49 題"
+],
+"tags": [
+"肝炎病毒"
+]
+},
+{
+"id": "w11-15",
+"source": "考古 W11",
+"num": 15,
+"stem": "Which is false for the characteristics of HDV?",
+"options": [
+"The nucleocapsid of HDV contains single stranded (-), circular RNA",
+"Transmission of HDV can occur either via coinfection with HBV or superinfection on hepatitis B carrier state",
+"HDV is a defective virus, because it needs a helper virus to supply polymerase for viral genome replication",
+"HDV may have originated from a class of plant pathogens called viroid （第"
+],
+"answer": 2,
+"explain": "HDV 向 HBV 借的是**表面抗原 HBsAg** 當外套，不是聚合酶。它的 RNA 由宿主 RNA polymerase II 複製。",
+"rep": [
+"108 期末考古 第 50 題"
+],
+"tags": [
+"肝炎病毒"
+]
+},
+{
+"id": "w11-16",
+"source": "考古 W11",
+"num": 16,
+"stem": "～18.題請參見下方表格）\n個案 A：HBsAg(−) HBeAg(−) anti-HBc(−) anti-HBs(−)；B：HBsAg(−) HBeAg(−) anti-HBc(+) anti-HBs(+)；C：HBsAg(−) HBeAg(−) anti-HBc(−) anti-HBs(+)；D：HBsAg(+) HBeAg(+) anti-HBc(+) anti-HBs(−)；E：HBsAg(+) HBeAg(−) anti-HBc(+) anti-HBs(−)。",
+"options": [
+"Only individual A",
+"Only individual B",
+"Only individual C",
+"Individuals A, B, and C",
+"Individuals C, D, and E"
+],
+"answer": 0,
+"explain": "A 三項全陰性：沒感染過也沒打過疫苗，需要接種。B 是自然感染後免疫，C 是疫苗免疫。",
+"tags": [
+"肝炎病毒"
+]
+},
+{
+"id": "w11-17",
+"source": "考古 W11",
+"num": 17,
+"stem": "According to the above serologic testing results, who has acquired immunity due to natural infection?\n個案 A：HBsAg(−) HBeAg(−) anti-HBc(−) anti-HBs(−)；B：HBsAg(−) HBeAg(−) anti-HBc(+) anti-HBs(+)；C：HBsAg(−) HBeAg(−) anti-HBc(−) anti-HBs(+)；D：HBsAg(+) HBeAg(+) anti-HBc(+) anti-HBs(−)；E：HBsAg(+) HBeAg(−) anti-HBc(+) anti-HBs(−)。",
+"options": [
+"A",
+"B",
+"C",
+"D",
+"E"
+],
+"answer": 1,
+"explain": "自然感染後痊癒：anti-HBs(+) **且** anti-HBc(+)。",
+"tags": [
+"肝炎病毒"
+]
+},
+{
+"id": "w11-18",
+"source": "考古 W11",
+"num": 18,
+"stem": "According to the above serologic testing results, who is immune due to vaccination?\n個案 A：HBsAg(−) HBeAg(−) anti-HBc(−) anti-HBs(−)；B：HBsAg(−) HBeAg(−) anti-HBc(+) anti-HBs(+)；C：HBsAg(−) HBeAg(−) anti-HBc(−) anti-HBs(+)；D：HBsAg(+) HBeAg(+) anti-HBc(+) anti-HBs(−)；E：HBsAg(+) HBeAg(−) anti-HBc(+) anti-HBs(−)。",
+"options": [
+"A",
+"B",
+"C",
+"D",
+"E"
+],
+"answer": 2,
+"explain": "疫苗只含 HBsAg，所以只有 anti-HBs(+)、anti-HBc(−)。",
+"tags": [
+"肝炎病毒"
+]
+},
+{
+"id": "f108-51",
+"source": "108 期末考古",
+"num": 51,
+"stem": "According to the following Hepatitis B serologic testing results, who has acquired immunity due to natural infection?\n個案 A：HBsAg(−) HBeAg(−) anti-HBc(−) anti-HBs(−)；B：HBsAg(−) HBeAg(−) anti-HBc(+) anti-HBs(+)；C：HBsAg(−) HBeAg(−) anti-HBc(−) anti-HBs(+)；D：HBsAg(+) HBeAg(+) anti-HBc(+) anti-HBs(−)；E：HBsAg(+) HBeAg(−) anti-HBc(+) anti-HBs(−)。",
+"options": [
+"A",
+"B",
+"C",
+"D",
+"E"
+],
+"answer": 1,
+"explain": "自然感染後免疫：anti-HBs(+) 且 anti-HBc(+)，是 B。",
+"tags": [
+"肝炎病毒"
+]
+}
+]

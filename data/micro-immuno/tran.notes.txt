@@ -1,0 +1,52 @@
+> **依據：** 今年共筆 W14-1(2)（授課老師賴傳穎，未審稿）。期末配分 4 分。考古 W14 與 W15 重複考了 30 題，投資報酬率很高。
+
+## 一頁重點
+
+【必背】移植物分類：==autograft== 自體、==isograft== 同卵雙胞胎、==allograft== 同種異體、==xenograft== 異種。
+
+【必背】超急性排斥：==既存抗體==（ABO、HLA、α-Gal）＋補體，==數分鐘到數小時==，血栓。
+
+【必背】急性排斥：==T 細胞==與／或新生抗體，==數天到數週==。
+
+【必背】慢性排斥：==數月到數年==，==內膜增厚、纖維化==、管腔變窄。
+
+【必背】直接辨識：==捐贈者 APC== 上完整的異體 MHC，活化 CD4 與 CD8，主導==急性==。間接辨識：==受贈者 APC== 處理後放在自己 MHC II，活化 CD4、幫助抗體，偏==慢性==。
+
+【必背】Calcineurin 抑制劑：==cyclosporin A、tacrolimus (FK506)==，擋住 ==NFAT== → 沒有 IL-2。
+
+【必背】mTOR 抑制劑：==sirolimus (rapamycin)==。IL-2R 拮抗：==basiliximab==。擋 B7–CD28：==belatacept==。
+
+【必背】GVHD 是==捐贈者成熟 T 細胞==攻擊受贈者的==皮膚、腸道、肝臟==，最常見於==造血幹細胞移植==。
+
+【必背】手足 HLA 完全相合的機率是==25%==。
+
+【易錯陷阱】MHC 完全相同仍會排斥，因為==minor histocompatibility antigens== 不同（例如 ==H-Y==）。
+
+【易錯陷阱】Cyclosporin 與 rapamycin 都結合 immunophilin，但一個擋==活化（訊號 1）==，一個擋==增殖（IL-2 訊號）==。
+
+## 三種排斥比較表
+
+| 類型 | 時間 | 主角 | 病理 | 預防或檢查 |
+|---|---|---|---|---|
+| 超急性 | 分鐘–小時 | 既存抗體＋補體 | 微血管血栓、缺血 | crossmatch、ABO 配對 |
+| 急性 | 天–週 | CD8、CD4 T；DSA | 實質與血管發炎 | HLA 配對、免疫抑制 |
+| 慢性 | 月–年 | 免疫＋非免疫因素 | 內膜增厚、纖維化 | 規律用藥、避免 CNI 毒性 |
+
+## 藥物打在哪一步
+
+| T 細胞活化步驟 | 藥物 |
+|---|---|
+| 細胞表面 CD52／CD3 | alemtuzumab／anti-CD3 |
+| B7–CD28 共刺激 | belatacept |
+| Ca²⁺ → calcineurin → NFAT | cyclosporin A、tacrolimus |
+| IL-2 受體 | basiliximab |
+| mTOR → 細胞週期 | sirolimus |
+| 核苷酸合成 | mycophenolate、azathioprine |
+
+## GVHD 與 GVL 的兩難
+
+捐贈者 T 細胞會殺殘存白血病細胞 (**GVL**，好處)，也會攻擊正常組織 (**GVHD**，壞處)。把 T 細胞清得太乾淨 → GVHD 少，但白血病**復發率上升**。
+
+【必懂】為什麼異體反應這麼強：身體有==1–10%== 的 T 細胞能認異體 MHC，一般抗原只有約萬分之一以下。
+
+【必懂】MLR 混合==捐贈者 T 細胞==與==受贈者 APC==，用來預測 GVHD。

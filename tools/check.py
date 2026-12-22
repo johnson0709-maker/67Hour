@@ -9,7 +9,10 @@ for s in json.loads((R / "index.json").read_text())["subjects"]:
         if c.get('notes') is not False and not (d / f'{c["id"]}.notes.txt').exists(): bad.append(f'缺少 {c["id"]}.notes.txt')
         ids = set()
         for q in json.loads((d / f'{c["id"]}.questions.json').read_text()):
-            n += 1; a = q["answer"] if isinstance(q["answer"], list) else [q["answer"]]
+            n += 1
+            if q.get("accept"):
+                ids.add(q["id"]); continue
+            a = q["answer"] if isinstance(q["answer"], list) else [q["answer"]]
             if q["id"] in ids: bad.append(f'題號重複 {q["id"]}')
             ids.add(q["id"])
             if (not a and not q.get("void")) or any(not 0 <= i < len(q["options"]) for i in a): bad.append(f'答案超出範圍 {q["id"]}')

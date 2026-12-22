@@ -1,0 +1,176 @@
+[
+{
+"id": "w15-4",
+"source": "考古 W15",
+"num": 4,
+"stem": "Please identify the contribution of Professor Ralph M. Steinman(The Nobel prize winner of 2011) for adaptive immunity:",
+"options": [
+"For discovery of CD4 cells",
+"For discovery of CD8 cells",
+"For discovery of gamma-delta T cells",
+"For discovery of B cells",
+"For discovery of dendritic cells"
+],
+"answer": 4,
+"explain": "Steinman 因發現**樹突細胞**與它在後天免疫的角色得獎。",
+"tags": [
+"疫苗與免疫治療",
+"移植、腫瘤與疫苗"
+]
+},
+{
+"id": "w15-13",
+"source": "考古 W15",
+"num": 13,
+"stem": "Which of the following factors can modulate host’s immune response?",
+"options": [
+"Host’s genetic background",
+"Host’s endocrine",
+"The nature of antigens",
+"Antigen presenting cells",
+"All of the above"
+],
+"answer": 4,
+"explain": "遺傳背景、內分泌（如 cortisol）、抗原性質、APC 都會影響免疫反應。",
+"tags": [
+"疫苗與免疫治療",
+"移植、腫瘤與疫苗"
+]
+},
+{
+"id": "n25",
+"source": "原創新題",
+"stem": "純多醣疫苗在 18 個月以下嬰兒效果差，將多醣與蛋白質載體結合後效果提升。主要原因為何？",
+"options": [
+"載體蛋白可直接殺死細菌",
+"B 細胞可呈現載體胜肽而獲得 T 細胞幫助",
+"多醣因此能被 MHC class I 呈現",
+"結合後可活化古典補體路徑"
+],
+"answer": 1,
+"explain": "認得多醣的 B 細胞吞入整個複合物，把蛋白胜肽放在 MHC II 給 Th 細胞看，因此能 class switch 並形成記憶。",
+"tags": [
+"疫苗與免疫治療",
+"移植、腫瘤與疫苗"
+]
+},
+{
+"id": "n26",
+"source": "原創新題",
+"stem": "下列何者為活性減毒疫苗，因此孕婦與免疫低下者不宜接種？",
+"options": [
+"Salk 小兒麻痺疫苗",
+"B 型肝炎疫苗",
+"MMR 疫苗",
+"破傷風類毒素"
+],
+"answer": 2,
+"explain": "MMR 是三種減毒活病毒。Salk 去活化、B 肝重組次單元、破傷風類毒素都不含活病原。",
+"tags": [
+"疫苗與免疫治療",
+"移植、腫瘤與疫苗"
+]
+},
+{
+"id": "n27",
+"source": "原創新題",
+"stem": "白喉與破傷風疫苗的保護原理為何？",
+"options": [
+"誘導可中和毒素的抗體",
+"誘導 CTL 殺死受感染細胞",
+"阻止細菌附著於上皮",
+"直接抑制細菌蛋白質合成"
+],
+"answer": 0,
+"explain": "兩者都是毒素病，類毒素保留抗原性、去除毒性，誘導中和抗體。",
+"tags": [
+"疫苗與免疫治療",
+"移植、腫瘤與疫苗"
+]
+},
+{
+"id": "n28",
+"source": "原創新題",
+"stem": "卡介苗 (BCG) 屬於下列哪一種疫苗？",
+"options": [
+"去活化全菌疫苗",
+"次單元疫苗",
+"活性減毒的 Mycobacterium bovis",
+"mRNA 疫苗"
+],
+"answer": 2,
+"explain": "BCG 是減毒牛型結核菌，靠交叉保護預防兒童重症結核，屬 heterotypic 活疫苗。",
+"tags": [
+"疫苗與免疫治療",
+"移植、腫瘤與疫苗"
+]
+},
+{
+"id": "n29",
+"source": "原創新題",
+"stem": "疫苗中添加鋁鹽 (alum) 的主要目的為何？",
+"options": [
+"作為防腐劑",
+"延長抗原停留並增強免疫反應",
+"使病原失去活性",
+"使抗原能口服"
+],
+"answer": 1,
+"explain": "這是佐劑的功能：形成抗原庫、招募 APC、促進細胞激素分泌。",
+"tags": [
+"疫苗與免疫治療",
+"移植、腫瘤與疫苗"
+]
+},
+{
+"id": "n30",
+"source": "原創新題",
+"stem": "人類乳突病毒疫苗的抗原成分為何？",
+"options": [
+"減毒的 HPV-16",
+"E6 與 E7 蛋白",
+"殼體蛋白組成的 virus-like particles",
+"HPV 的 DNA"
+],
+"answer": 2,
+"explain": "L1 殼體蛋白會自動組成 VLP，外形像病毒但沒有 DNA，不會感染也不致癌。",
+"tags": [
+"疫苗與免疫治療",
+"移植、腫瘤與疫苗"
+]
+},
+{
+"id": "n31",
+"source": "原創新題",
+"stem": "開發登革疫苗時，若只誘導出對單一血清型的弱抗體，最令人擔心的後果為何？",
+"options": [
+"日後感染其他血清型時發生 ADE",
+"疫苗病毒整合入染色體",
+"誘發第一型過敏反應",
+"造成 B 細胞永生化"
+],
+"answer": 0,
+"explain": "非中和抗體可協助其他血清型經 Fc receptor 進入單核球，使病情加重。",
+"tags": [
+"疫苗與免疫治療",
+"移植、腫瘤與疫苗"
+]
+},
+{
+"id": "n32",
+"source": "原創新題",
+"stem": "下列小兒麻痺疫苗的敘述，何者正確？",
+"options": [
+"Sabin 疫苗為注射型去活化疫苗",
+"Salk 疫苗可引起腸道黏膜 sIgA，並可能回復毒力",
+"Sabin 疫苗為口服減毒疫苗，可誘導腸道黏膜免疫",
+"兩者都含有活病毒"
+],
+"answer": 2,
+"explain": "Sabin 口服、活毒、有 sIgA，但極少數會回復毒力。Salk 注射、死毒、以血清 IgG 為主。",
+"tags": [
+"疫苗與免疫治療",
+"移植、腫瘤與疫苗"
+]
+}
+]

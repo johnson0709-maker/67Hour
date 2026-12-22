@@ -1,0 +1,190 @@
+[
+{
+"id": "w14-6",
+"source": "考古 W14",
+"num": 6,
+"stem": "某些人類白血球抗原（Human Leukocyte Antigens，HLA）基因在某自體免疫疾病患者中的存在有較為增高現象，是為有較高的「相較性的危險值」 （Relative risk）引起自體免疫致病性。有關這些相關性下列那一項敘述正確？",
+"options": [
+"B27 對於第一型糖尿病（Type 1 diabetes mellitus）",
+"B27 對於葛瑞夫氏症（Graves’ disease）",
+"B27 對於尋常天疱瘡（Pemphigus vulgaris）",
+"B27 對於僵直性脊椎炎（Ankylosing spondylitis）"
+],
+"answer": 3,
+"explain": "HLA-B27 ↔ 僵直性脊椎炎。DR3／DR4 ↔ 第一型糖尿病；DR3 ↔ Graves；DR4 ↔ RA、尋常天疱瘡。",
+"rep": [
+"考古 W15 第 8 題"
+],
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+]
+},
+{
+"id": "w14-7",
+"source": "考古 W14",
+"num": 7,
+"stem": "母親患有自體抗體（Autoantibodies）引起的自體免疫疾病，而初生嬰兒也患有相同疾病的原因為下列何者？",
+"options": [
+"初生嬰兒之 Helper T細胞被活化過",
+"母親由於懷孕停用藥物，所以初生嬰兒體內藥物濃度不足",
+"由於疾病的顯性體遺傳",
+"由於自體抗體通過胎盤進入胎兒體內"
+],
+"answer": 3,
+"explain": "致病抗體是 **IgG**，可通過胎盤，新生兒暫時發病，抗體代謝完就好。例：新生兒 Graves、重症肌無力。",
+"rep": [
+"考古 W15 第 9 題"
+],
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+]
+},
+{
+"id": "w14-8",
+"source": "考古 W14",
+"num": 8,
+"stem": "Which of the following mechanisms can achieve immune tolerance?",
+"options": [
+"Privileged site’s active suppression mechanisms",
+"Clonal deletions during development",
+"Tolerance maintained by active immune regulation",
+"All of the above"
+],
+"answer": 3,
+"explain": "免疫特權、中樞清除 (clonal deletion)、Treg 主動調節，都能維持耐受性。",
+"rep": [
+"考古 W15 第 11 題"
+],
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+]
+},
+{
+"id": "w14-9",
+"source": "考古 W14",
+"num": 9,
+"stem": "下列那一項敘述是錯誤的？",
+"options": [
+"正常人體內仍會存在有自體免疫反應的 T細胞與 B 細胞",
+"在子代只會任意表現出來自父母親一方的 MHC haplotypes",
+"在造成 Graft rejection 中，呈現 CD4+的 T細胞最重要",
+"外來的微生物抗原會引發自體免疫疾病發生的原因是因為 Molecular mimicry 機制造成"
+],
+"answer": 1,
+"explain": "MHC 是**共顯性**，父母雙方的 haplotype 都會表現。",
+"rep": [
+"考古 W15 第 12 題"
+],
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+]
+},
+{
+"id": "w14-10",
+"source": "考古 W14",
+"num": 10,
+"stem": "Immunological tolerance is antigen specific",
+"options": [
+"Yes",
+"No"
+],
+"answer": 0,
+"explain": "耐受性具抗原專一性：只對特定抗原不反應，其他免疫功能正常。這是它和免疫抑制藥最大的差別。",
+"rep": [
+"考古 W15 第 15 題"
+],
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+]
+},
+{
+"id": "n12",
+"source": "原創新題",
+"stem": "病人單眼穿刺傷數週後，另一隻未受傷的眼睛也出現發炎。最能解釋此現象的自體免疫機轉為何？",
+"options": [
+"Molecular mimicry",
+"Release of sequestered antigens",
+"Polyclonal B-cell activation",
+"Superantigen 活化 T 細胞"
+],
+"answer": 1,
+"explain": "眼內抗原平常隔絕，T 細胞從未對它建立耐受。外傷後釋放，活化的 T 細胞會攻擊兩隻眼睛（交感性眼炎）。",
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+]
+},
+{
+"id": "n13",
+"source": "原創新題",
+"stem": "Graves disease 的自體抗體作用機制為何？",
+"options": [
+"破壞 thyroid peroxidase，使甲狀腺素合成下降",
+"阻斷 acetylcholine receptor",
+"與 TSH receptor 結合並持續刺激甲狀腺細胞",
+"與 IgG 的 Fc 結合形成免疫複合物"
+],
+"answer": 2,
+"explain": "刺激型抗體讓甲狀腺不受負回饋控制，造成亢進。(A) 較像 Hashimoto；(B) 是重症肌無力；(D) 是 rheumatoid factor。",
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+]
+},
+{
+"id": "n14",
+"source": "原創新題",
+"stem": "Rheumatoid factor 最典型的定義為何？",
+"options": [
+"辨識 IgG Fc 區的 IgM 自體抗體",
+"辨識雙股 DNA 的 IgG 自體抗體",
+"辨識第四型膠原蛋白的 IgG 自體抗體",
+"辨識胰島 β 細胞的 T 細胞"
+],
+"answer": 0,
+"explain": "RF 是「抗體的抗體」。(B) 是 SLE 的 anti-dsDNA；(C) 是 Goodpasture。",
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+]
+},
+{
+"id": "n15",
+"source": "原創新題",
+"stem": "EBV 感染可透過何種機轉誘發自體免疫？",
+"options": [
+"多株 B 細胞活化，且多產生 IgM",
+"使胸腺負向選擇增強",
+"清除所有 autoreactive B 細胞",
+"抑制 MHC class II 表現"
+],
+"answer": 0,
+"explain": "EBV 使 B 細胞永生化並不分抗原地活化，其中包含自體反應 B 細胞。因為沒有 T 細胞幫忙，主要是 IgM。",
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+]
+},
+{
+"id": "n16",
+"source": "原創新題",
+"stem": "下列何者屬於「非器官專一性」自體免疫疾病？",
+"options": [
+"Hashimoto thyroiditis",
+"Myasthenia gravis",
+"Systemic lupus erythematosus",
+"Type 1 diabetes mellitus"
+],
+"answer": 2,
+"explain": "SLE 的免疫複合物沉積在全身多處。其他三個都侷限在單一器官或構造。",
+"tags": [
+"耐受性與自體免疫",
+"過敏與自體免疫"
+]
+}
+]

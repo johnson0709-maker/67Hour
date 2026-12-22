@@ -1,0 +1,653 @@
+[
+{
+"id": "w13b-1",
+"source": "考古 W13下",
+"num": 1,
+"stem": "Which of the following bacteria is not microaerophilic？",
+"options": [
+"Helicobacter pylori",
+"Campylobacter jejuni",
+"Treponema pallidum",
+"Mycoplasma pneumonia"
+],
+"answer": 3,
+"explain": "M. pneumoniae 是絕對需氧菌。微需氧：Campylobacter、Helicobacter、Treponema、Borrelia。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-2",
+"source": "考古 W13下",
+"num": 2,
+"stem": "Which of the following tests is taking advantage of non-specific cross-reactive antibodies against ardiolipin and can be used for making diagnosis of syphilis？",
+"options": [
+"Treponema pallidum particle agglutination",
+"Venereal disease research laboratory",
+"Fluorescent treponema antibody absorption"
+],
+"answer": 1,
+"explain": "偵測 anti-cardiolipin 的是**非特異性**試驗：VDRL、RPR，用來篩檢。TPPA、FTA-ABS 才是特異性確認。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-3",
+"source": "考古 W13下",
+"num": 3,
+"stem": "“Erythema chronicum migrans” is the early stage of which pathogen infection？",
+"options": [
+"Borrelia burgdorferi",
+"Treponema pallidum",
+"Leptospira interrogans",
+"Chlamydia trachomatis"
+],
+"answer": 0,
+"explain": "遊走性紅斑 = 萊姆病第一期，B. burgdorferi，硬蜱傳播。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-4",
+"source": "考古 W13下",
+"num": 4,
+"stem": "Which bacteria is the most common sexually transmitted bacteria in the United States？",
+"options": [
+"Chlamydia trachomatis",
+"Treponema pallidum",
+"Neisseria gonorrhoeae",
+"Ureaplasma urealyticum"
+],
+"answer": 0,
+"explain": "美國最常見的細菌性性病是 C. trachomatis。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-5",
+"source": "考古 W13下",
+"num": 5,
+"stem": "In the life cycle of Chlamydia, which component is responsible for binding to the receptors on host cells and stimulating the uptake by the infected cells？",
+"options": [
+"Persistent bodies (PBs)",
+"Inclusion bodies (IBs)",
+"The elementary bodies (EBs)",
+"The reticulate bodies (RBs)"
+],
+"answer": 2,
+"explain": "EB = **E**nter（進入、感染）；RB = **R**eplicate（複製）。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-6",
+"source": "考古 W13下",
+"num": 6,
+"stem": "Which of the following pathogens is not obligate intracellular pathogen？",
+"options": [
+"Chlamydia",
+"Mycoplasma",
+"Rickettsia",
+"Virus"
+],
+"answer": 1,
+"explain": "Mycoplasma 可在無細胞培養基生長（需加固醇）。Chlamydia、Rickettsia、病毒都是絕對胞內寄生。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-7",
+"source": "考古 W13下",
+"num": 7,
+"stem": "Which is the vector of Orientia tsutsugamushi？",
+"options": [
+"Ticks",
+"Flea",
+"red mite",
+"Louse"
+],
+"answer": 2,
+"explain": "恙蟲病的媒介是恙蟎幼蟲 (chigger, red mite)。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-8",
+"source": "考古 W13下",
+"num": 8,
+"stem": "Which is the major pathogen for causing Rocky Mountain spotted fever？",
+"options": [
+"Orientia tsutsugamushi",
+"Rickettsia rickettsii",
+"Rickettsia prowazekii",
+"Rickettsia typhi"
+],
+"answer": 1,
+"explain": "落磯山斑疹熱 = R. rickettsii，蜱傳播。R. prowazekii → 流行性斑疹傷寒（體蝨）；R. typhi → 地方性（跳蚤）。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-9",
+"source": "考古 W13下",
+"num": 9,
+"stem": "Which of the following test is NOT a screening assay for the diagnosis of syphilis？",
+"options": [
+"Treponema pallidum particle agglutination （TPHA）",
+"Venereal disease research laboratory （VDRL）",
+"Fluorescent treponemal antibody absorption （FTA-Abs）",
+"Weil-Felix test"
+],
+"answer": 3,
+"explain": "Weil-Felix 用 Proteus 抗原測立克次體抗體，和梅毒無關。",
+"note": "嚴格說 TPHA 與 FTA-ABS 是**確認**試驗，也不是篩檢。題目原意應是「何者與梅毒診斷無關」，所以選 (D)。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-10",
+"source": "考古 W13下",
+"num": 10,
+"stem": "Which of following pathogen is NOT the obligate intracellular pathogen？",
+"options": [
+"Chlamydia trachomatis",
+"Chlamydophila pneumoniae",
+"Coxiella burnetii",
+"Borrelia burgdorferi"
+],
+"answer": 3,
+"explain": "Borrelia 可在特殊培養基中胞外生長。Chlamydia 與 Coxiella 是絕對胞內寄生。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-11",
+"source": "考古 W13下",
+"num": 11,
+"stem": "Which one of the following statements about Chlamydia is False？",
+"options": [
+"Serovars D-K can cause trachomatis",
+"Most common sexually transmitted bacteria in United States",
+"In the life cycle, elementary bodies （EBs）are responsible for binding to the receptors on host cells and stimulate uptake by the infected cells.",
+"When Chlamydia replicates inside the host cell, the phagosome with infection body can readily be detected."
+],
+"answer": 0,
+"explain": "砂眼是血清型 **A、B、Ba、C**。D–K 是泌尿生殖道感染與新生兒結膜炎；L1–L3 是 LGV。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-12",
+"source": "考古 W13下",
+"num": 12,
+"stem": "Which antibodies can be detected in the patients with chronic Q fever？",
+"options": [
+"Phase I antibody only",
+"Phase II antibody only",
+"Both of phase I and phase II antibodies",
+"None of phase I and phase II antibodies"
+],
+"answer": 2,
+"explain": "Q fever：急性只有 anti-**phase II**；慢性 phase I 與 II **都有**（phase I 高）。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-13",
+"source": "考古 W13下",
+"num": 13,
+"stem": "Which of the following infection is Not transmitted by vector？",
+"options": [
+"Lyme disease",
+"Epidemic typhus",
+"Relapsing fever",
+"Leptospirosis"
+],
+"answer": 3,
+"explain": "鉤端螺旋體病靠接觸被動物**尿液**污染的水，沒有病媒。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-14",
+"source": "考古 W13下",
+"num": 14,
+"stem": "Which one of the following statements about the Rickettsia infection is Wrong？",
+"options": [
+"Rickettsia rickettsiae causes Rocky Mountain spotted fever",
+"Rickettsia typhi’s vector is the red mite.",
+"Orientia tsutsugamushi causes Scrub typhus.",
+"Rickettsia prowazekii’s vector is the louse."
+],
+"answer": 1,
+"explain": "R. typhi 的媒介是**跳蚤**。紅蟎傳的是恙蟲病。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-16",
+"source": "考古 W13下",
+"num": 16,
+"stem": "肺炎黴漿菌（Mycoplasma pneumonia）感染會引起原發性非典型肺炎（primary atypical pneumonia），在鑑定培養時通常會加入下列何種抗生素於培養基中，以利黴漿菌分離與生長？",
+"options": [
+"青黴菌（penicillin）",
+"紅黴菌（erythromycin）",
+"四環素（tetracycline）",
+"磺胺劑（sulfonamide）"
+],
+"answer": 0,
+"explain": "Mycoplasma 沒有細胞壁，penicillin 對它無效，加入可抑制其他細菌。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-17",
+"source": "考古 W13下",
+"num": 17,
+"stem": "某人五月份時參加健行登山活動，行走在草叢間，回家 10 天後出現發燒、頭痛、全身肌肉疼痛，隨即至醫院就診。在醫師的檢查下發現，該病人鼠蹊部有黑色潰瘍性焦痂（eschar）及淋巴腺發炎腫大等症狀。此人最有可能被下列哪種微生物感染？",
+"options": [
+"梅毒螺旋菌（Treponema pallidum）",
+"恙蟲病立克次菌（Orientia tsutsugamushi）",
+"砂眼披衣菌（Chlamydia trachomatis）",
+"肺炎黴漿菌（Mycoplasma pneumonia）"
+],
+"answer": 1,
+"explain": "草叢活動＋發燒＋**焦痂 (eschar)**＋淋巴結腫大 → 恙蟲病，首選 doxycycline。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-18",
+"source": "考古 W13下",
+"num": 18,
+"stem": "在黴漿菌感染（mycoplasma infection）之後，有時伴隨出現自體免疫性溶血性貧血（autoimmune hemolytic anemia），其原因為何？",
+"options": [
+"脾臟之高內皮小靜脈細胞（high endothelial venule, HEV）被活化，因而消滅紅血球所引起",
+"胸腺之中央移除（centraldeletion）機轉被活化，而消滅紅血球所引起",
+"引起人類白血球抗原(HLA 抗原)的表現，進而導致紅血球之消滅",
+"由於黴漿菌抗原與紅血球抗原分子類似性（molecular mimicry），而導致之自體免疫疾病"
+],
+"answer": 3,
+"explain": "黴漿菌感染誘發冷凝集素：IgM 認得紅血球 I 抗原，屬分子擬態。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-20",
+"source": "考古 W13下",
+"num": 20,
+"stem": "黴漿菌（Mycoplasma）與 L form 細菌同樣都缺乏細胞壁結構，其二者最大的差異為何？",
+"options": [
+"黴漿菌細胞膜上含有固醇，而 L form 細菌則無",
+"L form 細菌細胞膜上含有固醇，而黴漿菌則無",
+"在適當的生長條件下，黴漿菌可形成細胞壁結構，而 L form 細菌則否",
+"黴漿菌對-lactam 類藥物敏感，而 L form 細菌則有抗性"
+],
+"answer": 0,
+"explain": "兩者都沒有細胞壁。Mycoplasma 天生如此且細胞膜**有固醇**；L form 是一般細菌暫時失去細胞壁，膜上沒有固醇。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-21",
+"source": "考古 W13下",
+"num": 21,
+"stem": "披衣菌（Chlamydia）以下列何種型態在宿主細胞間傳染？",
+"options": [
+"微孢子（microspore）",
+"基體（elementary body）",
+"網狀體（reticulate body）",
+"包含體（inclusion body）"
+],
+"answer": 1,
+"explain": "在細胞間傳播的是 elementary body（基體、原體）。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-22",
+"source": "考古 W13下",
+"num": 22,
+"stem": "有關 Mycoplasma pneumonia 的敘述，下列何者正確？",
+"options": [
+"一般可利用 Vancomycin 治療",
+"其所造成的肺炎，病患的臨床症狀表現與胸部 X 光片的嚴重程度成正比",
+"黏附蛋白質 P1 是重要致病因子，可使 Mycoplasma pneumonia 黏附在具有纖毛的呼吸上皮細胞"
+],
+"answer": 2,
+"explain": "P1 adhesin 讓它黏在纖毛上皮並使纖毛停擺。(A) 沒有細胞壁，vancomycin 無效；(B) 典型是 X 光比症狀嚴重。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-23",
+"source": "考古 W13下",
+"num": 23,
+"stem": "The following lesions can appear in the patients with secondary syphilis, EXCEPT：",
+"options": [
+"skin rash",
+"Hutchinson’s triad",
+"Condylomata lata",
+"Generalized lymphadenopathy"
+],
+"answer": 1,
+"explain": "Hutchinson's triad（角膜炎、感音性耳聾、Hutchinson 齒）是**先天性梅毒**。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-24",
+"source": "考古 W13下",
+"num": 24,
+"stem": "Which of the following distinguishes syphilis from yaws？",
+"options": [
+"Syphilis is carried by a spirochete",
+"Syphilis has primary, secondary, and tertiary stages",
+"Syphilis is sexually transmitted",
+"Syphilis is treated with antibiotics",
+"Syphilis is a slow and progressive disease"
+],
+"answer": 2,
+"explain": "Yaws 是 T. pallidum 亞種 pertenue，靠皮膚接觸傳染。梅毒靠性行為。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-25",
+"source": "考古 W13下",
+"num": 25,
+"stem": "The RPR, VDRL, MHA-TP, FTA-ABS, and TPI tests are used to diagnose：",
+"options": [
+"Chlamydiosis",
+"Syphilis",
+"Lyme disease",
+"Rocky Mountain spotted fever",
+"Q fever"
+],
+"answer": 1,
+"explain": "這些都是梅毒血清學。篩檢：RPR、VDRL；確認：MHA-TP、FTA-ABS、TPI。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-26",
+"source": "考古 W13下",
+"num": 26,
+"stem": "Which is incorrect about Mycoplasma pneumonia：",
+"options": [
+"Has birds as a reservoir",
+"Common causes fever, malaise, sore throat, headache",
+"Initially cause of primary atypical pneumonia",
+"After 2 to 3 weeks develops into an unproductive cough and earache",
+"Is a bacterial cell without a cell wall"
+],
+"answer": 0,
+"explain": "M. pneumoniae 只感染人。以鳥為宿主的是 Chlamydophila psittaci。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-27",
+"source": "考古 W13下",
+"num": 27,
+"stem": "Chlamydia trachomatis causes：",
+"options": [
+"Nongonococcal urethritis（NGU）in males",
+"Cervicitis in females",
+"Congenital and adult inclusion conjunctivitis",
+"Ocular trachoma",
+"All of the above choices are correct"
+],
+"answer": 4,
+"explain": "C. trachomatis 可造成 NGU、子宮頸炎、包涵體結膜炎與砂眼。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-28",
+"source": "考古 W13下",
+"num": 28,
+"stem": "A 7-year-old child from Connecticut has a large circular rash that encircles the site of a previous tick bite. She is very tired and has severe flu-like symptoms that have lasted for 3 weeks. Which of the following microbes is most likely to be responsible for this disease？（103）",
+"options": [
+"Bartonella henselae",
+"Francisella tularensis",
+"Borrelia burgdorferi",
+"Rickettsia rickettsia",
+"Rickettsia prowazekii"
+],
+"answer": 2,
+"explain": "康乃狄克州＋蜱咬＋擴大的環狀紅疹 → 萊姆病。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-29",
+"source": "考古 W13下",
+"num": 29,
+"stem": "A 27-year-old sexually active man noticed an ulcer on his penis, but because he experienced no pain, he disregarded the problem and it went away. Approximately 6 months later, he developed flulike symptoms, with a sore throat and a generalized mucocutaneous rash over of his body. Which test is widely used for its serologic test？（103）",
+"options": [
+"Dick test",
+"Lung radiograph",
+"PPD test",
+"VDRL test",
+"Schick test"
+],
+"answer": 3,
+"explain": "無痛潰瘍自癒，數月後全身黏膜皮膚疹 → 二期梅毒，篩檢用 VDRL。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "w13b-30",
+"source": "考古 W13下",
+"num": 30,
+"stem": "What is the intracellular growth, or replication form of Chlamydia？",
+"options": [
+"Reticulate body",
+"Elementary body",
+"Replicate body",
+"Initial body Treponema & Mycoplasma & Rickettsia &"
+],
+"answer": 0,
+"explain": "RB 在胞內複製，EB 負責感染。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "f108-19",
+"source": "108 期末考古",
+"num": 19,
+"stem": "Which of the following test is used for primary diagnosis of syphilis？",
+"options": [
+"Well-Felix test",
+"Treponemal pallidum particle agglutination（TPHA）",
+"Rapid plasma reagin test（RPR）",
+"Fluorescent treponemal antibody absorption test（FTA-Abs）"
+],
+"answer": 2,
+"explain": "初步篩檢用 RPR／VDRL。TPHA 與 FTA-ABS 是確認。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "f108-20",
+"source": "108 期末考古",
+"num": 20,
+"stem": "Which pathogen infection can cause “Erythema chronicum migrans” on the skin in the early stage of infection？",
+"options": [
+"Leptospira interrogans",
+"Chlamydia trachomatis",
+"Borrelia burgdorferi",
+"Rickettsia prowazekii"
+],
+"answer": 2,
+"explain": "遊走性紅斑 → Borrelia burgdorferi。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "f108-21",
+"source": "108 期末考古",
+"num": 21,
+"stem": "Which of the following infectious diseases is not transmitted by ticks？",
+"options": [
+"Lyme disease",
+"plague",
+"Relapsing fever",
+"Rocky Mountain spotted fever"
+],
+"answer": 1,
+"explain": "鼠疫 (Yersinia pestis) 靠**跳蚤**。萊姆病硬蜱、落磯山斑疹熱蜱、地方性回歸熱軟蜱。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "f108-22",
+"source": "108 期末考古",
+"num": 22,
+"stem": "About Chlamydia trachomatis, which of the following statements is WRONG？",
+"options": [
+"In the life cycle, reticulate bodies（RBs） are responsible for binding to the receptors on host celss and stimulate uptake by the infected cells.",
+"Is the most common sexually transmitted bacteria in United States.",
+"Serovars Ab, B, Ba, or C can cause trachoma.",
+"When Chlamydia replicate inside the host cell, the phagosome with inclusion body can readily be detected."
+],
+"answer": 0,
+"explain": "負責結合受體、進入細胞的是 **EB**，不是 RB。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "f108-23",
+"source": "108 期末考古",
+"num": 23,
+"stem": "Which antibodies can be detected in the patients with acute Q fever？",
+"options": [
+"Phase I antibody only",
+"Phase II antibody only",
+"Both of Phase I and Phase II antibodies",
+"None of Phase I and Phase II antibodies"
+],
+"answer": 1,
+"explain": "急性 Q fever 只有 anti-phase II。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "f108-24",
+"source": "108 期末考古",
+"num": 24,
+"stem": "Which of the following bacteria is the major pathogen for causing Scrub typhus？",
+"options": [
+"Rickettsia prowazekii",
+"Rickettsia typhi",
+"Coxiella burnetiid",
+"Orientia tsutsugamushi"
+],
+"answer": 3,
+"explain": "叢林型斑疹傷寒（恙蟲病）= Orientia tsutsugamushi。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "f108-25",
+"source": "108 期末考古",
+"num": 25,
+"stem": "About Weil disease, which of following statement is WRONG？",
+"options": [
+"The major pathogen is a spirochete",
+"Can be transmitted by human louse",
+"The clinical symptoms include jaundice, renal failure, extensive vasculitis, and myocarditis",
+"Most of infections are related to the water activities"
+],
+"answer": 1,
+"explain": "Weil disease 是重症鉤端螺旋體病，經污染水感染。體蝨傳的是流行性斑疹傷寒與流行性回歸熱。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "f108-26",
+"source": "108 期末考古",
+"num": 26,
+"stem": "About mycoplasma and L form bacteria, which of the following statement is WRONG?",
+"options": [
+"L form bacteria does not have the cell wall (peptidoglycan)",
+"Mycoplasma cell membrane contains sterols",
+"Both are resistant to β-lactam antibiotic treatment",
+"L form bacteria cannot replicate"
+],
+"answer": 3,
+"explain": "L form 可以用不規則分裂的方式增殖，只是沒有細胞壁。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "f108-63",
+"source": "108 期末考古",
+"num": 63,
+"stem": "Pelvic inflammatory disease and tubo-ovarian abscess in female patients are usually caused by",
+"options": [
+"Cytomegalovirus",
+"Varicella zoster",
+"E. coli",
+"Gonorrhea"
+],
+"answer": 3,
+"explain": "PID 與輸卵管卵巢膿瘍常由淋病雙球菌引起；C. trachomatis 也是主因。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+},
+{
+"id": "f108-64",
+"source": "108 期末考古",
+"num": 64,
+"stem": "Which of the followings is not one of common causes of acute bacterial pyelonephritis?",
+"options": [
+"Urinary tract obstruction",
+"Pregnancy",
+"Vesicoureteral reflux",
+"Reiter syndrome"
+],
+"answer": 3,
+"explain": "Reiter syndrome（反應性關節炎）常在 C. trachomatis 尿道炎之後發生，不是腎盂腎炎的原因。",
+"tags": [
+"螺旋體、黴漿菌、披衣菌、立克次體"
+]
+}
+]

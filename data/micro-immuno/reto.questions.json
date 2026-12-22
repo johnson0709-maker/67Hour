@@ -1,0 +1,207 @@
+[
+{
+"id": "w9-29",
+"source": "考古 W9",
+"num": 29,
+"stem": "一位 22 歲的男性最近感到不適，並發覺自己體重驟減 30 磅，最近更發生輕微的發燒等流感症狀，並患有鵝口瘡(thrush)，伴隨嚴重而頻繁的腹瀉，此外亦有呼吸困難的現象，經肺部 X 光檢查顯示兩側有浸潤現象，在糞便檢體中測出梨形鞭毛蟲(Giardia)，此患者最可能被何病原菌感染而造成上述之病徵？(國考)",
+"options": [
+"疱疹病毒(herpesvirus)",
+"細小病毒 B19(parvovirus B19)",
+"人類免疫缺乏病毒(HIV)",
+"流行性感冒病毒(influenza virus)"
+],
+"answer": 2,
+"explain": "體重驟降、鵝口瘡、慢性腹瀉（Giardia）、雙側肺浸潤（考慮 PJP）→ 細胞免疫缺損，指向 HIV。",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "n17",
+"source": "原創新題",
+"stem": "HIV 感染早期，病毒主要使用的共受體為何？",
+"options": [
+"CXCR4",
+"CCR5",
+"CD28",
+"ICAM-1"
+],
+"answer": 1,
+"explain": "早期以 CCR5 (M-tropic) 為主；晚期部分病人出現用 CXCR4 (T-tropic) 的病毒。CCR5-Δ32 純合子對感染有抗性。",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "n18",
+"source": "原創新題",
+"stem": "Raltegravir 抑制 HIV 生命週期的哪個步驟？",
+"options": [
+"病毒套膜與細胞膜融合",
+"以 RNA 為模板合成 DNA",
+"病毒 DNA 嵌入宿主染色體",
+"多蛋白質切割與病毒成熟"
+],
+"answer": 2,
+"explain": "-tegravir 是 integrase 抑制劑。-navir 才是蛋白酶抑制劑。",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "n19",
+"source": "原創新題",
+"stem": "關於 HIV 蛋白酶抑制劑的作用，下列敘述何者正確？",
+"options": [
+"阻止病毒進入細胞",
+"產生的病毒顆粒無法成熟、沒有感染力",
+"使已整合的 provirus 被切除",
+"抑制宿主 RNA polymerase II"
+],
+"answer": 1,
+"explain": "Gag-Pol 多蛋白質切不開，出芽的病毒停在未成熟狀態。所有現行藥物都清不掉 provirus。",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "n20",
+"source": "原創新題",
+"stem": "HTLV-1 引起成人 T 細胞白血病，主要透過何者？",
+"options": [
+"攜帶 src 致癌基因",
+"Tax 蛋白活化宿主生長基因",
+"E6、E7 分解 p53 與 Rb",
+"gp120 直接裂解 T 細胞"
+],
+"answer": 1,
+"explain": "HTLV-1 不帶癌基因，靠 Tax 轉錄活化 IL-2、IL-2R 等基因，潛伏 30–50 年後約 5% 發病。帶 src 的是 Rous sarcoma virus。",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "n21",
+"source": "原創新題",
+"stem": "Prion 與病毒相比，下列何者為 prion 的特性？",
+"options": [
+"含有極短的 RNA 基因體",
+"可引起強烈的發炎與干擾素反應",
+"胺基酸序列改變才具有感染性",
+"由正常蛋白質改變構形而來，不含核酸"
+],
+"answer": 3,
+"explain": "PrPˢᶜ 與 PrPᶜ 的序列相同，只是 α-helix 變成 β-sheet。它不含核酸，也不引起免疫反應。",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "n22",
+"source": "原創新題",
+"stem": "HIV 病人 CD4 T 細胞 80 /µL，出現發燒、乾咳、低血氧，X 光呈雙側瀰漫性浸潤。最可能的病原為何？",
+"options": [
+"Streptococcus pneumoniae",
+"Pneumocystis jirovecii",
+"Mycoplasma pneumoniae",
+"Influenza A virus"
+],
+"answer": 1,
+"explain": "CD4 < 200 最具指標性的伺機感染是 PJP，表現為亞急性乾咳、低血氧、雙側間質浸潤。",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "n23",
+"source": "原創新題",
+"stem": "下列 HIV 蛋白與功能的配對，何者錯誤？",
+"options": [
+"gp41：膜融合",
+"Tat：促進病毒基因轉錄",
+"Nef：增加細胞表面 CD4 表現",
+"integrase：將病毒 DNA 嵌入宿主基因體"
+],
+"answer": 2,
+"explain": "Nef 會**降低**表面 CD4 與 MHC I。這樣可避免重複感染，也躲開 CTL。",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "n24",
+"source": "原創新題",
+"stem": "Kuru 的傳播方式為何？",
+"options": [
+"輸血",
+"蚊蟲叮咬",
+"食用受感染的人類腦組織",
+"吸入氣膠"
+],
+"answer": 2,
+"explain": "巴布亞紐幾內亞 Fore 族的喪葬儀式食用亡者腦組織而傳播。變異型 CJD 則和食用 BSE 牛肉有關。",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "f108-76",
+"source": "108 期末考古",
+"num": 76,
+"stem": "Which part of HIV facilitates its attachment to TH cells?",
+"accept": [
+"gp120",
+"gp 120"
+],
+"explain": "gp120 接 CD4 與共受體；gp41 負責融合。",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "f108-77",
+"source": "108 期末考古",
+"num": 77,
+"stem": "HIV 感染骨髓系細胞（巨噬細胞）時，除了 CD4 之外主要的共受體是？",
+"accept": [
+"CCR5"
+],
+"explain": "巨噬細胞以 CCR5 為主；T 細胞在晚期可用 CXCR4。",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "f108-79",
+"source": "108 期末考古",
+"num": 79,
+"stem": "Who was honoured \"The father of tumour virus\"?",
+"accept": [
+"Peyton Rous",
+"Rous"
+],
+"explain": "Rous 在 1911 年發現雞肉瘤可用無細胞濾液傳播，1966 年得諾貝爾獎。",
+"tags": [
+"反轉錄病毒與 prion"
+]
+},
+{
+"id": "f108-80",
+"source": "108 期末考古",
+"num": 80,
+"stem": "Name one human prion disease (English).",
+"accept": [
+"CJD",
+"Creutzfeldt-Jakob disease",
+"Kuru",
+"vCJD",
+"GSS",
+"FFI",
+"Fatal familial insomnia"
+],
+"explain": "人類：CJD、vCJD、GSS、FFI、Kuru。動物：scrapie、BSE。",
+"tags": [
+"反轉錄病毒與 prion"
+]
+}
+]

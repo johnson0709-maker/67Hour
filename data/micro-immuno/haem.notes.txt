@@ -1,0 +1,52 @@
+> **依據：** 今年共筆 W12-1（授課老師黃姿雯）。期末配分 7 分。考古 W12-1 與 108 期末重複同一種「何者錯誤」句型。
+
+## 一頁重點
+
+【必背】Haemophilus 需要 X factor（==hemin==）與 V factor（==NAD==），所以長在==巧克力培養基==。
+
+【必背】在 S. aureus 旁邊長出小菌落叫==satellite phenomenon==。
+
+【必背】Hib 莢膜是==PRP（polyribitol phosphate）==，造成==腦膜炎、會厭炎、蜂窩性組織炎、關節炎==。
+
+【必背】Hib 結合型疫苗從==2 個月==開始打；純多醣疫苗對==18 個月==以下無效。
+
+【必背】H. ducreyi → ==軟性下疳（痛）==；H. aegyptius → ==化膿性結膜炎==。
+
+【必背】百日咳毒素 S1 讓==Giα== 失效 → adenylate cyclase 不受抑制 → ==cAMP 上升== → 分泌物增加、==淋巴球增多==。
+
+【必背】Tracheal cytotoxin 是==peptidoglycan 片段==，讓==纖毛停擺==。
+
+【必背】百日咳三期：==黏膜期==（傳染力最強、像感冒）→ ==發作期==（陣發咳、whoop）→ 恢復期。
+
+【必背】百日咳採檢用==鼻咽吸出物==、合成纖維拭子，==不可用棉棒==；培養基是==Regan-Lowe==。
+
+【必背】Francisella 與 Legionella 都需要==cysteine==，可用==BCYE agar==。
+
+【必背】Legionella：水塔、冷氣，==不會人傳人==；特別的檢驗是==尿液抗原==。
+
+【必背】Brucella：==B. melitensis== 羊（最嚴重）、abortus 牛、suis 豬、canis 狗；臨床是==波狀熱==。
+
+【易錯陷阱】==Pontiac fever== 是輕症自限；==Legionnaires' disease== 才是高死亡率肺炎。
+
+【易錯陷阱】軟性下疳==痛==、病原 H. ducreyi；硬下疳==不痛==、病原 T. pallidum。
+
+## 比較表
+
+| 菌 | 傳染 | 疾病 | 毒力 | 治療 |
+|---|---|---|---|---|
+| H. influenzae b | 飛沫 | 腦膜炎、會厭炎 | PRP 莢膜、IgA protease | 第三代 cephalosporin |
+| B. pertussis | 飛沫（只有人） | 百日咳 | 黏附因子＋四種毒素 | macrolide |
+| F. tularensis | 蜱、兔、吸入 | 兔熱病 | 逃出吞噬體 | streptomycin、gentamicin |
+| Brucella | 牛羊豬、生乳 | 波狀熱 | 躲在網狀內皮系統 | doxycycline＋rifampin ≥6 週 |
+| L. pneumophila | 水霧 | 肺炎、Pontiac fever | 阻止溶體融合 | macrolide、fluoroquinolone |
+| Pasteurella | 貓狗咬傷 | 蜂窩性組織炎 | 莢膜 | penicillin |
+
+## 百日咳的因果
+
+黏附 (FHA、pertactin) → TCT 停掉纖毛、殺死纖毛細胞 → 黏液排不掉；同時 pertussis toxin 讓黏液**更多** → 只能用力咳 → 連續咳到吸不到氣 → 吸氣時的「whoop」。抗生素在發作期幫助有限，因為損傷已造成，要等纖毛上皮長回來。
+
+【必懂】布氏桿菌聚在胎盤、乳房、副睪，因為那裡有==赤蘚醇 (erythritol)==。人的胎盤沒有這麼多。
+
+【必懂】四種絕對需氧：==Bordetella、Francisella、Brucella、Legionella==。
+
+【必背】兔熱病最常見型是==ulceroglandular==：蜱咬 → 潰瘍＋局部淋巴結腫大。
