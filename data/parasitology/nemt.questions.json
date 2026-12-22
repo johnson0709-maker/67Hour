@@ -1,0 +1,886 @@
+[
+{
+"id": "p11-15",
+"source": "考古（線蟲）",
+"num": 15,
+"stem": "Toxocara canis 的 paratenic host 可以是下列何者動物？",
+"options": [
+"Wolf",
+"Chicken",
+"Fox",
+"Shepherd"
+],
+"answer": 1,
+"explain": "狗、狼、狐狸都是犬科，是終宿主。**雞**不合適，只能當儲幼宿主。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-29",
+"source": "考古（線蟲）",
+"num": 29,
+"stem": "可經由生食鴨肉而引起寄生蟲感染的是：",
+"options": [
+"P. westemani",
+"T. spiralis",
+"G. spinigerum",
+"A. simplex",
+"T. canis"
+],
+"answer": 2,
+"explain": "生食鴨肉要想到**棘顎口線蟲**（*Gnathostoma*）。鴨是牠的儲幼宿主。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-31",
+"source": "考古（線蟲）",
+"num": 31,
+"stem": "主要可造成 cutaneous larva migrans (CLM)之寄生蟲感染是下列何者：",
+"options": [
+"A. cantonensis",
+"G. spinigerum",
+"A. simplex",
+"W. bancrofti",
+"E. vermicularis"
+],
+"answer": 1,
+"explain": "棘顎口線蟲的幼蟲在皮下游走，造成**皮下幼蟲移行症**。最典型的病原其實是巴西鉤蟲，但選項沒有。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-32",
+"source": "考古（線蟲）",
+"num": 32,
+"stem": "下列何者寄生蟲的感染不可能侵犯腦部：",
+"options": [
+"G. spinigerum",
+"A. simplex",
+"T. spiralis",
+"S. stercoralis",
+"T. canis"
+],
+"answer": 1,
+"explain": "海獸胃線蟲停在**胃腸壁**，不會到腦。其他四種幼蟲都可能侵犯腦部。",
+"tags": [
+"組織線蟲與絲蟲"
+],
+"rep": [
+"考古（線蟲）第 96 題"
+]
+},
+{
+"id": "p11-33",
+"source": "考古（線蟲）",
+"num": 33,
+"stem": "下列敘述何者不正確：",
+"options": [
+"T. canis infective stage is F-form larvae",
+"T. trichiura 嚴重感染可導致 rectal prolapse",
+"T. spiralis 感染期為 encysted larvae",
+"吃入生或未烤熟的鴨肉可感染 G. spinigerum",
+"S. stercoralis 感染可能會引起水瀉(watery diarrhea)"
+],
+"answer": 0,
+"explain": "犬蛔蟲的感染型是**含幼蟲的蟲卵**，不是絲狀幼蟲。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-37",
+"source": "考古（線蟲）",
+"num": 37,
+"stem": "人類可以是下列哪一寄生蟲的中間與最終宿主：",
+"options": [
+"T. spiralis",
+"G. spinigerum",
+"T. trichiura",
+"B. malayi",
+"W. bancrofti"
+],
+"answer": 0,
+"explain": "旋毛蟲的成蟲在腸、幼蟲在肌肉，都在**同一個宿主**身上，所以人既是終宿主也是中間宿主。",
+"tags": [
+"組織線蟲與絲蟲"
+],
+"rep": [
+"考古（線蟲）第 97 題",
+"考古（線蟲）第 75 題"
+]
+},
+{
+"id": "p11-38",
+"source": "考古（線蟲）",
+"num": 38,
+"stem": "關於各種 Filaria 的敘述何者不正確：",
+"options": [
+"B. malayi 的 vector-mosquito",
+"L. loa 的 vector-deer fly",
+"感染期皆是 L3stage",
+"曾經於台灣流行的是 B. malayi",
+"W. bancrofti 的 vector-mosquito"
+],
+"answer": 3,
+"explain": "台灣（含金門、澎湖）流行過的是**班氏絲蟲**，不是馬來絲蟲。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-39",
+"source": "考古（線蟲）",
+"num": 39,
+"stem": "以下對於 W. bancrofti 的敘述何者正確：",
+"options": [
+"傳播的 vector-ants",
+"microfilaria 於患者血液中出現的最高濃度時間通常是在 AM 10:00-PM 2:00",
+"常導致 lymphangitis",
+"慢性期可見 elephantiasis 發生且常見好發於上肢",
+"可導致 tropical basophilia pulmonary syndrome 的發生"
+],
+"answer": 2,
+"explain": "班氏絲蟲住淋巴管，常引起**淋巴管炎**。微絲蚴在**半夜**最多；象皮病多在下肢。熱帶肺「嗜酸性」症被寫成嗜鹼性，所以 E 錯。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-40",
+"source": "考古（線蟲）",
+"num": 40,
+"stem": "關於 T. spiralis 的敘述何者正確：",
+"options": [
+"人只是此寄生蟲的中間宿主",
+"中東回教國家因民眾因不食豬肉，所以不會有感染此寄生蟲的病患",
+"慢性期時可見患者眼眶出現水腫",
+"幼蟲移行時可造成患者出現 splinter hemorrhages",
+"可偵測患者尿液是否出現蟲卵來進行診斷"
+],
+"answer": 3,
+"explain": "旋毛蟲幼蟲移行會造成**指甲下裂片狀出血**。眼眶水腫在急性期；診斷靠肌肉切片，不是尿液。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-42",
+"source": "考古（線蟲）",
+"num": 42,
+"stem": "下列對犬蛔蟲 (T. canis)的敘述，何者為錯誤？",
+"options": [
+"人類只是儲幼宿主（Paratenic host）",
+"造成內臟幼蟲移行症",
+"在人類發生在1至4歲幼童",
+"造成線蟲眼內炎",
+"臨床確診須從患童糞便找到蟲卵"
+],
+"answer": 4,
+"explain": "犬蛔蟲在人體**長不到成蟲、不會產卵**，驗糞便找不到。要靠血清抗體。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-43",
+"source": "考古（線蟲）",
+"num": 43,
+"stem": "下列何種寄生蟲可引起皮下幼蟲移行症（Cutaneous Larva Migrans, CLM）？",
+"options": [
+"E. vermicularis 蟯蟲",
+"T. spiralis 旋毛蟲",
+"Trichuris trichiura 鞭蟲",
+"Toxocara sp. 弓首線蟲屬",
+"A. braziliensse 巴西鉤蟲"
+],
+"answer": 4,
+"explain": "皮下幼蟲移行症最典型的病原是**巴西鉤蟲**。",
+"tags": [
+"組織線蟲與絲蟲"
+],
+"rep": [
+"考古（線蟲）第 54 題"
+]
+},
+{
+"id": "p11-44",
+"source": "考古（線蟲）",
+"num": 44,
+"stem": "欲診斷內臟幼蟲移行症 (Visceral Larvae Migrans, VLM) 下列何者錯誤？",
+"options": [
+"依據臨床症狀（triad，即明顯嗜伊紅球過高、肝臟腫大、球蛋白過高）",
+"糞便檢查",
+"肝臟切片檢查",
+"ELISA 測試犬（貓）蛔蟲抗原之抗體",
+"特別留意是否狗（貓）接觸"
+],
+"answer": 1,
+"explain": "內臟幼蟲移行症的蟲在內臟、不產卵，所以**驗糞便沒有用**。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-46",
+"source": "考古（線蟲）",
+"num": 46,
+"stem": "Toxocara canis 成蟲大小約為 Ascaris lumbricoides 的 1/3，對人體造成的傷害主要為：",
+"options": [
+"寄生於小腸搶奪營養",
+"吸盤造成小腸黏膜剝落損傷",
+"排泄物在小腸中吸收造成毒素作用",
+"幼蟲在內臟游走移行",
+"大量蟲體阻塞腸管"
+],
+"answer": 3,
+"explain": "犬蛔蟲在人體的傷害來自**幼蟲在內臟到處走**。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-57",
+"source": "考古（線蟲）",
+"num": 57,
+"stem": "下列何種寄生蟲可引起 Visceral Larvae Miagrans（VLM）：",
+"options": [
+"E. vermicularis",
+"F. buski",
+"T. trichiura",
+"Toxocara canis",
+"A. caninum"
+],
+"answer": 3,
+"explain": "內臟幼蟲移行症的代表是**弓首線蟲**（犬、貓蛔蟲）。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-61",
+"source": "考古（線蟲）",
+"num": 61,
+"stem": "李先生到醫院後的主訴為腹痛及噁心，而他兩個禮拜前曾經到日本旅遊吃了一些生魚片，根據他的旅遊史，李先生可能遭受何種感染？ Mr. Lee complained abdominal pain and nausea when he visited a doctor in the clinic. He traveled to Japan about two weeks ago and ate some sashimi. According to his travel history, he might be infected by？",
+"options": [
+"廣東住血線蟲（Angiostrongylus cantonensis）",
+"住肉旋毛蟲(Trichinella spiralis)",
+"鉤蟲(Hookworm)",
+"海獸胃線蟲(Anisakis simplex)"
+],
+"answer": 3,
+"explain": "吃生魚片後腹痛噁心，想到**海獸胃線蟲**，用胃鏡夾出來就好。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-62",
+"source": "考古（線蟲）",
+"num": 62,
+"stem": "下列關於廣東住血線蟲（Angiostrongylus cantonensis）的敘述，何者為真？(Which of the following statement about Angiostrongylus cantonensis is RIGHT？)",
+"options": [
+"傳播方式為糞口傳染（Transmission route is oral-fecal）",
+"不需要中間宿主（No intermediate host）",
+"腦脊髓液中可能偵測到幼蟲（The larvae might be detected in the cerebrospinal fluid）",
+"主要症狀為腹瀉（Diarrhea is the major symptom）"
+],
+"answer": 2,
+"explain": "廣東住血線蟲的幼蟲會跑到中樞神經，腦脊髓液偶爾找得到。人是吃到螺或蛞蝓裡的幼蟲。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-64",
+"source": "考古（線蟲）",
+"num": 64,
+"stem": "下列線蟲何者為卵胎生（Ovoviviparous）？",
+"options": [
+"T. cati 貓蛔蟲",
+"C. philippinensis 菲律賓毛細線蟲",
+"T. spiralis 住肉旋毛蟲",
+"E. vermicularis 蟯蟲",
+"A. canium 犬鉤蟲"
+],
+"answer": 2,
+"explain": "旋毛蟲直接生出**幼蟲**，不產卵到體外。絲蟲也是。",
+"tags": [
+"組織線蟲與絲蟲"
+],
+"rep": [
+"考古（線蟲）第 86 題"
+]
+},
+{
+"id": "p11-65",
+"source": "考古（線蟲）",
+"num": 65,
+"stem": "有某企業家採取以蝸牛黏液拌食生菜作為高血壓的生機療法，因此罹患了嗜酸性腦膜腦炎（Eosinophilic meningoencephalitis），他應該是感染了下列何種寄生蟲？",
+"options": [
+"A. cantonensis 廣東住血線蟲",
+"T. spiralis 住肉旋毛蟲",
+"Toxocara sp. 弓首線蟲",
+"E. vermicularis 蟯蟲",
+"A. caninum 犬鉤蟲"
+],
+"answer": 0,
+"explain": "蝸牛黏液加嗜酸性腦膜腦炎，就是**廣東住血線蟲**。",
+"tags": [
+"組織線蟲與絲蟲"
+],
+"rep": [
+"考古（線蟲）第 88 題",
+"考古（絛蟲）第 27 題"
+]
+},
+{
+"id": "p11-66",
+"source": "考古（線蟲）",
+"num": 66,
+"stem": "下列對廣東住血線蟲（A.cantonensis）的敘述，何者為錯誤？",
+"options": [
+"雌蟲兩條子宮及一條小腸互相纏繞似理髮廳標誌",
+"雌蟲陰門開口於蟲體末端",
+"雄蟲尾端具一小交尾囊",
+"又稱鼠肺線蟲",
+"肝臟穿刺是唯一的確診方法"
+],
+"answer": 4,
+"explain": "診斷看吃螺的病史、腦脊髓液嗜酸性球和血清抗體，**不做肝穿刺**。雌蟲的腸與子宮纏繞，像理髮廳的旋轉燈。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-67",
+"source": "考古（線蟲）",
+"num": 67,
+"stem": "班氏絲蟲(Wuchereria bancrofti)的節肢動物傳媒主要為：",
+"options": [
+"家蚊（Culex spp.）",
+"庫蠓（Culicoides）",
+"蚋（Similium）",
+"斑虻屬（Chrysops）",
+"水蚤（Cyclops）"
+],
+"answer": 0,
+"explain": "班氏絲蟲靠**家蚊**傳播。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-69",
+"source": "考古（線蟲）",
+"num": 69,
+"stem": "羅阿絲蟲（Loa loa）的節肢動物傳媒主要為：",
+"options": [
+"家蚊（Culex spp.）",
+"庫蠓（Culicoides）",
+"蚋（Similium）",
+"斑虻屬（Chrysops）",
+"水蚤（Cyclops）"
+],
+"answer": 3,
+"explain": "羅阿絲蟲靠**斑虻**（*Chrysops*，deer fly）。",
+"tags": [
+"組織線蟲與絲蟲"
+],
+"rep": [
+"考古（線蟲）第 90 題"
+]
+},
+{
+"id": "p11-70",
+"source": "考古（線蟲）",
+"num": 70,
+"stem": "蟠尾絲蟲（Onchocerca volvulus）的節肢動物傳媒主要為：",
+"options": [
+"家蚊（Culex spp.）",
+"庫蠓（Culicoides）",
+"蚋（Similium）",
+"斑虻屬（Chrysops）",
+"水蚤（Cyclops）"
+],
+"answer": 2,
+"explain": "蟠尾絲蟲靠**蚋**（黑蠅，*Simulium*）。蚋在河邊繁殖，所以叫河盲症。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-71",
+"source": "考古（線蟲）",
+"num": 71,
+"stem": "卡拉巴腫脹（Calabar swelling）是下列何種線蟲穿行皮下後所造成：",
+"options": [
+"弓首線蟲屬",
+"蟠尾絲蟲",
+"羅阿絲蟲",
+"麥地那線蟲",
+"巴西鉤蟲"
+],
+"answer": 2,
+"explain": "會游走的皮下腫塊（Calabar swelling）是**羅阿絲蟲**，牠還會從眼結膜下爬過去。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-72",
+"source": "考古（線蟲）",
+"num": 72,
+"stem": "下列線蟲何者其雌蟲只具一條生殖管？",
+"options": [
+"E. vermicularis 蟯蟲",
+"A. canium 犬鉤蟲",
+"T. spiralis 旋毛蟲",
+"Toxocara sp. 弓首線蟲屬",
+"A. braziliense 巴西鉤蟲"
+],
+"answer": 2,
+"explain": "旋毛蟲雌蟲只有**一條**生殖管，和鞭蟲、毛線蟲同一群。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-73",
+"source": "考古（線蟲）",
+"num": 73,
+"stem": "下列何種線蟲感染會造成組織中免疫複合體沈積，引起纖維化及發炎，產生蜥蜴皮、豹皮及囊狀的 hanging groin（鼠蹊懸垂）？",
+"options": [
+"斑氏絲蟲",
+"蟠尾絲蟲",
+"馬來亞絲蟲",
+"麥地那線蟲",
+"羅阿絲蟲"
+],
+"answer": 1,
+"explain": "蟠尾絲蟲主要傷**皮膚和眼睛**：豹皮、蜥蜴皮、鼠蹊懸垂。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-74",
+"source": "考古（線蟲）",
+"num": 74,
+"stem": "有關廣東住血線蟲（Angiostrongylus cantonensis）感染人體的敘述，何者為正確？",
+"options": [
+"成蟲寄生在肺動脈間",
+"可以藉由糞便檢查確診",
+"臨床可見 Eosinophil 明顯增多",
+"主要因食用螺肉罐頭而受到感染",
+"癒後病人 CNS 受損"
+],
+"answer": 2,
+"explain": "嗜酸性球明顯增多是重點。人體內的蟲多半停在腦部，驗糞便找不到。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-76",
+"source": "考古（線蟲）",
+"num": 76,
+"stem": "下列對旋毛蟲（T. spiralis）的敘述，何者為錯誤？",
+"options": [
+"雄蟲尾端具葉狀突起",
+"具念珠狀食道",
+"成蟲寄生於腸腔中",
+"家豬及老鼠是自然宿主",
+"囊胞化幼蟲（encyst larvae）最終會鈣化"
+],
+"answer": 2,
+"explain": "旋毛蟲成蟲鑽在**小腸黏膜裡**，不是漂在腸腔中。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-77",
+"source": "考古（線蟲）",
+"num": 77,
+"stem": "蟠尾絲蟲引起河盲症（河川盲，River blindness）的致病機轉為：",
+"options": [
+"成蟲通過或進入眼球時產生嚴重破壞致使眼盲",
+"成蟲搶奪 Vitamin B12 造成黃斑病變致使眼盲",
+"大量蟲體盤據眼球致使眼盲",
+"幼絲蟲穿入眼睛停留在前腔引起廣泛性虹膜炎，最後混濁物白膜蓋住瞳孔使眼全盲",
+"裝絲蟲穿入眼睛喫食角膜致使眼盲"
+],
+"answer": 3,
+"explain": "河盲症是**微絲蚴**進到眼睛、死掉後引起發炎，角膜和虹膜慢慢混濁。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-78",
+"source": "考古（線蟲）",
+"num": 78,
+"stem": "哥斯大黎加住血線蟲（Angiostrongylus costaricensis）在人體造成的臨床症狀主要為：",
+"options": [
+"嗜伊紅性腦膜腦炎",
+"蔓延性皮膚炎",
+"心肌炎",
+"成蟲在腸壁造成發炎病灶",
+"指甲下出血"
+],
+"answer": 3,
+"explain": "哥斯大黎加住血線蟲在**腸壁**的血管裡，症狀像闌尾炎。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-79",
+"source": "考古（線蟲）",
+"num": 79,
+"stem": "懷疑感染旋毛蟲（Trichinella spiralis），欲做確認診斷應採取下列哪一項檢查最正確？",
+"options": [
+"觀察臨床症狀",
+"肌肉生檢",
+"測特異抗體",
+"推出血液中的幼蟲",
+"只要有生吃豬肉即可認定"
+],
+"answer": 1,
+"explain": "確診要看到幼蟲，做**肌肉切片**。抗體是輔助。",
+"tags": [
+"組織線蟲與絲蟲"
+],
+"note": "原檔答案為 C（測特異抗體），本站依題目問「確認診斷」改為 B。"
+},
+{
+"id": "p11-80",
+"source": "考古（線蟲）",
+"num": 80,
+"stem": "在臺灣離島地區班氏絲蟲病的診斷，較為正確的方法是：",
+"options": [
+"在做白血球分類計數（WBC DC）時同時注意有無微絲蟲",
+"黃昏抽血做厚片檢查法（thick blood smear）",
+"夜間抽血做厚片檢查法",
+"黃昏採取末稍血液做厚片檢查法",
+"夜間採取末稍血液做厚片檢查法"
+],
+"answer": 4,
+"explain": "班氏絲蟲的微絲蚴夜裡才到**末梢血液**，所以半夜採末梢血做厚片。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-81",
+"source": "考古（線蟲）",
+"num": 81,
+"stem": "下列何種藥物可用以治療絲蟲感染? a. DEC（diethylcarbamazine, Hetrazan） b. Ivermectin（Mectizan） c. Mebendazole 無莫 d. Thiabendazole e. Pyrantel pamoate 康寶寧",
+"options": [
+"a & b",
+"a & c",
+"b & c",
+"c & d",
+"d & e"
+],
+"answer": 0,
+"explain": "淋巴絲蟲用 **DEC 和 ivermectin**，常再加 albendazole。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-83",
+"source": "考古（線蟲）",
+"num": 83,
+"stem": "淋巴性阻塞型絲蟲病（Obstructive Filariasis）最壞的結果會引發下列何種症狀？",
+"options": [
+"肝硬化及腹水",
+"皮膚產生蟲體聚集的結節",
+"河川盲",
+"腸阻塞",
+"象皮病（Elephantiasis）"
+],
+"answer": 4,
+"explain": "淋巴管長期阻塞的終點是**象皮病**。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-87",
+"source": "考古（線蟲）",
+"num": 87,
+"stem": "下列何種生物可作為 A.cantonensis 的中間宿主：",
+"options": [
+"非洲大蝸牛",
+"蛞蝓",
+"地螺—扁蝸牛",
+"以上皆是",
+"以上皆非"
+],
+"answer": 3,
+"explain": "蝸牛、蛞蝓、扁蝸牛都是廣東住血線蟲的中間宿主。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-89",
+"source": "考古（線蟲）",
+"num": 89,
+"stem": "下列何種寄生蟲曾經在台澎金馬地區流行引起 Elephantiasis：",
+"options": [
+"Onchocerva volvulus",
+"Drancunculus medinesis",
+"Loa loa",
+"Brugia malayi",
+"Wuchereria bancrofti"
+],
+"answer": 4,
+"explain": "台澎金馬流行過的象皮病來自**班氏絲蟲**。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p11-92",
+"source": "考古（線蟲）",
+"num": 92,
+"stem": "某幼童疑似感染 Toxocara canis 下列何者和該感染最不相關？",
+"options": [
+"Increased blood neutrophil count 血液嗜中性球異常增加",
+"Seropositive for Toxocara canis infection 血清中犬蛔蟲抗體呈陽性反應",
+"Hepatic enlargement in the infected child 病童肝臟腫大",
+"Infected kids had the history of frequent dog contact 病童常與狗接觸",
+"Playing in the sand often 常在沙坑上玩"
+],
+"answer": 0,
+"explain": "寄生蟲增加的是**嗜酸性球**，不是嗜中性球。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p198-1",
+"source": "考古（線蟲複選）",
+"num": 1,
+"stem": "可侵犯眼睛的線蟲是：",
+"options": [
+"A. cantonensis",
+"T. canis",
+"L. loa",
+"O. volvulus",
+"T. callipaeda"
+],
+"answer": [
+0,
+1,
+2,
+3,
+4
+],
+"explain": "五種都會到眼睛：廣東住血線蟲、犬蛔蟲、羅阿絲蟲、蟠尾絲蟲、東方眼蟲。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p198-6",
+"source": "考古（線蟲複選）",
+"num": 6,
+"stem": "可造成 cutaneous larva migrans (CLM) 之寄生蟲是下列何者：",
+"options": [
+"A. caninum",
+"G. spinigerum",
+"A. simplex",
+"W. bancrofti",
+"S. stercoralis"
+],
+"answer": [
+0,
+1,
+4
+],
+"explain": "犬鉤蟲、棘顎口線蟲、糞小桿線蟲（larva currens）都會在皮下游走。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p198-7",
+"source": "考古（線蟲複選）",
+"num": 7,
+"stem": "下列何者寄生蟲的感染可侵犯腦部：",
+"options": [
+"A. lumbricoides",
+"C. hepatica",
+"T. spiralis",
+"A. simplex",
+"T. canis"
+],
+"answer": [
+2,
+4
+],
+"explain": "旋毛蟲和犬蛔蟲的幼蟲會到腦。海獸胃線蟲只在胃腸。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p198-8",
+"source": "考古（線蟲複選）",
+"num": 8,
+"stem": "下列何者寄生蟲的感染可侵犯心臟：",
+"options": [
+"T. canis",
+"G. spinigerum",
+"T. spiralis",
+"B. malayi",
+"E. vermicularis"
+],
+"answer": [
+0,
+1,
+2
+],
+"explain": "旋毛蟲最有名，會造成**心肌炎**，也是死因。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p198-9",
+"source": "考古（線蟲複選）",
+"num": 9,
+"stem": "下列敘述何者正確：",
+"options": [
+"T. canis – infective stage is microfilaria",
+"T. trichiura – 嚴重感染可導致 rectal prolapsed",
+"T. spiralis – 感染期為 encysted larvae",
+"吃入生或未烤熟的鴨肉可感染 G. spinigerum",
+"D. medinensis 是目前已知最長的線蟲"
+],
+"answer": [
+1,
+2,
+3,
+4
+],
+"explain": "只有 A 錯。犬蛔蟲的感染型是含幼蟲的**蟲卵**。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p198-17",
+"source": "考古（線蟲複選）",
+"num": 17,
+"stem": "可經由生食豬肉而引起寄生蟲感染的是：",
+"options": [
+"P. westermani",
+"T. spiralis",
+"G. spinigerum",
+"A.costaricensis",
+"D. medinensis"
+],
+"answer": 1,
+"explain": "生豬肉對應**旋毛蟲**。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p198-18",
+"source": "考古（線蟲複選）",
+"num": 18,
+"stem": "引起 River blindness 的病原的敘述何者正確：",
+"options": [
+"受 mosquito 叮咬而受到 B. malayi 微絲蚴感染所引起",
+"可見 calabar swellings",
+"此病症常見於中西非洲與中南美洲",
+"失明的原因是因 O. volvulus 微絲蚴入侵眼部導致發炎反應所引起",
+"可藉 Mazzotti test 檢驗來輔助判斷"
+],
+"answer": [
+2,
+3,
+4
+],
+"explain": "A 的媒介應為蚋、病原應為蟠尾絲蟲；B 是羅阿絲蟲。**Mazzotti 試驗**是給少量 DEC 看有沒有過敏反應。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p198-19",
+"source": "考古（線蟲複選）",
+"num": 19,
+"stem": "關於各種 Filaria 的敘述何者正確：",
+"options": [
+"B. malayi 的 vector 是 mosquito",
+"L. loa 的 vector 是 deer fly",
+"感染期皆是 L3 stage",
+"曾經於台灣流行的是 B. malayi",
+"W. bancrofti 的 vector 是 midges"
+],
+"answer": [
+0,
+1,
+2
+],
+"explain": "D 應為班氏絲蟲；E 的媒介是蚊子，不是蠓。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p198-20",
+"source": "考古（線蟲複選）",
+"num": 20,
+"stem": "以下對於 W. bancrofti 的敘述何者不正確：",
+"options": [
+"傳播的媒介為螞蟻",
+"microfilaria 於患者血液中出現的最高濃度時間通常是在 AM10:00-PM2:00",
+"常導致 lymphangitis",
+"慢性期可見 elephantiasis 發生且常見好發於上肢",
+"易可導致 tropical eosinophilia 的發生"
+],
+"answer": [
+0,
+1,
+3
+],
+"explain": "媒介是蚊子、微絲蚴高峰在**夜間**、象皮病好發於**下肢**。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+},
+{
+"id": "p198-21",
+"source": "考古（線蟲複選）",
+"num": 21,
+"stem": "關於 T. spiralis 的敘述何者正確：",
+"options": [
+"豬是此寄生蟲的中間宿主",
+"中東回教國家民眾因不食豬肉，所以不會有感染此寄生蟲的病患",
+"可見患者眼眶出現水腫",
+"幼蟲移行時可造成患者出現 splinter hemorrhages",
+"可偵測患者血清是否出現抗 T. spiralis 的 IgG 抗體來輔助診斷"
+],
+"answer": [
+2,
+3,
+4
+],
+"explain": "豬同時是終宿主也是中間宿主；不吃豬肉的地方仍可能因其他野味感染。",
+"tags": [
+"組織線蟲與絲蟲"
+]
+}
+]

@@ -1,0 +1,837 @@
+[
+{
+"id": "p21-1",
+"source": "考古（吸蟲）",
+"num": 1,
+"stem": "Which of the following is correct about the development course of flukes？",
+"options": [
+"Cercariae → Miracidium",
+"Egg → Redia",
+"Sporocyst → Metacercaria",
+"Redia → Cercaria"
+],
+"answer": 3,
+"explain": "順序：卵 → miracidium → sporocyst → **redia → cercaria** → metacercaria → 成蟲。",
+"tags": [
+"吸蟲"
+],
+"rep": [
+"考古（吸蟲）第 51 題"
+],
+"zh": "吸蟲的發育過程，何者正確？"
+},
+{
+"id": "p21-2",
+"source": "考古（吸蟲）",
+"num": 2,
+"stem": "Which parasites’ two stages of intermediate hosts in the life cycle can be both the snails？(生活史中兩個中間宿主都可以為螺類的是？)",
+"options": [
+"Paragonimus westermani",
+"Fasciola hepatica",
+"Fasciolopsis buski",
+"Echinostoma spp."
+],
+"answer": 3,
+"explain": "**棘口吸蟲**的第一、第二中間宿主都可以是螺。",
+"tags": [
+"吸蟲"
+],
+"zh": "哪一種吸蟲生活史中，兩個中間宿主都可以是螺？"
+},
+{
+"id": "p21-3",
+"source": "考古（吸蟲）",
+"num": 3,
+"stem": "下列藥物何者可做為治療吸蟲病的共同藥：",
+"options": [
+"Thiabendazole",
+"Praziquantel",
+"Mebendazole",
+"Antibiotics",
+"Hetrazan-Diethylcarbamazine"
+],
+"answer": 1,
+"explain": "吸蟲和絛蟲的共同用藥是 **praziquantel**。例外是肝蛭。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-4",
+"source": "考古（吸蟲）",
+"num": 4,
+"stem": "來自嘉南地區，嚴重 enteritis、diarrhea 的病人，stool 中含大量尚未消化完全的食物和血絲及黏液，呈現黃綠色且具惡臭，同時不斷排氣，此人可能感染了：",
+"options": [
+"P.westermani",
+"C.sinensis",
+"D.dendriticum",
+"F.buski",
+"M.yokogawai"
+],
+"answer": 3,
+"explain": "薑片蟲是大型**腸**吸蟲，造成腹瀉和惡臭便。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-5",
+"source": "考古（吸蟲）",
+"num": 5,
+"stem": "Lung flukes 造成的病理機轉主要源自於：",
+"options": [
+"幼蟲分泌溶組織酵素",
+"蟲體巨大的吸盤",
+"貪得無厭的營養需求",
+"胰臟蟲囊造成的組織壓迫或破壞",
+"蟲體鈣化阻塞淋巴管"
+],
+"answer": 3,
+"explain": "肺吸蟲在肺裡形成**蟲囊**，壓迫並破壞肺組織。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-6",
+"source": "考古（吸蟲）",
+"num": 6,
+"stem": "Intestinal flukes 造成的病理機轉主要源自於：",
+"options": [
+"搶奪營養、吸血",
+"腹吸盤造成的管道黏膜損傷",
+"幼蟲分泌的溶組織酵素",
+"蟲體排泄物引起的毒素作用",
+"蟲體阻塞管道"
+],
+"answer": 1,
+"explain": "腸吸蟲用**腹吸盤**吸住腸壁，造成發炎和潰瘍。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-7",
+"source": "考古（吸蟲）",
+"num": 7,
+"stem": "下列哪種寄生蟲不會造成腦部的病理損傷？(Which of the following parasites do not cause pathological damage in the brain?)",
+"options": [
+"Heterophyes heterophyes",
+"Schistosoma japonicum",
+"Paragonimus westermani",
+"Dicrocoelium dendriticum"
+],
+"answer": 3,
+"explain": "槍狀肝吸蟲住**膽管**，不到腦。異形吸蟲、日本血吸蟲的蟲卵和肺吸蟲都可能到腦。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-8",
+"source": "考古（吸蟲）",
+"num": 8,
+"stem": "造成病人糞便中有黏液或血便之寄生蟲，有下列哪二種？（Which two following parasites cause the patient’s stool with mucus or blood？）",
+"options": [
+"Schistosoma mansoni and Schistosoma japonicum",
+"Fasciola hepatica and Clonorchis sinesis",
+"Schistosoma japonicum and Clonorchis sinesis",
+"Fasciola hepatica and Schistosoma mansoni"
+],
+"answer": 0,
+"explain": "曼氏和日本血吸蟲住**腸繫膜靜脈**，蟲卵穿破腸壁，所以有血便。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-9",
+"source": "考古（吸蟲）",
+"num": 9,
+"stem": "蟲體大小的比較何者正確 (Which of the following are right when compare the size of parasites？)：",
+"options": [
+"Metagonimus yokogawai > Opisthorchis viverrini",
+"Fasciolopsis buski > Schsitosoma japonicum",
+"Opisthorchis viverrini < Heterophyes heterophyes",
+"Fasciola hepatica < Clonorchis sinensis."
+],
+"answer": 1,
+"explain": "**薑片蟲**是最大的人體吸蟲，2 到 7.5 公分。異形吸蟲只有 1 到 2 毫米。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-10",
+"source": "考古（吸蟲）",
+"num": 10,
+"stem": "有關血吸蟲之敘述，下列何者正確？(Which statement about Schistosoma is correct？)",
+"options": [
+"幼蟲移行經肺臟時可造成咳嗽及咳血，到達肝臟時可能發生肝炎 (Larvae migrate through the lungs can cause cough and hemoptysis, and cause hepatitis as through the liver.)",
+"Schistosoma mansoni 因主要侵犯膀胱，所以病害性最嚴重（Schistosoma mansoni cause the most serious damage by invading mainly the bladder.）",
+"所有血吸蟲之診斷主要檢體是血液（Blood is main sample for the diagnosis of all schistosomiasis.）",
+"中國流行的血吸蟲種類主要是 Schistosoma mansoni （Schistosoma mansoni is mainly endemic Schistosoma species in China.）"
+],
+"answer": 0,
+"explain": "血吸蟲幼蟲會經過**肺**再到肝。侵犯膀胱的是埃及血吸蟲；中國流行的是日本血吸蟲。",
+"tags": [
+"吸蟲"
+],
+"rep": [
+"考古（吸蟲）第 20 題"
+]
+},
+{
+"id": "p21-11",
+"source": "考古（吸蟲）",
+"num": 11,
+"stem": "Clonorchis sinensis 之感染，有關其臨床特徵下列何者正確？(Which the following statement about the relevant clinical features of Clonorchis sinensis infection is correct？)",
+"options": [
+"頭痛(headache)，頭暈(dizziness)",
+"膽管炎(cholangitis)，膽囊炎(cholecystitis)",
+"經常引發急性胰臟炎(recurrent acute pancreatitis)",
+"急性腎衰竭(acute renal failure)"
+],
+"answer": 1,
+"explain": "中華肝吸蟲住膽管，所以是**膽管炎、膽囊炎**。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-12",
+"source": "考古（吸蟲）",
+"num": 12,
+"stem": "糞便檢體不適合用來檢查下列何種寄生蟲卵？(Which of the following parasite egg is not suitable to diagnose by fecal specimens？)",
+"options": [
+"Schistosoma haematobium",
+"Paragonimus westermani",
+"Heterophye heterophye",
+"Dicrocoelium dendriticum"
+],
+"answer": 0,
+"explain": "埃及血吸蟲住膀胱靜脈叢，蟲卵在**尿液**。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-13",
+"source": "考古（吸蟲）",
+"num": 13,
+"stem": "病人因膽結石而摘除膽囊，手術中從膽管中取出長 1.5 公分橘紅色柳葉狀的扁平蠕蟲，此人應是感染了：",
+"options": [
+"A. lumbricoides",
+"C. sinensis",
+"S. japonicum",
+"F. buski",
+"Hookworm"
+],
+"answer": 1,
+"explain": "膽管裡的柳葉狀扁蟲是**中華肝吸蟲**。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-14",
+"source": "考古（吸蟲）",
+"num": 14,
+"stem": "血吸蟲（Schistosoma）造成的病理機轉主要肇因於：",
+"options": [
+"搶奪營養、吸血",
+"具有腹吸盤造成的黏膜損傷",
+"幼蟲分泌溶組織酵素造成組織器官病變",
+"蟲體排泄物引起的毒素作用",
+"蟲體阻塞管道"
+],
+"answer": 2,
+"explain": "這題選 C，指尾動幼蟲鑽皮時分泌溶解組織的酵素。長期病變主要來自**蟲卵**引起的肉芽腫（見第 33 題）。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-15",
+"source": "考古（吸蟲）",
+"num": 15,
+"stem": "泰籍勞工在家鄉常以池塘裡未經煮熟的鹽漬水魚佐食，在糞便裡發現了形似 C. sinensis 的蟲卵，此人應是感染了：",
+"options": [
+"O. viverrini",
+"E. pancreaticum",
+"D. dendriticum",
+"F. buski",
+"F. hepatica"
+],
+"answer": 0,
+"explain": "泰國、鹽漬淡水魚，是**泰國肝吸蟲**，卵和中華肝吸蟲幾乎一樣。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-16",
+"source": "考古（吸蟲）",
+"num": 16,
+"stem": "Schistosoma haematobium 因為其寄生位置的特性，診斷是應採取下列何種檢體較為準確：",
+"options": [
+"Sputum",
+"Stool",
+"Urine",
+"C.S.F.",
+"Blood smear"
+],
+"answer": 2,
+"explain": "埃及血吸蟲驗**尿**，中午前後最多。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-17",
+"source": "考古（吸蟲）",
+"num": 17,
+"stem": "關於吸蟲生活史的特性，錯誤的為？",
+"options": [
+"有最終宿主及中間宿主",
+"幼蟲發育過程在水生動物或植物進行",
+"幼蟲發育至成蟲需脱皮",
+"幼蟲有無性增殖現象"
+],
+"answer": 2,
+"explain": "吸蟲長大**不用蛻皮**，蛻皮是線蟲的事。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-18",
+"source": "考古（吸蟲）",
+"num": 18,
+"stem": "下列何種吸蟲的生活史不具 metacercaria？",
+"options": [
+"Dicrocoelium dendriticum",
+"Clonorchis sinensis",
+"Fasciola hepatica",
+"Schistosoma haematobium"
+],
+"answer": 3,
+"explain": "血吸蟲的尾動幼蟲直接鑽皮膚，**沒有 metacercaria**，也沒有 redia。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-21",
+"source": "考古（吸蟲）",
+"num": 21,
+"stem": "哪一種吸蟲體型最大",
+"options": [
+"Opisthorchis viverrini",
+"Fasciolopsis buski",
+"Heterophyes heyerophyes",
+"Clonorchis sinesis"
+],
+"answer": 1,
+"explain": "最大的是**薑片蟲**。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-23",
+"source": "考古（吸蟲）",
+"num": 23,
+"stem": "蟲卵不具有卵蓋的是",
+"options": [
+"Fasciolopsis buski",
+"Fasciola hepatica",
+"Schistosoma japonicum",
+"Paragonimus westermani"
+],
+"answer": 2,
+"explain": "血吸蟲的卵**沒有卵蓋**，其他吸蟲都有。",
+"tags": [
+"吸蟲"
+],
+"rep": [
+"考古（吸蟲）第 53 題"
+]
+},
+{
+"id": "p21-24",
+"source": "考古（吸蟲）",
+"num": 24,
+"stem": "下列何者的睪丸不是呈珊瑚狀?",
+"options": [
+"Fasciola hepatica",
+"Opisthorchis viverrini",
+"Clonorchis sinesis",
+"Fasciolopsis buski"
+],
+"answer": 1,
+"explain": "泰國肝吸蟲的睪丸是**分葉狀**。中華肝吸蟲、肝蛭、薑片蟲是分枝的珊瑚狀。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-25",
+"source": "考古（吸蟲）",
+"num": 25,
+"stem": "Chatcot-Leyden crystals 的産生和哪種寄生蟲有關",
+"options": [
+"Fasciolopsis buski",
+"Fasciola hepatica",
+"Schistosoma japonicum",
+"Paragonimus westermani"
+],
+"answer": 3,
+"explain": "Charcot-Leyden 結晶來自**嗜酸性球**，肺吸蟲病人的痰裡看得到。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-26",
+"source": "考古（吸蟲）",
+"num": 26,
+"stem": "容易與 Clonorchis sinensis 誤診的蟲卵為?",
+"options": [
+"Paragonimus westermani",
+"Fasciola hepatica",
+"Heterophyes spp.",
+"Echinostoma spp."
+],
+"answer": 2,
+"explain": "異形吸蟲的卵和中華肝吸蟲一樣**又小又有卵蓋**。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-27",
+"source": "考古（吸蟲）",
+"num": 27,
+"stem": "Schistosoma 防治上的困難是因?",
+"options": [
+"無特效藥",
+"Autoinfection",
+"鏡檢不易發現蟲卵",
+"很多保蟲宿主"
+],
+"answer": 3,
+"explain": "日本血吸蟲的保蟲宿主很多（牛、豬、鼠），所以**很難根除**。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-28",
+"source": "考古（吸蟲）",
+"num": 28,
+"stem": "下列何種寄生蟲不是經由生食魚肉感染的？",
+"options": [
+"Dicrocoellum dendriticum",
+"Heterophyes heterophyes",
+"Clonorchis sinensis",
+"Opisthorchis viverrini"
+],
+"answer": 0,
+"explain": "槍狀肝吸蟲是誤食**螞蟻**。其他三種吃生魚。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-29",
+"source": "考古（吸蟲）",
+"num": 29,
+"stem": "下列何種寄生蟲不可能會引起腦部的症狀？",
+"options": [
+"Paragonimus westermani",
+"Heterophyes heterophyes",
+"Schistosoma japonicum",
+"Echinostoma spp."
+],
+"answer": 3,
+"explain": "棘口吸蟲只在**腸道**。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-31",
+"source": "考古（吸蟲）",
+"num": 31,
+"stem": "下列何種藥物對 Fasciola Hepatica 具有療效？",
+"options": [
+"Mebendazole",
+"Praziquantel",
+"Albendazole",
+"Bithionol"
+],
+"answer": 3,
+"explain": "肝蛭用 **triclabendazole**，舊藥是 bithionol。Praziquantel 對牠無效。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-32",
+"source": "考古（吸蟲）",
+"num": 32,
+"stem": "檢驗病人發現痰中含有血跡很有可能也同時於檢體中發現下列何種寄生蟲?",
+"options": [
+"Clonorchis metacercariae",
+"Paragonimus ova",
+"Schistosoma ova",
+"Wuchereria bancroft microfilariae"
+],
+"answer": 1,
+"explain": "血痰裡找蟲卵，是**肺吸蟲**。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-33",
+"source": "考古（吸蟲）",
+"num": 33,
+"stem": "血吸蟲致病的主要原因?",
+"options": [
+"成蟲吸血過多",
+"蟲體阻塞血管",
+"蟲卵引起的免疫及組織反應",
+"成蟲破壞血管"
+],
+"answer": 2,
+"explain": "血吸蟲病的主因是**蟲卵**卡在組織裡，引起 T 細胞主導的肉芽腫和纖維化。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-34",
+"source": "考古（吸蟲）",
+"num": 34,
+"stem": "哪一個組合是對的？",
+"options": [
+"Opisthorchis viverrini-螃蟹",
+"Echinostoma spp.-菱角",
+"Fasciola hepatica-魚",
+"Paragonimus westermani-血尿"
+],
+"answer": 1,
+"explain": "棘口吸蟲選項給菱角，相對合理。泰國肝吸蟲吃魚、肝蛭吃水草、肺吸蟲是血痰。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-35",
+"source": "考古（吸蟲）",
+"num": 35,
+"stem": "與 Clonorchis sinensis 有關的癌症為：",
+"options": [
+"胃癌",
+"膀胱癌",
+"膽道癌",
+"口腔癌"
+],
+"answer": 2,
+"explain": "中華和泰國肝吸蟲都會引起**膽管癌**。埃及血吸蟲對應膀胱癌。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-36",
+"source": "考古（吸蟲）",
+"num": 36,
+"stem": "下列何種寄生蟲感染時，可同時在痰與糞便發現蟲卵？",
+"options": [
+"Heterophyes heterophyes",
+"Schsitosoma japonicum",
+"Paragonimus westermani",
+"Dicrocoelium dendritidum"
+],
+"answer": 2,
+"explain": "肺吸蟲的卵咳出來，有些被吞下去，所以**痰和糞便**都有。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-37",
+"source": "考古（吸蟲）",
+"num": 37,
+"stem": "人類食用含有囊狀幼蟲的水生植物，不可能感染下列何種寄生蟲？",
+"options": [
+"Metagonimus yokogawai",
+"Fasciolopsis buski",
+"Fasciola hepatica",
+"Gastrodiscoides hominis"
+],
+"answer": 0,
+"explain": "橫川吸蟲吃**魚**。薑片蟲、肝蛭、人擬腹盤吸蟲都附在水生植物上。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-40",
+"source": "考古（吸蟲）",
+"num": 40,
+"stem": "下列何者寄生蟲不是經由生食魚肉感染的？",
+"options": [
+"Heterophyes heterophyes",
+"Opisthorchis felineus",
+"Clonorchis sinensis",
+"Gastrodiscoides hominis"
+],
+"answer": 3,
+"explain": "人擬腹盤吸蟲附在**水生植物**上，而且住**大腸**。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-41",
+"source": "考古（吸蟲）",
+"num": 41,
+"stem": "蟲卵具有尾刺的是：",
+"options": [
+"Schsitosoma mansoni",
+"Schsitosoma haematobium",
+"Schsitosoma japonicum",
+"Paragonimus westermani"
+],
+"answer": 1,
+"explain": "埃及血吸蟲的刺在**末端**。曼氏的刺在側邊，日本的只有小突起。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-42",
+"source": "考古（吸蟲）",
+"num": 42,
+"stem": "下列何者具有生殖吸盤：",
+"options": [
+"Metagonimus yokogawai",
+"Heterophyes heterophyes",
+"Clonorchis sinensis",
+"Fasciolopsis buski"
+],
+"answer": 1,
+"explain": "**異形吸蟲**有生殖吸盤，橫川吸蟲沒有。這是兩者的差別。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-43",
+"source": "考古（吸蟲）",
+"num": 43,
+"stem": "Biomphalaria spp.和何種寄生蟲感染有關？",
+"options": [
+"Schsitosoma japonicum",
+"Schsitosoma haematium",
+"Schsitosoma mansoni",
+"Paragonimus westermani"
+],
+"answer": 2,
+"explain": "螺的配對：*Biomphalaria* → **曼氏**、*Bulinus* → 埃及、*Oncomelania* → 日本。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-44",
+"source": "考古（吸蟲）",
+"num": 44,
+"stem": "容易與 Fasciola hepatica 搞混而誤診的蟲卵為？",
+"options": [
+"Paragonimus westermani",
+"Schsitosoma japonicum",
+"Heterophyes heterophyes",
+"Echinostoma spp."
+],
+"answer": 3,
+"explain": "棘口吸蟲的卵也又大又有卵蓋，容易和肝蛭、薑片蟲搞混。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-45",
+"source": "考古（吸蟲）",
+"num": 45,
+"stem": "Paragonimus westermani 於人體疾病之一般移行途徑為",
+"options": [
+"皮膚→血液循環→肺",
+"腸道→腹腔→胸腔→肺",
+"腸道→肺→血液循環→肺",
+"腸道→肝臟→血液循環→肺"
+],
+"answer": 1,
+"explain": "肺吸蟲：小腸 → **腹腔 → 橫膈 → 胸腔** → 肺。走錯路就會到腦。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-46",
+"source": "考古（吸蟲）",
+"num": 46,
+"stem": "下列何者吸蟲期生活史中不含 redia？",
+"options": [
+"Dicrocoelium dendriticum",
+"Clonorchis sinensis",
+"Fasciola hepatica",
+"Fasciolopsis buski"
+],
+"answer": 0,
+"explain": "槍狀肝吸蟲**沒有 redia**，由第二代 sporocyst 直接生 cercaria。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-48",
+"source": "考古（吸蟲）",
+"num": 48,
+"stem": "下列何種吸蟲，其纖毛幼蟲是蟲卵遭螺吞食而進入螺後才孵化感染的",
+"options": [
+"Schistosoma japonicum",
+"Clonorchis sinensis",
+"Paragonimus westermani",
+"Fasciolopsis buski"
+],
+"answer": 1,
+"explain": "中華肝吸蟲的卵要**被螺吃掉**才孵化。血吸蟲、薑片蟲、肺吸蟲在水裡孵。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-49",
+"source": "考古（吸蟲）",
+"num": 49,
+"stem": "蟲卵最大的是",
+"options": [
+"Fasciolopsis buski",
+"Opisthorchis viverrini",
+"Schistosoma japonicum",
+"Paragonimus westermani"
+],
+"answer": 0,
+"explain": "蟲卵最大的是**薑片蟲**（和肝蛭差不多，約 130 到 140 微米）。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-50",
+"source": "考古（吸蟲）",
+"num": 50,
+"stem": "下列何者吸蟲的睪丸是呈手掌狀的？",
+"options": [
+"Fasciola hepatica",
+"Opisthorchis viverrini",
+"Paragonimus westermani",
+"Fasciolopsis buski"
+],
+"answer": 2,
+"explain": "肺吸蟲的睪丸分葉，像**手掌**。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-52",
+"source": "考古（吸蟲）",
+"num": 52,
+"stem": "Halzoun Syndrome 和下列哪種寄生蟲有關",
+"options": [
+"Fasciolopsis buski",
+"Fasciola hepatica",
+"Schistosoma japonicum",
+"Paragonimus westermani"
+],
+"answer": 1,
+"explain": "吃生的羊肝，**肝蛭**幼蟲附在咽喉引起腫痛，叫 Halzoun。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-54",
+"source": "考古（吸蟲）",
+"num": 54,
+"stem": "下列何種寄生蟲是經由食入螞蟻所感染的？",
+"options": [
+"Dicrocoelium dendriticum",
+"Heterophyes heterophyes",
+"Clonorchis sinensis",
+"Opisthorchis viverrini"
+],
+"answer": 0,
+"explain": "吃到**螞蟻**的是槍狀肝吸蟲。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-55",
+"source": "考古（吸蟲）",
+"num": 55,
+"stem": "Fasciolopsis buski 寄生腸道以吸盤吸附於腸壁，下列敘述何者正確？",
+"options": [
+"是蟲體體積最大的吸蟲",
+"仍高度流行於台灣",
+"宿主主要吃了帶纖毛幼蟲之水生植物而受感染",
+"口吸盤與腹吸盤分別位於蟲體兩端"
+],
+"answer": 0,
+"explain": "薑片蟲是最大的吸蟲。人是吃到水生植物上的 **metacercaria**；口、腹吸盤都在前端。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-57",
+"source": "考古（吸蟲）",
+"num": 57,
+"stem": "下列吸蟲 praziquantel 治療無效的是？",
+"options": [
+"Dicrocoelium dendriticum",
+"Heterophyes heterophyes",
+"Fasciola hepatica",
+"Opisthorchis viverrini"
+],
+"answer": 2,
+"explain": "**肝蛭**對 praziquantel 無效，要用 triclabendazole。",
+"tags": [
+"吸蟲"
+]
+},
+{
+"id": "p21-58",
+"source": "考古（吸蟲）",
+"num": 58,
+"stem": "下列哪一隻蟲的第一病個病例是在台灣發現？",
+"options": [
+"Fasciolopsis buski",
+"Schistosoma japonicum",
+"Clonorchis sinensis",
+"Metagonimus yokogawai"
+],
+"answer": 3,
+"explain": "**橫川吸蟲**最早由橫川定在台灣發現。",
+"tags": [
+"吸蟲"
+]
+}
+]

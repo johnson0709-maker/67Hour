@@ -1,0 +1,116 @@
+[
+{
+"id": "bn-10",
+"source": "114 學年期末考古",
+"num": 10,
+"stem": "A certain protein can be denatured by urea. After the urea is removed, the protein spontaneously refolds back into its active tertiary structure. Which of the following thermodynamic descriptions of this protein refolding process is incorrect?",
+"options": [
+"The entropy of the protein itself must decrease.",
+"The process must be exothermic.",
+"The free energy of the reaction process must decrease.",
+"The total entropy, including both the protein itself and the environment, must increase"
+],
+"answer": 1,
+"explain": "自發只要求 **ΔG ＜ 0**，不一定放熱。疏水基團藏進去後水分子變自由，環境的熵上升，也能推動摺疊。",
+"tags": [
+"生物能量學"
+],
+"zh": "蛋白質被尿素變性，移除尿素後自己摺回有活性的樣子。關於再摺疊的熱力學，何者錯誤？",
+"ozh": [
+"蛋白質本身的熵一定下降",
+"過程一定放熱",
+"自由能一定下降",
+"蛋白質加環境的總熵一定上升"
+]
+},
+{
+"id": "bn-12",
+"source": "114 學年期末考古",
+"num": 12,
+"stem": "Which of the reaction releases the most abundant energy from ATP hydrolysis?",
+"options": [
+"Phosphoryl transfer",
+"Pyrophosphoryl transfer",
+"Adenylyl transfer",
+"All of the above release the same amount of energy"
+],
+"answer": 2,
+"explain": "Adenylyl transfer 放出 PPi，PPi 再被水解，等於用掉**兩個**高能鍵。",
+"tags": [
+"生物能量學"
+],
+"note": "這是連 PPi 水解一起算的說法，原考卷答案為 C。",
+"zh": "哪一種反應從 ATP 水解釋放最多能量？",
+"ozh": [
+"磷酸根轉移",
+"焦磷酸轉移",
+"腺苷酸（AMP）轉移",
+"以上都一樣"
+]
+},
+{
+"id": "bn-13",
+"source": "114 學年期末考古",
+"num": 13,
+"stem": "Which of the following statements about ATP is incorrect?",
+"options": [
+"The thioester bond is considered a high-energy bond due to its post-tetrameric stabilization compared to esters",
+"Phosphocreatine serves as a reservoir to regenerate ATP in muscle.",
+"The ratio between ADP and ATP determines the rate of ATP hydrolysis.",
+"ATP is kinetically stable but thermodynamically unstable."
+],
+"answer": 0,
+"explain": "硫酯高能，是因為它**共振穩定比較差**，不是比較好。",
+"tags": [
+"生物能量學"
+],
+"zh": "關於 ATP 與高能鍵，何者錯誤？",
+"ozh": [
+"硫酯鍵是高能鍵，因為它比一般酯更穩定",
+"磷酸肌酸是肌肉再生 ATP 的存庫",
+"ADP/ATP 比值影響 ATP 水解",
+"ATP 動力學穩定、熱力學不穩定"
+]
+},
+{
+"id": "bn-14",
+"source": "114 學年期末考古",
+"num": 14,
+"stem": "Which of the following statements about standard reduction potential (E°′) is incorrect?",
+"options": [
+"The electron transport chain transfers electrons from molecules with lower E°′ to those with higher E°′.",
+"Succinate oxidation produces FADH₂ instead of NADH because the ΔE°′ is insufficient to reduce NAD⁺",
+"Due to the higher E°′ of NAD⁺ compared to FAD, electrons carried by NADH generate more ATP than those carried by FADH₂ during the electron transport chain.",
+"E°′ is defined as the tendency of a chemical species to gain electrons."
+],
+"answer": 2,
+"explain": "NAD⁺ 的 E°′（−0.32 V）**比 FAD 低**。電子從低電位往高電位跑，NADH 落差大，所以 ATP 多。",
+"tags": [
+"生物能量學"
+],
+"zh": "關於標準還原電位 E°′，何者錯誤？",
+"ozh": [
+"電子由 E°′ 低的傳到高的",
+"Succinate 氧化的能量不足以還原 NAD⁺，所以產生 FADH₂",
+"因為 NAD⁺ 的 E°′ 比 FAD 高，NADH 產生較多 ATP",
+"E°′ 是得到電子的傾向"
+]
+},
+{
+"id": "n-bio-12",
+"source": "本站練習",
+"num": 12,
+"stem": "某反應 ΔG°′＝＋16.7 kJ/mol，與 ATP 水解（−30.5 kJ/mol）偶聯後的總 ΔG°′ 為何？",
+"options": [
+"＋47.2",
+"＋13.8",
+"−13.8",
+"−47.2"
+],
+"answer": 2,
+"explain": "自由能**直接相加**：16.7 − 30.5＝**−13.8**，變成自發。",
+"tags": [
+"生物能量學"
+]
+}
+]

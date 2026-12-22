@@ -113,6 +113,8 @@
 
 不設定也能用，紀錄留在瀏覽器。要讓手機和電腦同步：
 
+本站已接好一個東京的免費專案（`67hour`），下面是重建時的步驟。
+
 1. 到 [supabase.com](https://supabase.com) 用自己的帳號開一個免費專案，地區選離台灣近的。
 2. 左邊 **SQL Editor** → 貼上 `backend/setup.sql` 全部內容 → Run。
 3. **Authentication → Sign In / Providers → Email**：關掉「Confirm email」。內建寄信每小時只能寄 2 封，開著會讓同學註冊失敗。

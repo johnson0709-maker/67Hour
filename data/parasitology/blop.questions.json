@@ -1,0 +1,585 @@
+[
+{
+"id": "p338-4",
+"source": "考古（原蟲）",
+"num": 4,
+"stem": "以下哪一位科學家發現青蒿素可殺滅 Plasmodium falciparum，此一發現拯救數十億人的生命，因而榮獲 2015 年諾貝爾醫學獎? (Who discovered Artemisinin, which is capable of killing Plasmodium falciparum, saves the lives of several billion people that was awarded by the 2015 Nobel Prize in Medicine?)",
+"options": [
+"屠呦呦 Tu Youyou",
+"康貝爾 William C. Campbell",
+"大村智 Satoshi Omura",
+"歐基夫 John O’ Keefe"
+],
+"answer": 0,
+"explain": "**屠呦呦**發現青蒿素，2015 年得獎。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "p338-6",
+"source": "考古（原蟲）",
+"num": 6,
+"stem": "下列有關 Toxoplasma gondii 之敘述，何者正確?(Which of the following statement concerning Toxoplasma gondii is TRUE?)",
+"options": [
+"免疫正常之成人後天感染弓蟲，絕大多數都沒有臨床症狀(It is usually asymptomatic for most adults having normal immune function when acquired T. gondii infection)",
+"先天性感染以懷孕的第二個三個月(second trimester)時感染，先天性病變最嚴重(congenital abnormality is the most severe for pregnant women infected by T. gondii in their second trimester)",
+"其終宿主已經確定為犬類(the final host has been confirmed to be the canid)",
+"主要在宿主之紅血球細胞(RBC)內增生繁殖(reproductive replications take place mainly within host’s RBC)"
+],
+"answer": 0,
+"explain": "免疫正常的人感染弓蟲多半**沒症狀**。終宿主是**貓**；懷孕越早感染，胎兒病變越嚴重。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "p338-8",
+"source": "考古（原蟲）",
+"num": 8,
+"stem": "Primaquine 的殺傷對象主要是瘧原蟲的那些發育期？",
+"options": [
+"血液裂殖體（blood schizonts）、肝臟裂殖體（liver schizonts）及休眠體（hypnozoites）",
+"肝臟裂殖體（liver schizonts）、休眠體（hypnozoites）及配子母細胞（gametocytes）",
+"休眠體（hypnozoites）、配子母細胞（gametocytes）及血液裂殖體（blood schizonts）",
+"配子母細胞（gametocytes）、血液裂殖體（blood schizonts）及孢子體（sporozoites）"
+],
+"answer": 1,
+"explain": "Primaquine 打**肝臟期、休眠體、配子體**，對血液裂殖體效果差。用前要驗 **G6PD**。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "p338-10",
+"source": "考古（原蟲）",
+"num": 10,
+"stem": "老王至西非工作一年，期間曾多次遭到某種蠅類叮咬，其後叮咬處發生下疳（chancre），接著有週期性發燒、後頸淋巴結腫大（Winterbottom's sign）等症狀，血液及腦脊髓液中檢出的寄生蟲數並不高，他最可能感染的寄生蟲是：",
+"options": [
+"卵形瘧原蟲（Plasmodium ovale）",
+"羅得西亞錐蟲（Trypanosoma brucei rhodesiense）",
+"岡比亞錐蟲（Trypanosoma brucei gambiense）",
+"蟠尾絲蟲（Onchocerca volvulus）"
+],
+"answer": 2,
+"explain": "**西非**、寄生蟲數不高、頸後淋巴結腫大，是**岡比亞**錐蟲。東非、病程快、蟲數高的是羅德西亞。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "p338-11",
+"source": "考古（原蟲）",
+"num": 11,
+"stem": "下列何者與惡性瘧原蟲（Plasmodium falciparum）最無關？",
+"options": [
+"腦性瘧疾（cerebral malaria）",
+"黑熱病（black fever）",
+"赤痢性瘧疾（dysenteric malaria）",
+"黑水熱（blackwater fever）"
+],
+"answer": 1,
+"explain": "黑熱病是**利什曼原蟲**。腦性瘧疾、黑水熱都是惡性瘧。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "p338-12",
+"source": "考古（原蟲）",
+"num": 12,
+"stem": "下列有關瘧原蟲之敘述中，何者正確？",
+"options": [
+"感染人類之瘧疾中，以卵形瘧（ovale malaria）的地理分布最廣",
+"臺灣近年有境外移入諾氏瘧原蟲（Plasmodium knowlesi）感染的病例",
+"間日瘧原蟲（Plasmodium vivax）喜侵入較成熟的紅血球，且受感染的紅血球會有脹大的現象",
+"惡性瘧（malignant tertian malaria）的復發（relapse）源自患者肝細胞中潛藏之休眠體（hypnozoites）"
+],
+"answer": 1,
+"explain": "**諾氏瘧**來自獼猴，台灣有境外移入病例。間日瘧喜歡**年輕**紅血球；惡性瘧沒有休眠體。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "p338-14",
+"source": "考古（原蟲）",
+"num": 14,
+"stem": "王先生奉派駐任中非共和國外交官服務二年，近日因腹部腫脹及週期性發燒而返國就醫，經醫師檢查發現有肝脾腫大（hepatosplenomegaly）及貧血（anemia）病癥，住院後進行骨髓穿刺可見巨噬細胞內有寄生物。依據上述結果，王先生最可能感染何種寄生蟲？(1042)",
+"options": [
+"杜氏利什曼原蟲（Leishmania donovani）",
+"熱帶利什曼原蟲（Leishmania tropica）",
+"岡比亞錐蟲（Trypanosoma brucei gambiense）",
+"枯西氏錐蟲（Trypanosoma cruzi）"
+],
+"answer": 0,
+"explain": "肝脾腫大、骨髓巨噬細胞裡有蟲，是**杜氏利什曼原蟲**。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "p338-16",
+"source": "考古（原蟲）",
+"num": 16,
+"stem": "黑水熱（blackwater fever）通常與何種寄生蟲之感染有關？(1042)",
+"options": [
+"日本血吸蟲（Schistosoma japonicum）",
+"杜氏利什曼原蟲（Leishmania donovani）",
+"班氏絲蟲（Wuchereria bancrofti）",
+"惡性瘧原蟲（Plasmodium falciparum）"
+],
+"answer": 3,
+"explain": "黑水熱是**惡性瘧**大量溶血，血紅素尿。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "p338-19",
+"source": "考古（原蟲）",
+"num": 19,
+"stem": "以下關於弓蟲（Toxoplasma gondii）的敘述中，何者錯誤？(1052)",
+"options": [
+"人是其終宿主，而貓是其中間宿主",
+"在愛滋病患者可能導致弓蟲性腦炎（Toxoplasma encephalitis）",
+"文獻記載，孕婦得到急性弓蟲症（toxoplasmosis）時，spiramycin 為預防其胎兒子宮內感染的用藥之一",
+"弓蟲症在台灣屬第四類法定傳染病"
+],
+"answer": 0,
+"explain": "寫反了。弓蟲的終宿主是**貓**，人是中間宿主。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "p338-24",
+"source": "考古（原蟲）",
+"num": 24,
+"stem": "陳先生到印度鄉野自助旅行數月，回來後出現腹瀉、發燒、貧血等症狀，之後並出現肝脾腫大（hepatosplenomegaly）現象，骨髓穿刺在其巨噬細胞中發現無鞭毛體（amastigotes），血液及糞便檢查沒有其他發現，他最可能感染的寄生蟲病是：(1062)",
+"options": [
+"黑水熱（blackwater fever）",
+"黑熱病（black fever）",
+"絲蟲症（filariasis）",
+"卡格氏症（Chagas’disease）"
+],
+"answer": 1,
+"explain": "印度、肝脾腫大、巨噬細胞內的 amastigote，是**黑熱病**。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "p338-28",
+"source": "考古（原蟲）",
+"num": 28,
+"stem": "下列何種病媒滋生感染症較易藉由輸血途徑而造成人傳人感染？",
+"options": [
+"巴西利什曼原蟲病（leishmaniasis braziliensis）",
+"萊姆病（Lyme disease）",
+"恙蟲病（scrub typhus）",
+"巴貝氏原蟲症（babesiosis）"
+],
+"answer": 3,
+"explain": "**巴貝氏原蟲**住紅血球，可以經輸血傳染。",
+"tags": [
+"血液與組織原蟲"
+],
+"rep": [
+"考古（節肢動物）第 42 題"
+]
+},
+{
+"id": "p338-32",
+"source": "考古（原蟲）",
+"num": 32,
+"stem": "Which of the following statements about Leishmania spp. life cycle is FALSE?",
+"options": [
+"Has amastigote and promastigote forms",
+"Sandfly is the vector",
+"No animal reservoirs",
+"Prefer to infect macrophage",
+"Promastigote can be found in the midgut of vector"
+],
+"answer": 2,
+"explain": "利什曼原蟲有**狗、齧齒類**等保蟲宿主。",
+"tags": [
+"血液與組織原蟲"
+],
+"rep": [
+"108 醫技期末 第 4 題"
+],
+"zh": "關於利什曼原蟲的生活史，何者錯誤？",
+"ozh": [
+"有 amastigote 和 promastigote",
+"白蛉是病媒",
+"沒有動物保蟲宿主",
+"喜歡感染巨噬細胞",
+"病媒中腸有 promastigote"
+]
+},
+{
+"id": "p338-33",
+"source": "考古（原蟲）",
+"num": 33,
+"stem": "Which of the following statements about Trypanosomes is FALSE?",
+"options": [
+"The Romaña’s sign is caused by T.cruzi",
+"T. cruzi is transmitted by Triatomins spp.",
+"T. b. gambiense is transmitted by mosquitoes",
+"Chagas disease may cause heart failure",
+"T. b.gambiense can invade central nervous system(CNS)"
+],
+"answer": 2,
+"explain": "非洲錐蟲靠**采采蠅**，不是蚊子。",
+"tags": [
+"血液與組織原蟲"
+],
+"rep": [
+"108 醫技期末 第 5 題"
+],
+"zh": "關於錐蟲，何者錯誤？",
+"ozh": [
+"Romaña 徵象由 T. cruzi 引起",
+"T. cruzi 由錐蝽傳播",
+"T. b. gambiense 由蚊子傳播",
+"查加斯氏病可能造成心衰竭",
+"T. b. gambiense 會侵犯中樞神經"
+]
+},
+{
+"id": "p338-34",
+"source": "考古（原蟲）",
+"num": 34,
+"stem": "Which of the following statements is NOT associated with Kala-azar disease?",
+"options": [
+"L. donovani",
+"Sand fly",
+"Hepatomegaly and splenomegaly",
+"Double or triple fever peak",
+"The gold standard for diagnosis is blood smear"
+],
+"answer": 4,
+"explain": "黑熱病要做**骨髓、脾或肝的穿刺**。蟲在巨噬細胞裡，血液抹片看不到。",
+"tags": [
+"血液與組織原蟲"
+],
+"rep": [
+"108 醫技期末 第 6 題"
+],
+"zh": "哪一項和黑熱病無關？",
+"ozh": [
+"L. donovani",
+"白蛉",
+"肝脾腫大",
+"一天兩到三次高燒",
+"診斷金標準是血液抹片"
+]
+},
+{
+"id": "p338-35",
+"source": "考古（原蟲）",
+"num": 35,
+"stem": "Mr. Lee has traveled to Africa last month, the Winterbottom’s sign has been diagnosed after he came home. He might be infected by?",
+"options": [
+"Leishmania spp.",
+"T. cruzi",
+"P. falciparum",
+"T. b. gambiense",
+"P. vivax"
+],
+"answer": 3,
+"explain": "頸後淋巴結腫大（Winterbottom）是**岡比亞錐蟲**。",
+"tags": [
+"血液與組織原蟲"
+],
+"rep": [
+"108 醫技期末 第 7 題"
+],
+"zh": "李先生上個月去非洲，回來後出現 Winterbottom 徵象。可能感染什麼？"
+},
+{
+"id": "p338-36",
+"source": "考古（原蟲）",
+"num": 36,
+"stem": "Which of the following statements about the difference between T. b. gambiense and T. b. rhodesiense is FALSE?",
+"options": [
+"CNS penetration by T. b. rhodesiense only takes few weeks",
+"The infection area of T. b. gambiense is wetland biotope",
+"Both species can be treated by DFMO (eflornithine)",
+"Pentamidine should be used in the early stage of the disease",
+"The transmission cycle of T. b. rhodesiense is usually between wild animals to human"
+],
+"answer": 2,
+"explain": "Eflornithine 只對**岡比亞**有效。羅德西亞晚期用 melarsoprol。",
+"tags": [
+"血液與組織原蟲"
+],
+"rep": [
+"108 醫技期末 第 8 題"
+],
+"zh": "關於岡比亞與羅德西亞錐蟲的差別，何者錯誤？",
+"ozh": [
+"羅德西亞幾週內就侵犯中樞神經",
+"岡比亞流行於濕地",
+"兩者都能用 eflornithine 治療",
+"早期用 pentamidine",
+"羅德西亞通常由野生動物傳給人"
+]
+},
+{
+"id": "p338-37",
+"source": "考古（原蟲）",
+"num": 37,
+"stem": "Which of the following statements regarding Plasmodium falciparum is CORRECT?",
+"options": [
+"The only cause of cerebral malaria",
+"Associated with recurrent relapses due to hypnozoites in the liver",
+"The transmission route is oral-fecal",
+"Diarrhea is the major symptom",
+"All of the above"
+],
+"answer": 0,
+"explain": "腦性瘧疾幾乎都是**惡性瘧**。惡性瘧沒有休眠體。",
+"tags": [
+"血液與組織原蟲"
+],
+"rep": [
+"108 醫技期末 第 9 題"
+],
+"zh": "關於惡性瘧，何者正確？",
+"ozh": [
+"是腦性瘧疾唯一的原因",
+"因肝臟休眠體而反覆復發",
+"經糞口傳染",
+"主要症狀是腹瀉",
+"以上皆是"
+]
+},
+{
+"id": "p338-38",
+"source": "考古（原蟲）",
+"num": 38,
+"stem": "Which is the WHO recommended treatment for malaria?",
+"options": [
+"Quinine",
+"Artemisinin-based Combination Therapy (ACT)",
+"Halofantrine",
+"Mefloquine",
+"Chloroquine"
+],
+"answer": 1,
+"explain": "世界衛生組織建議**青蒿素複方**（ACT），單用容易抗藥。",
+"tags": [
+"血液與組織原蟲"
+],
+"rep": [
+"108 醫技期末 第 10 題"
+],
+"zh": "世界衛生組織建議用什麼治療瘧疾？",
+"ozh": [
+"奎寧",
+"青蒿素複方療法（ACT）",
+"Halofantrine",
+"Mefloquine",
+"Chloroquine"
+]
+},
+{
+"id": "p338-39",
+"source": "考古（原蟲）",
+"num": 39,
+"stem": "Which of the following statement regarding Plasmodium spp. is CORRECT?",
+"options": [
+"Transmitted by Anopheles spp.",
+"P. vivax can develop hypnozoite which can cause chronic infection.",
+"P. malariae can cause kidney syndrome.",
+"Sexual stage undergoes midgut of vector.",
+"All of the above."
+],
+"answer": 4,
+"explain": "四項都對。三日瘧會引起**腎病症候群**。",
+"tags": [
+"血液與組織原蟲"
+],
+"rep": [
+"108 醫技期末 第 11 題"
+],
+"zh": "關於瘧原蟲，何者正確？",
+"ozh": [
+"由瘧蚊傳播",
+"間日瘧有休眠體，可慢性感染",
+"三日瘧會引起腎病症候群",
+"有性期在病媒中腸",
+"以上皆是"
+]
+},
+{
+"id": "p338-40",
+"source": "考古（原蟲）",
+"num": 40,
+"stem": "Which of the following statements about malaria control is FALSE?",
+"options": [
+"RTS, S/AS01 vaccine is the best way to prevent infection",
+"Indoor residual spray is very effective to kill mosquito resting in the house after blood meal",
+"Intermittent preventive treatment (IPTp) can reduce malaria infection for pregnant women",
+"Drug resistance should be monitored carefully in the malaria endemic regions",
+"Primaquine should be used to kill the hypnozoites in the liver."
+],
+"answer": 0,
+"explain": "RTS,S 保護力有限，**不是最好的預防方法**。蚊帳和室內噴藥仍是主力。",
+"tags": [
+"血液與組織原蟲"
+],
+"zh": "關於瘧疾防治，何者錯誤？",
+"ozh": [
+"RTS,S 疫苗是最好的預防方法",
+"室內噴藥能殺死吸血後停在屋內的蚊子",
+"孕婦間歇性預防投藥可減少感染",
+"流行區要監測抗藥性",
+"Primaquine 用來殺肝臟的休眠體"
+]
+},
+{
+"id": "p338-41",
+"source": "考古（原蟲）",
+"num": 41,
+"stem": "If you see a congenital toxoplasmosis patient, which of the following statement is Not true?",
+"options": [
+"Caused by vertical transmission",
+"Retinochoroiditis might occur in adolescence",
+"The severity of the disease could be link to the stage of the pregnancy",
+"The mother might be infected by Toxoplasma gondii many years ago",
+"Could be no symptom at birth"
+],
+"answer": 3,
+"explain": "母親多年前感染已有免疫力，通常不傳給胎兒。危險的是**懷孕期間初次感染**。",
+"tags": [
+"血液與組織原蟲"
+],
+"zh": "先天性弓蟲症的病人，何者不正確？",
+"ozh": [
+"垂直傳染造成",
+"可能到青少年才出現視網膜脈絡膜炎",
+"嚴重度和懷孕階段有關",
+"媽媽可能是很多年前感染的",
+"出生時可能沒有症狀"
+]
+},
+{
+"id": "p338-42",
+"source": "考古（原蟲）",
+"num": 42,
+"stem": "Which development stage of Toxoplasma gondii can be found exclusively in cats?",
+"options": [
+"Ookinete",
+"Oocyst",
+"Tachyzoite",
+"Merozoite",
+"Cyst"
+],
+"answer": 1,
+"explain": "**卵囊**只在貓的腸道形成，隨貓糞排出。",
+"tags": [
+"血液與組織原蟲"
+],
+"rep": [
+"108 醫技期末 第 12 題"
+],
+"zh": "弓蟲的哪個時期只在貓身上出現？",
+"ozh": [
+"動合子",
+"卵囊",
+"速殖子",
+"裂殖子",
+"囊體"
+]
+},
+{
+"id": "p338-43",
+"source": "考古（原蟲）",
+"num": 43,
+"stem": "Which of the following statement regarding Babesia spp. is CORRECT?",
+"options": [
+"Transmitted by mosquito",
+"Human can be infected by blood transfusion",
+"Invade white blood cell",
+"Healthy immunocompetent patient may suffer life-threatening symptoms",
+"None of the above"
+],
+"answer": 1,
+"explain": "巴貝氏原蟲靠**硬蜱**傳播、侵犯**紅血球**，也會經輸血傳染。健康人多半沒症狀。",
+"tags": [
+"血液與組織原蟲"
+],
+"rep": [
+"108 醫技期末 第 13 題"
+],
+"zh": "關於巴貝氏原蟲，何者正確？",
+"ozh": [
+"由蚊子傳播",
+"人可經輸血感染",
+"侵犯白血球",
+"健康的人可能有致命症狀",
+"以上皆非"
+]
+},
+{
+"id": "p338-50",
+"source": "考古（原蟲）",
+"num": 50,
+"stem": "一位醫學系同學至印度進行志工活動，回台後約兩個月後，開始出現疲憊與肝脾腫大的現象，醫師診治發現他的發燒可以每24小時出現2次達39-40℃的高燒。以下敘述何者錯誤：（A medical student who ever had volunteer activity in India and when he went back to Taiwan two months later showed malaise, spleno-hepatomegaly from severe fever with a peak of 39-40℃ every 24hrs. Which of the following statement is FALSE?）",
+"options": [
+"該同學可能是感染Leishmania donovani （This student may be infected with Leishmania donovani）",
+"該fever特稱為Dum-dum fever （This special type of fever is called as “Dum-dum fever”）",
+"該同學可能是受到Sand fly叮咬所造成（This student possibly acquire the infection through the bite of sand fly）",
+"診斷該病的方法之一是偵測同學的血液中是否有amastigote （One of methods in diagnosis of this disease is detect any amastigote from student’s blood specimen）"
+],
+"answer": 3,
+"explain": "黑熱病的 amastigote 要從**骨髓或脾**找，不是血液。一天兩次高燒是典型線索。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "p338-52",
+"source": "考古（原蟲）",
+"num": 52,
+"stem": "對於Trypanosoma cruzi和Leishmania infantum的相關問題的比較，以下何者正確：",
+"options": [
+"傳播方式：前者乃因triatoma吸血後將口部的metacyclic trypomastigote傳入人體：後者為tsetse fly 吸血後將後腸部的metacyclic trypomastigote傳入人體",
+"急性期的特徵：前者可出現Romana’s sign：後者可出現Black water fever",
+"躲避宿主免疫捕殺：前者體表會模仿宿主成分躲過宿主免疫系統的識別：後者會以抗原變異躲避宿主免疫系統的識別",
+"感染期：前者是trypomastigote：後者是promastigote"
+],
+"answer": 3,
+"explain": "枯西氏錐蟲感染型是 **metacyclic trypomastigote**（在錐蝽**糞便**裡），利什曼是 **promastigote**。",
+"tags": [
+"血液與組織原蟲"
+]
+},
+{
+"id": "p338-53",
+"source": "考古（原蟲）",
+"num": 53,
+"stem": "A 27-year-old pregnant woman had fetal growth restriction and was positive for Toxoplasma gondii-specific IgM. Her baby was born with brain tissue loss, porencephaly and multiple intracranial calcifications. What is the most possible way she acquired this parasite?",
+"options": [
+"Drank boiled oocyst-contaminated water",
+"Consumed well-cooked encysted larva-contained meat",
+"Contacted with eggs-contaminated soil",
+"Ate raw and salted pork"
+],
+"answer": 3,
+"explain": "弓蟲感染途徑：**沒煮熟的肉**、貓糞污染的食物或土。煮熟就沒事。",
+"tags": [
+"血液與組織原蟲"
+],
+"zh": "27 歲孕婦胎兒生長遲滯，弓蟲 IgM 陽性。寶寶出生後有腦組織缺損與顱內鈣化。她最可能怎麼感染的？",
+"ozh": [
+"喝煮沸過的水",
+"吃煮熟的肉",
+"接觸有蟲卵的土",
+"吃生的醃豬肉"
+]
+}
+]

@@ -1,0 +1,276 @@
+[
+{
+"id": "p11-1",
+"source": "考古（線蟲）",
+"num": 1,
+"stem": "一種生物在其生活史中有某些型期（Stage）必須行寄生生活，否則即將死亡，此生物為：",
+"options": [
+"Obligatory Parasite",
+"Facultative Parasite",
+"Pseudo Parasite",
+"Spurious Parasite",
+"Temporary Parasite"
+],
+"answer": 0,
+"explain": "**Obligatory（絕對）**寄生：生活史一定有一段要寄生。Facultative（兼性）是可以自由生活，有機會才寄生。",
+"tags": [
+"寄生蟲總論"
+]
+},
+{
+"id": "p11-2",
+"source": "考古（線蟲）",
+"num": 2,
+"stem": "除了人類，其它動物也是某寄生蟲的終宿主（Definitive Host），則此類動物稱為：",
+"options": [
+"Reservoir Host",
+"Vector",
+"Paratenic Host",
+"Carrier",
+"Intermediate Host"
+],
+"answer": 0,
+"explain": "別的動物也養著同一隻蟲，就是**保蟲宿主**，也是人類感染的來源。",
+"tags": [
+"寄生蟲總論"
+]
+},
+{
+"id": "p11-3",
+"source": "考古（線蟲）",
+"num": 3,
+"stem": "自然環境中行自由生活（Free living），但接觸到適當的宿主即可轉行寄生生活之寄生蟲稱為：",
+"options": [
+"Obligatory Parasite",
+"Facultative Parasite",
+"Pseudo Parasite",
+"Spurious Parasite",
+"Temporary Parasite"
+],
+"answer": 1,
+"explain": "平常自由生活，遇到宿主才寄生，是**兼性**寄生蟲，例如糞小桿線蟲。",
+"tags": [
+"寄生蟲總論"
+]
+},
+{
+"id": "p11-4",
+"source": "考古（線蟲）",
+"num": 4,
+"stem": "指寄生蟲成蟲期或有性生殖期所寄生之宿主，稱為：",
+"options": [
+"Definitive Host",
+"Vector",
+"Paratenic Host",
+"Carrier",
+"Intermediate Host"
+],
+"answer": 0,
+"explain": "成蟲或**有性生殖**在誰身上，誰就是終宿主。",
+"tags": [
+"寄生蟲總論"
+]
+},
+{
+"id": "p11-5",
+"source": "考古（線蟲）",
+"num": 5,
+"stem": "寄生幼蟲於感染期進入不適合之宿主，不能發育至成蟲，只能以幼蟲型態留存，直至有機會再感染適合的宿主或死亡，此宿主稱：",
+"options": [
+"Reservoir Host",
+"Intermediate Host",
+"Paratenic Host",
+"Carrier",
+"Vector"
+],
+"answer": 2,
+"explain": "幼蟲進了不合適的宿主，只能等著被吃下去，這叫**儲幼宿主**（paratenic host）。",
+"tags": [
+"寄生蟲總論"
+]
+},
+{
+"id": "p11-6",
+"source": "考古（線蟲）",
+"num": 6,
+"stem": "寄生蟲幼蟲期或無性生殖期所寄生之宿主稱為：",
+"options": [
+"Definitive Host",
+"Vector",
+"Final Host",
+"Carrier",
+"Intermediate Host"
+],
+"answer": 4,
+"explain": "幼蟲或**無性生殖**在誰身上，誰就是中間宿主。",
+"tags": [
+"寄生蟲總論"
+],
+"rep": [
+"考古（線蟲）第 9 題"
+]
+},
+{
+"id": "p11-7",
+"source": "考古（線蟲）",
+"num": 7,
+"stem": "寄生蟲為適應寄生生活，會產生下列何種改變：",
+"options": [
+"消化器官發達",
+"大量增值的生殖方式",
+"加強代謝路徑",
+"以上皆是",
+"以上皆非"
+],
+"answer": 1,
+"explain": "寄生蟲把資源都拿去**生小孩**。消化器官反而退化，絛蟲連腸子都沒有；很多代謝也直接跟宿主拿。",
+"tags": [
+"寄生蟲總論"
+]
+},
+{
+"id": "p11-10",
+"source": "考古（線蟲）",
+"num": 10,
+"stem": "能進入人體並繼續發育的寄生蟲階段稱感染期，以下何者非寄生蟲的感染期？",
+"options": [
+"Embryonated eggs",
+"Filaria form larva",
+"Cercaria",
+"Metacercaria",
+"Rhabditiform larva"
+],
+"answer": 4,
+"explain": "線蟲的桿狀幼蟲還不能感染，要再蛻皮成**絲狀幼蟲**（filariform）才行。",
+"tags": [
+"寄生蟲總論"
+]
+},
+{
+"id": "p11-13",
+"source": "考古（線蟲）",
+"num": 13,
+"stem": "下列何者非世界衛生組織急欲消滅或控制之熱帶疾病？",
+"options": [
+"AIDS (愛滋病)",
+"TB (結核)",
+"Malaria (瘧疾)",
+"VLM (內臟幼蟲移行症)"
+],
+"answer": 3,
+"explain": "內臟幼蟲移行症不在世界衛生組織優先控制的名單上。",
+"tags": [
+"寄生蟲總論"
+]
+},
+{
+"id": "p11-45",
+"source": "考古（線蟲）",
+"num": 45,
+"stem": "下列何者為線蟲綱（Class Nematodes）的型態特徵：",
+"options": [
+"扁平的蟲體",
+"雌雄同體",
+"成蟲雌大雄小",
+"蟲體分節",
+"具有吸盤為附著器官"
+],
+"answer": 2,
+"explain": "線蟲是圓的、不分節、雌雄異體，而且**雌大雄小**。扁平、有吸盤的是吸蟲和絛蟲。",
+"tags": [
+"寄生蟲總論"
+]
+},
+{
+"id": "p11-60",
+"source": "考古（線蟲）",
+"num": 60,
+"stem": "被尊稱為「熱帶醫學之父」，對寄生蟲病研究又重大貢獻者為：",
+"options": [
+"日本 Nakagawa 中川幸庵博士",
+"英國內科醫生 Patrick Manson",
+"德國醫生 Bilharz",
+"中國許雨階博士",
+"日本 Yokogawa 橫川定博士"
+],
+"answer": 1,
+"explain": "**Patrick Manson** 發現蚊子傳播絲蟲，被稱為熱帶醫學之父。",
+"tags": [
+"寄生蟲總論"
+]
+},
+{
+"id": "p11-63",
+"source": "考古（線蟲）",
+"num": 63,
+"stem": "下列關於中間宿主的敘述，何者為真？（Which of the following statement about ―intermediate host is RIGHT？）",
+"options": [
+"宿主中的蟲體尚未達到性成熟（Not reach sexual maturity in the host）",
+"所有寄生蟲感染均需要中間宿主（Intermediate host is required for all parasite infections）",
+"廣東住血線的蟲中間宿主是魚類（The intermediate host of A. cantonensis is fish）",
+"寄生蟲生活史中，不可能有一個以上的中間宿主（More than one intermediate host for a parasite is not possible）"
+],
+"answer": 0,
+"explain": "中間宿主裡的蟲**還沒性成熟**。很多蟲不需要中間宿主，也有的需要兩個。",
+"tags": [
+"寄生蟲總論"
+]
+},
+{
+"id": "p11-84",
+"source": "考古（線蟲）",
+"num": 84,
+"stem": "下列何者寄生蟲屬於線蟲？",
+"options": [
+"Ancylostoma caninum",
+"Trichuris trichiura",
+"Wuchereria bancrofti",
+"All"
+],
+"answer": 3,
+"explain": "三種都是線蟲。",
+"tags": [
+"寄生蟲總論"
+]
+},
+{
+"id": "p11-85",
+"source": "考古（線蟲）",
+"num": 85,
+"stem": "下列何者非屬於土源性寄生蟲（soil-transmitted helminthiasis, STHs）：",
+"options": [
+"Hookworm",
+"Trichuris trichiura",
+"Ascaris lumbricoides",
+"Brugia malayi"
+],
+"answer": 3,
+"explain": "馬來絲蟲靠**蚊子**傳播，不是土源性。土源性四大：蛔蟲、鞭蟲、鉤蟲、糞小桿線蟲。",
+"tags": [
+"寄生蟲總論"
+]
+},
+{
+"id": "p198-3",
+"source": "考古（線蟲複選）",
+"num": 3,
+"stem": "下列何者可引起「人畜共通寄生蟲病」(parasitic zoonosis):",
+"options": [
+"T. canis",
+"T. spiralis",
+"W. bancrofti",
+"C. hepatica",
+"A. caninum"
+],
+"answer": [
+0,
+1,
+3,
+4
+],
+"explain": "來源是動物的就是人畜共通。**班氏絲蟲只有人**是宿主。",
+"tags": [
+"寄生蟲總論"
+]
+}
+]

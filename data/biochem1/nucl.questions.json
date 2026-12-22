@@ -1,0 +1,264 @@
+[
+{
+"id": "bm-37",
+"source": "114 學年期中考古",
+"num": 37,
+"stem": "Which of the following statements about purines and pyrimidines is incorrect?",
+"options": [
+"Thymine contains a methyl (−CH₃) group in its structure.",
+"Both purines and pyrimidines contain nitrogen in their structure.",
+"Guanine is a type of purine.",
+"The ring structure of pyrimidines is larger than that of purines."
+],
+"answer": 3,
+"explain": "**嘌呤**是兩個環，比較大；嘧啶只有一個環。",
+"tags": [
+"核酸與分子生物技術"
+],
+"zh": "關於嘌呤與嘧啶，何者錯誤？",
+"ozh": [
+"胸腺嘧啶有甲基",
+"兩者都含氮",
+"鳥糞嘌呤是嘌呤",
+"嘧啶的環比嘌呤大"
+]
+},
+{
+"id": "bm-39",
+"source": "114 學年期中考古",
+"num": 39,
+"stem": "Regarding the comparison of A, B, and Z forms of DNA, which of the following statements is incorrect?",
+"options": [
+"Helix diameter: A > B > Z.",
+"The ribose of A-form DNA is C3′-endo.",
+"Z-form DNA has both anti and syn glycosidic bonds.",
+"Base pairs per turn of helix: Z > B > A."
+],
+"answer": 3,
+"explain": "每圈鹼基對：**Z 12 ＞ A 11 ＞ B 約 10.5**。",
+"tags": [
+"核酸與分子生物技術"
+],
+"zh": "比較 A、B、Z 型 DNA，何者錯誤？",
+"ozh": [
+"螺旋直徑：A > B > Z",
+"A 型的核糖是 C3′-endo",
+"Z 型同時有 anti 和 syn 糖苷鍵",
+"每圈鹼基對：Z > B > A"
+]
+},
+{
+"id": "bm-41",
+"source": "114 學年期中考古",
+"num": 41,
+"stem": "In a PCR experiment, the annealing temperature (Ta) is set at 65°C, while the melting temperature (Tm) of the primers is 50°C. What effect is this most likely to have on the PCR results?",
+"options": [
+"It will decrease non-specific amplification, but also decrease amplification of the desired target.",
+"It will increase both non-specific amplification and amplification of the desired target.",
+"The PCR product will be amplified under optimal conditions.",
+"It will increase non-specific amplification and decrease amplification of the desired target."
+],
+"answer": 0,
+"explain": "黏合溫度比 Tm 高太多，引子**黏不上**，想要的和不想要的產物都變少。",
+"tags": [
+"核酸與分子生物技術"
+],
+"zh": "PCR 黏合溫度設 65°C，但引子 Tm 是 50°C，最可能的影響是什麼？",
+"ozh": [
+"非專一產物減少，目標產物也減少",
+"兩者都增加",
+"在最佳條件下擴增",
+"非專一增加、目標減少"
+]
+},
+{
+"id": "bm-42",
+"source": "114 學年期中考古",
+"num": 42,
+"stem": "Which of the following DNA fragments is palindromic?",
+"options": [
+"ATGCCA",
+"GAATTC",
+"AGTCGA",
+"AAGTC"
+],
+"answer": 1,
+"explain": "GAATTC 的互補股反過來讀還是 GAATTC，是**回文**，也是 *Eco*RI 的切點。",
+"tags": [
+"核酸與分子生物技術"
+],
+"zh": "下列哪一段 DNA 是回文序列？"
+},
+{
+"id": "bm-43",
+"source": "114 學年期中考古",
+"num": 43,
+"stem": "An RT-qPCR test was performed to quantify the COVID-19 RNA virus in two individuals. Jenny has a CT value of 16, while Kevin has a CT value of 14. What is the difference in RNA quantity in Jenny relative to Kevin?",
+"options": [
+"0.25",
+"2",
+"0.5",
+"4"
+],
+"answer": 0,
+"explain": "CT 每多 1，量就少一半。Jenny 多 2，所以是 (1/2)²＝**0.25** 倍。",
+"tags": [
+"核酸與分子生物技術"
+],
+"zh": "RT-qPCR 測新冠 RNA，Jenny 的 CT 是 16，Kevin 是 14。Jenny 的 RNA 量是 Kevin 的幾倍？"
+},
+{
+"id": "bm-45",
+"source": "114 學年期中考古",
+"num": 45,
+"stem": "Which of the following statements regarding the chemical properties of DNA is incorrect?",
+"options": [
+"A hypochromic effect occurs when two complementary nucleic acid strands pair to form a double-stranded structure.",
+"The higher the GC content, the lower the melting temperature.",
+"Separation of the two DNA strands is a reversible process.",
+"UV light can induce the formation of thymine dimers."
+],
+"answer": 1,
+"explain": "GC 有三個氫鍵、堆疊力也強，GC 越多 Tm **越高**。",
+"tags": [
+"核酸與分子生物技術"
+],
+"zh": "關於 DNA 的化學性質，何者錯誤？",
+"ozh": [
+"兩股配對時吸光下降（hypochromic）",
+"GC 越多，熔解溫度越低",
+"兩股分開是可逆的",
+"紫外線會造成胸腺嘧啶雙體"
+]
+},
+{
+"id": "bm-46",
+"source": "114 學年期中考古",
+"num": 46,
+"stem": "Which of the following statements about DNA sequencing technologies is incorrect?",
+"options": [
+"Nanopore sequencing is more accurate than NGS for single-nucleotide variant detection in short DNA fragments.",
+"The ability of dideoxynucleotides to terminate DNA synthesis is due to the absence of the 3′-OH group required for extension by DNA polymerase.",
+"In NGS, base-calling accuracy may decrease toward later sequencing cycles because delayed or incomplete nucleotide incorporation in some DNA strands causes signal desynchronization.",
+"For whole-genome sequencing, next-generation sequencing (NGS) is more suitable than Sanger sequencing."
+],
+"answer": 0,
+"explain": "Nanopore 讀得**長**，但單一鹼基的準確度通常不如 NGS。",
+"tags": [
+"核酸與分子生物技術"
+],
+"zh": "關於 DNA 定序技術，何者錯誤？",
+"ozh": [
+"偵測短片段的單一鹼基變異，Nanopore 比 NGS 準",
+"ddNTP 沒有 3′-OH，所以會終止合成",
+"NGS 越後面的循環，因訊號不同步而準確度下降",
+"全基因體定序用 NGS 比 Sanger 合適"
+]
+},
+{
+"id": "bm-47",
+"source": "114 學年期中考古",
+"num": 47,
+"stem": "Which of the following statements about DNA cloning and plasmid-based expression systems is incorrect?",
+"options": [
+"A T7 RNA polymerase-based expression system generally exhibits lower basal expression than a lac operon-based system.",
+"Increased expression of RNA I increased plasmid copy number.",
+"Increased expression of Rop reduces plasmid copy number.",
+"Increasing plasmid copy number does not always lead to higher protein yield, because excessive copy number may impose a metabolic burden on the host cell."
+],
+"answer": 1,
+"explain": "RNA I 是反義 RNA，會擋住引子 RNA II，所以 RNA I 越多，質體套數**越少**。Rop 幫助 RNA I。",
+"tags": [
+"核酸與分子生物技術"
+],
+"zh": "關於 DNA 選殖與質體表現系統，何者錯誤？",
+"ozh": [
+"T7 RNA 聚合酶系統的背景表現通常比 lac 系統低",
+"RNA I 增加會使質體套數增加",
+"Rop 增加會使套數減少",
+"套數多不一定蛋白質多，因為會造成細菌代謝負擔"
+]
+},
+{
+"id": "bm-48",
+"source": "114 學年期中考古",
+"num": 48,
+"stem": "Which of the following statements about the bacterial CRISPR/Cas9 system is incorrect?",
+"options": [
+"The CRISPR/Cas9 system functions as an adaptive immune defense against bacteriophage infection in bacteria.",
+"The CRISPR array contains short palindromic repeat sequences that contribute to the formation of guide RNA structures recognized by Cas9.",
+"PAM sequences are present in the bacterial CRISPR locus to prevent self-targeting by Cas9.",
+"Cas9 is an endonuclease that cleaves target DNA under the guidance of a guide RNA."
+],
+"answer": 2,
+"explain": "PAM 在**噬菌體的 DNA** 上，細菌自己的 CRISPR 裡**沒有** PAM，所以不會切自己。",
+"tags": [
+"核酸與分子生物技術"
+],
+"zh": "關於細菌的 CRISPR/Cas9，何者錯誤？",
+"ozh": [
+"是細菌對抗噬菌體的後天免疫",
+"CRISPR 陣列有短回文重複序列，幫助形成 guide RNA",
+"細菌的 CRISPR 位點有 PAM，避免切到自己",
+"Cas9 是由 guide RNA 引導的內切酶"
+]
+},
+{
+"id": "bm-49",
+"source": "114 學年期中考古",
+"num": 49,
+"stem": "If a scientist wants to knock out a specific gene using the CRISPR/Cas9 approach, which of the following statements is correct?",
+"options": [
+"Both Cas9 domains must be active to induce non-homologous end joining.",
+"Both Cas9 domains must be active to induce homology-directed repair.",
+"One of the Cas9 domains must be inactive to induce homology-directed repair.",
+"One of the Cas9 domains must be inactive to induce non-homologous end joining."
+],
+"answer": 0,
+"explain": "剔除基因靠**雙股斷裂**後 NHEJ 亂接，造成插入或缺失，兩個切割區都要有活性。",
+"tags": [
+"核酸與分子生物技術"
+],
+"zh": "想用 CRISPR/Cas9 剔除一個基因，何者正確？",
+"ozh": [
+"兩個切割區都有活性才能引發 NHEJ",
+"兩個切割區都有活性才能引發 HDR",
+"必須一個失活才能引發 HDR",
+"必須一個失活才能引發 NHEJ"
+]
+},
+{
+"id": "n-bio-1",
+"source": "114 學年期中考古",
+"num": 1,
+"stem": "關於雙股核酸的熱穩定度，下列排序何者正確？ Thermal stability of double-stranded nucleic acids?",
+"options": [
+"RNA–RNA > DNA–RNA > DNA–DNA",
+"DNA–DNA > DNA–RNA > RNA–RNA",
+"DNA–DNA > RNA–RNA > DNA–RNA",
+"三者相同"
+],
+"answer": 0,
+"explain": "A 型螺旋堆疊比較緊，所以 **RNA 越多越穩**。",
+"tags": [
+"核酸與分子生物技術"
+]
+},
+{
+"id": "n-bio-2",
+"source": "114 學年期中考古",
+"num": 2,
+"stem": "端粒富含 G，在細胞中可以穩定形成哪一種結構？ Which structure can G-rich telomeres form?",
+"options": [
+"雙股",
+"三股",
+"四股（tetraplex, G-quadruplex）",
+"五股"
+],
+"answer": 2,
+"explain": "四個 G 圍成一圈，中間抓一個 K⁺，疊成 **G-quadruplex**。",
+"tags": [
+"核酸與分子生物技術"
+]
+}
+]

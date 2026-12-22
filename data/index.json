@@ -2,6 +2,75 @@
  "title": "67Hour",
  "subjects": [
   {
+   "id": "biochem1",
+   "title": "生物化學（一）",
+   "en": "Biochemistry I",
+   "term": "1-2",
+   "chapters": [
+    {
+     "id": "prot",
+     "title": "胺基酸與蛋白質",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "memb",
+     "title": "細胞膜與運輸",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "enzy",
+     "title": "酵素與輔酶",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "nucl",
+     "title": "核酸與分子生物技術",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "carb",
+     "title": "醣類",
+     "ready": true,
+     "exam": "期末"
+    },
+    {
+     "id": "ther",
+     "title": "生物能量學",
+     "ready": true,
+     "exam": "期末"
+    },
+    {
+     "id": "glyc",
+     "title": "糖解、糖質新生、PPP 與肝醣",
+     "ready": true,
+     "exam": "期末"
+    },
+    {
+     "id": "tcac",
+     "title": "PDC、TCA 與電子傳遞鏈",
+     "ready": true,
+     "exam": "期末"
+    }
+   ],
+   "now": "期末",
+   "sets": [
+    {
+     "title": "114 學年期中",
+     "note": "原檔沒有答案，由本站推論",
+     "key": "em"
+    },
+    {
+     "title": "114 學年期末",
+     "note": "去年的考卷，答案對過",
+     "key": "ef"
+    }
+   ]
+  },
+  {
    "id": "micro-immuno",
    "title": "微生物與免疫學",
    "en": "Microbiology and immunology",
@@ -313,8 +382,8 @@
   },
   {
    "id": "biochem",
-   "title": "生物化學",
-   "en": "Biochemistry",
+   "title": "生物化學（二）",
+   "en": "Biochemistry II",
    "term": "2-1",
    "chapters": [
     {
@@ -332,10 +401,66 @@
    "term": "2-1",
    "chapters": [
     {
+     "id": "intr",
+     "title": "寄生蟲總論",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "nemi",
+     "title": "腸道線蟲",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "nemt",
+     "title": "組織線蟲與絲蟲",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "trem",
+     "title": "吸蟲",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "cest",
+     "title": "絛蟲",
+     "ready": true,
+     "exam": "期末"
+    },
+    {
+     "id": "intp",
+     "title": "腸道與自由生活原蟲",
+     "ready": true,
+     "exam": "期末"
+    },
+    {
+     "id": "blop",
+     "title": "血液與組織原蟲",
+     "ready": true,
+     "exam": "期末"
+    },
+    {
+     "id": "arth",
+     "title": "節肢動物",
+     "ready": true,
+     "exam": "期末"
+    },
+    {
      "id": "nat",
      "title": "一階國考題",
      "ready": true,
      "nat": true
+    }
+   ],
+   "now": "期末",
+   "sets": [
+    {
+     "title": "重複出現的考古",
+     "note": "歷屆不只出現一次的題目",
+     "key": "rep"
     }
    ]
   },
@@ -346,10 +471,77 @@
    "term": "2-1",
    "chapters": [
     {
+     "id": "epin",
+     "title": "流行病學概論與預防",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "meas",
+     "title": "疾病的測量",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "dyna",
+     "title": "傳染病動態與疫情調查",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "scre",
+     "title": "篩檢與診斷工具",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "tria",
+     "title": "預後與臨床試驗",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "desi",
+     "title": "研究設計",
+     "ready": true,
+     "exam": "期末"
+    },
+    {
+     "id": "risk",
+     "title": "風險估計",
+     "ready": true,
+     "exam": "期末"
+    },
+    {
+     "id": "bias",
+     "title": "偏差、干擾與交互作用",
+     "ready": true,
+     "exam": "期末"
+    },
+    {
+     "id": "caus",
+     "title": "因果推論",
+     "ready": true,
+     "exam": "期末"
+    },
+    {
      "id": "nat",
      "title": "一階國考題",
      "ready": true,
      "nat": true
+    }
+   ],
+   "now": "期末",
+   "sets": [
+    {
+     "title": "114 級期中",
+     "note": "去年的考卷，答案對過",
+     "key": "em"
+    },
+    {
+     "title": "114 級期末",
+     "note": "去年的考卷，答案對過",
+     "key": "ef"
     }
    ]
   },
@@ -901,6 +1093,10 @@
  ],
  "terms": [
   {
+   "id": "1-2",
+   "title": "大一下"
+  },
+  {
    "id": "2-1",
    "title": "大二上"
   },
@@ -1179,6 +1375,30 @@
      "chapters": [
       "viro"
      ]
+    }
+   ]
+  },
+  {
+   "subject": "epidemiology",
+   "title": "流病期末（依 114 級題型）",
+   "part": "期末",
+   "minutes": 70,
+   "sections": [
+    {
+     "n": 35,
+     "points": 100
+    }
+   ]
+  },
+  {
+   "subject": "epidemiology",
+   "title": "流病期中（依 114 級題型）",
+   "part": "期中",
+   "minutes": 70,
+   "sections": [
+    {
+     "n": 40,
+     "points": 100
     }
    ]
   }

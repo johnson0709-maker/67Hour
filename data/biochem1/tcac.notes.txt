@@ -1,0 +1,21 @@
+> **依據：** 依 114 學年大一生化期中、期末考題的範圍整理，不是共筆。上課有另外強調的，以老師的投影片為準。
+
+## 一頁重點
+
+【必背】PDC 五個輔因子：==TPP、lipoate、CoA、FAD、NAD⁺==。口訣：==The Lovely Coenzymes For Nerds==。
+
+【必背】TCA 一圈：==3 NADH、1 FADH₂、1 GTP、2 CO₂==。
+
+【必背】TCA 調控點：==citrate synthase、isocitrate dehydrogenase（速率決定）、α-ketoglutarate dehydrogenase==。
+
+【必背】質子：==I 送 4、II 送 0、III 送 4、IV 送 2==。NADH ==2.5== ATP、FADH₂ ==1.5== ATP。
+
+【必背】抑制劑：I ==rotenone==、III ==antimycin A==、IV ==CN⁻、CO==、ATP synthase ==oligomycin==、解偶聯 ==DNP、UCP1==。
+
+【必懂】PDC 磷酸化 → ==關==。Kinase 被 ATP、NADH、acetyl-CoA 活化；phosphatase 被 ==Ca²⁺、胰島素==活化。
+
+【必懂】質子回流的力量推 ATP synthase 轉動，讓 ATP ==放開==。
+
+【易錯陷阱】抑制劑 → 耗氧==下降==；解偶聯 → 耗氧==上升==、ATP 下降、==發熱==。
+
+【臨床連結】缺 B1 時先給葡萄糖會讓 PDC 更缺 TPP，==先給 thiamine==。

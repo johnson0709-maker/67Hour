@@ -322,7 +322,7 @@ async function shortcuts(s,qs){
     top?card("","#/weak/"+s.id,"優先補強",top.k,`考古 ${top.past} 題，`+(top.done?`目前答對 ${top.good} / ${top.done}`:"還沒測過")):null,
     fav?card("","#/fav/"+s.id,"收藏",`${fav} 題`,"考前再看一次"):null);
 }
-const SETS={slide:q=>q.slide,rep:q=>q.rep?.length&&!q.slide,f114:q=>/114 期末/.test(q.source||""),y114:q=>/今年期中/.test(q.source||""),y113:q=>/113 級期中/.test(q.source||"")};
+const SETS={slide:q=>q.slide,rep:q=>q.rep?.length&&!q.slide,f114:q=>/114 期末/.test(q.source||""),y114:q=>/今年期中/.test(q.source||""),y113:q=>/113 級期中/.test(q.source||""),em:q=>/114 (級|學年)期中考古/.test(q.source||""),ef:q=>/114 (級|學年)期末考古/.test(q.source||"")};
 const sets=(s,qs)=>{const l=(s.sets||[]).map(t=>[t,qs.filter(SETS[t.key]||(()=>0))]).filter(x=>x[1].length);if(!l.length)return null;
   return el("section",{},el("h2",{},"考前先做這幾組"),el("div",{class:"scs"},l.map(([t,q])=>{const d=q.filter(x=>S.q[x.key]).length,g=q.filter(x=>S.q[x.key]?.l).length;return el("a",{class:"sc",href:`#/set/${s.id}/${t.key}`},el("small",{},t.title),el("b",{},`${q.length} 題`),el("span",{},t.note),el("span",{},d?`做過 ${d} 題，最近答對 ${g} 題`:"還沒做過"))})))};
 const tools=(s,has)=>el("div",{class:"tabs"},el("a",{class:"btn",href:"#/practice/"+s.id},"篩選練習"),el("a",{class:"btn",href:"#/analysis/"+s.id},"考題分析"),has?el("a",{class:"btn",href:"#/sheet/"+s.id},"速記表"):null,el("a",{class:"btn",href:"#/roots"},"字根表"),el("a",{class:"btn",href:"#/exam/"+s.id},"模擬考"));
@@ -536,7 +536,7 @@ const V={
         el("p",{class:"mut"},"流程：摸底 → 必背 → 弱點 → 模擬。考古題優先，答錯的會一直回來，直到你補對兩次。")];
     }
     const t=S.term||IX.now,list=IX.subjects.filter(s=>s.term===t),n=due().length;let next=null,rows=[];
-    await Promise.all(list.map(s=>warm(s,chapters(s).filter(c=>!c.nat&&c.notes!==false))));for(const s of list){const cs=chapters(s);let done=0,ready=0;for(const c of cs)if(c.ready&&!c.nat&&c.notes!==false){ready++;const k=s.id+"/"+c.id,d=await chapter(s.id,c.id),st=stepsOf(d),miss=st.find(([id])=>!S.step[k]?.[id]);if(miss){next||={s,c,k,d,miss}}else done++}const nat=cs.some(c=>c.nat)||s.id==="nat-1";rows.push([s,cs.length,ready,done,nat])}
+    await Promise.all(list.map(s=>warm(s,chapters(s).filter(c=>!c.nat&&c.notes!==false))));for(const s of list){const cs=chapters(s),pt=partOf(s);let done=0,ready=0;for(const c of cs)if(c.ready&&!c.nat&&c.notes!==false){ready++;const k=s.id+"/"+c.id,d=await chapter(s.id,c.id),st=stepsOf(d),miss=st.find(([id])=>!S.step[k]?.[id]);if(miss){const x={s,c,k,d,miss,in:pt==="all"||!c.exam||c.exam===pt,go:!!Object.keys(S.step[k]||{}).length};if(!next||x.in&&!next.in||x.in===next.in&&x.s===next.s&&x.go&&!next.go)next=x}else done++}const nat=cs.some(c=>c.nat)||s.id==="nat-1";rows.push([s,cs.length,ready,done,nat])}
     const old=Object.keys(S.q).length>=30&&Date.now()-(S.saved||0)>14*DAY;
     return [hello(),el("h1",{},"今天讀什麼"),
       el("section",{class:"todo"},
@@ -701,7 +701,7 @@ async function route(){
 }
 addEventListener("hashchange",()=>{route().then(()=>{scrollTo(0,0);main.focus({preventScroll:true});Find.land()})});
 /* 板塊跟著游標傾斜，越寬的板塊角度越小 */
-{const Q=".tiles a,.sc,.hello,.todo,.flash,form.start";let cur=null;const off=()=>{if(cur){cur.classList.remove("on");cur=null}};
+{const Q=".tiles a,.sc,.hello,.todo>div,.flash,form.start";let cur=null;const off=()=>{if(cur){cur.classList.remove("on");cur=null}};
 if(matchMedia("(hover:hover)").matches){addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return;const c=e.target.closest?.(Q);if(c!==cur){off();if(!c)return;cur=c;c.classList.add("lift");void c.offsetWidth;c.classList.add("on");cur.box=c.getBoundingClientRect()}if(!c)return;
   const b=c.box,m=Math.min(8,2200/b.width),x=Math.max(0,Math.min(1,(e.clientX-b.left)/b.width))-.5,y=Math.max(0,Math.min(1,(e.clientY-b.top)/b.height))-.5;c.style.setProperty("--ry",(x*m).toFixed(2)+"deg");c.style.setProperty("--rx",(-y*m).toFixed(2)+"deg")},{passive:true});
 document.documentElement.addEventListener("pointerleave",off);addEventListener("scroll",off,{passive:true})}}

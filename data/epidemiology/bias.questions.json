@@ -1,0 +1,337 @@
+[
+{
+"id": "ef1-12",
+"source": "114 級期末考古",
+"num": 12,
+"stem": "Dr. Chen conducted a study to enroll subjects who are 39 and 41 years old, as age might be a confounder when he examines the association between certain exposure and disease. Which is the method that he used to address confounding?",
+"options": [
+"Stratification",
+"Multivariable regression modeling",
+"Randomization",
+"Matching",
+"Restriction"
+],
+"answer": 4,
+"explain": "只收 39 到 41 歲，是**限制**（restriction）。配對是讓兩組的年齡一樣。",
+"tags": [
+"偏差、干擾與交互作用"
+],
+"zh": "陳醫師只收 39 到 41 歲的人，因為年齡可能是干擾因子。他用了哪種方法？",
+"ozh": [
+"分層",
+"多變項迴歸",
+"隨機分派",
+"配對",
+"限制"
+]
+},
+{
+"id": "ef1-13",
+"source": "114 級期末考古",
+"num": 13,
+"stem": "Which of the following is a TRUE conclusion concerning matching?",
+"options": [
+"Once we have matched controls to cases according to a given characteristic, we can still assess the characteristic that is being matched.",
+"If an attempt is made to match on too many characteristics, it may prove difficult or impossible to adjust for all of the characteristics during data analysis.",
+"Matching on many variables may make it difficult to find an appropriate control.",
+"Individual matching differs from frequency matching because controls are selected from hospitals instead of from the general population.",
+"None of the above"
+],
+"answer": 2,
+"explain": "配對條件越多，越**找不到對照**。而且配對過的變項就不能再分析。",
+"tags": [
+"偏差、干擾與交互作用"
+],
+"zh": "關於配對，何者正確？",
+"ozh": [
+"配對過的變項仍可分析它的效果",
+"配對太多變項，分析時很難全部調整",
+"配對太多變項，很難找到合適的對照",
+"個別配對的對照來自醫院，頻率配對來自一般人口",
+"以上皆非"
+]
+},
+{
+"id": "ef1-14",
+"source": "114 級期末考古",
+"num": 14,
+"stem": "Which of the following represents the proper way to handle interaction in a study:",
+"options": [
+"Matching",
+"Restriction",
+"Adjust it in the model",
+"Report it",
+"Ignore it"
+],
+"answer": 3,
+"explain": "交互作用是真實現象，要**報告出來**，不是去掉它。",
+"tags": [
+"偏差、干擾與交互作用"
+],
+"zh": "研究中發現交互作用，正確的處理是什麼？",
+"ozh": [
+"配對",
+"限制",
+"在模型中調整掉",
+"報告出來",
+"忽略"
+]
+},
+{
+"id": "ef1-17",
+"source": "114 級期末考古",
+"num": 17,
+"stem": "Which of the following is a result of systematic error?",
+"options": [
+"Confounding",
+"Sampling variability",
+"Bias",
+"Ecological fallacy",
+"Interaction"
+],
+"answer": 2,
+"explain": "系統性誤差造成**偏差**。抽樣變異是隨機誤差。",
+"tags": [
+"偏差、干擾與交互作用"
+],
+"zh": "下列何者是系統性誤差的結果？",
+"ozh": [
+"干擾",
+"抽樣變異",
+"偏差",
+"生態謬誤",
+"交互作用"
+]
+},
+{
+"id": "ef1-18",
+"source": "114 級期末考古",
+"num": 18,
+"stem": "Information bias occurs when:",
+"options": [
+"There is an error in the measurement of exposure or outcome variables.",
+"There is an error due to systematic differences between participants and non-participants related to exposure.",
+"A lack of generalizability due to restriction.",
+"Prevalent cases instead of incident cases are used.",
+"A third variable that can distort the observed association between exposure and disease."
+],
+"answer": 0,
+"explain": "資訊偏差：**量錯或分錯**暴露、疾病。",
+"tags": [
+"偏差、干擾與交互作用"
+],
+"zh": "資訊偏差發生在什麼時候？",
+"ozh": [
+"暴露或結果的測量有誤",
+"參與者與未參與者有和暴露相關的系統性差異",
+"因限制而缺乏外推性",
+"用盛行病例取代新發病例",
+"第三個變項扭曲了關聯"
+]
+},
+{
+"id": "ef1-19",
+"source": "114 級期末考古",
+"num": 19,
+"stem": "Selection bias occurs when:",
+"options": [
+"The statistical power is limited due to small sample size.",
+"A third variable that can distort the observed association between exposure and disease.",
+"There is an error in the measurement of exposure or outcome variables.",
+"There is an error due to systematic differences between participants and non-participants related to exposure.",
+"There is an error when classifying a continuous variable as a categorical variable."
+],
+"answer": 3,
+"explain": "選擇偏差：**進來的人和沒進來的人**有系統性的不同。",
+"tags": [
+"偏差、干擾與交互作用"
+],
+"zh": "選擇偏差發生在什麼時候？",
+"ozh": [
+"樣本太少，統計檢定力不足",
+"第三個變項扭曲了關聯",
+"暴露或結果的測量有誤",
+"參與者與未參與者有和暴露相關的系統性差異",
+"把連續變項切成類別時出錯"
+]
+},
+{
+"id": "ef1-20",
+"source": "114 級期末考古",
+"num": 20,
+"stem": "A case-control study assessed the association between lifestyle factors and chronic kidney disease. The researcher recruited patients with chronic kidney disease who visited the Taipei Medical University Hospital clinic and recruited healthy controls from the people who participated in community health examinations in the Xinyi District. What potential bias may occur if there is a systematic difference in source population among cases and controls?",
+"options": [
+"Loss-to follow up bias",
+"Self-selection bias",
+"Healthy worker effect",
+"Berkson's bias",
+"Non-response bias"
+],
+"answer": 3,
+"explain": "病例來自醫院、對照來自別處，入院機率不同造成的是 **Berkson 偏差**。",
+"tags": [
+"偏差、干擾與交互作用"
+],
+"zh": "慢性腎病的病例來自北醫附醫門診，健康對照來自信義區社區健檢。若兩組的來源族群有系統性差異，可能是哪種偏差？",
+"ozh": [
+"失聯偏差",
+"自我選擇偏差",
+"健康工人效應",
+"Berkson 偏差",
+"未回應偏差"
+]
+},
+{
+"id": "ef1-21",
+"source": "114 級期末考古",
+"num": 21,
+"stem": "A case-control study of maternal use of Bendectin (吡哆醇：緩減孕吐藥物) during pregnancy as a possible risk factor for congenital pyloric stenosis (嬰兒肥厚性幽門狹窄) in the offspring is conducted. Bendectin use is assessed with a mailed self-administered questionnaire in a case group of mothers of infants with congenital pyloric stenosis and a control group of mothers of normal infants. The bias most likely to result in this study is:",
+"options": [
+"Recall bias",
+"Surveillance bias",
+"Interviewer bias",
+"Observer bias",
+"Self-selection bias"
+],
+"answer": 0,
+"explain": "生病寶寶的媽媽會**更努力回想**吃過什麼，是回憶偏差。",
+"tags": [
+"偏差、干擾與交互作用"
+],
+"zh": "用郵寄問卷問幽門狹窄嬰兒的媽媽和正常嬰兒的媽媽，懷孕時有沒有吃 Bendectin。最可能是哪種偏差？",
+"ozh": [
+"回憶偏差",
+"偵測偏差",
+"訪員偏差",
+"觀察者偏差",
+"自我選擇偏差"
+]
+},
+{
+"id": "ef1-22",
+"source": "114 級期末考古",
+"num": 22,
+"stem": "Among patients with liver cancer, current alcohol drinkers have a worse prognosis for survival than nondrinkers. What would be the impact on the odds ratio (OR) for a case-control study of current alcohol use and liver cancer mortality if prevalent cases were included with incident cases of the cancer?",
+"options": [
+"The OR would be affected by the information bias.",
+"The OR would be a better approximation of the relative risk (RR).",
+"There would be no difference in the OR when including prevalent cases.",
+"Increase the OR when prevalent cases are included.",
+"Decrease the OR when prevalent cases are included."
+],
+"answer": 4,
+"explain": "喝酒的人死得快，盛行病例裡喝酒的比例偏低，所以 OR **被低估**。這是存活（Neyman）偏差。",
+"tags": [
+"偏差、干擾與交互作用"
+],
+"zh": "肝癌病人中，喝酒的人存活較差。若病例對照研究同時納入盛行病例，OR 會怎樣？",
+"ozh": [
+"受資訊偏差影響",
+"更接近 RR",
+"沒有差別",
+"OR 上升",
+"OR 下降"
+]
+},
+{
+"id": "ef1-25",
+"source": "114 級期末考古",
+"num": 25,
+"stem": "Researchers assessed maternal living in stressful neighborhoods and birthweight. After adjusting for a set of covariates, the effect of the crime rate on birthweight decreased substantially (moved toward the null). This suggests evidence of:",
+"options": [
+"Positive interaction",
+"Negative interaction",
+"Positive confounding",
+"Negative confounding",
+"Neither confounding nor interaction"
+],
+"answer": 2,
+"explain": "調整後效果**變小**（往沒有關聯靠），表示原本被高估，是正向干擾。",
+"tags": [
+"偏差、干擾與交互作用"
+],
+"zh": "研究媽媽住在高壓社區與出生體重。調整一組共變項後，犯罪率對體重的影響明顯變小（往沒有影響靠）。這表示什麼？",
+"ozh": [
+"正向交互作用",
+"負向交互作用",
+"正向干擾",
+"負向干擾",
+"兩者皆無"
+]
+},
+{
+"id": "ef1-27",
+"source": "114 級期末考古",
+"num": 27,
+"stem": "A cohort study of a highly prevalent disease, stratified by sex. Females: exposed 240 diseased / 560 non-diseased, non-exposed 45 / 175. Males: exposed 150 / 50, non-exposed 50 / 48. What is the role of sex on the association?",
+"options": [
+"Neither confounding nor interaction",
+"Not confounding but interaction",
+"Not interaction but confounding",
+"Either confounding or interaction"
+],
+"answer": 2,
+"explain": "女 RR 1.47、男 RR 1.47，兩層**一樣**（沒有交互作用）；合併是 1.31，和分層**不同**（有干擾）。",
+"tags": [
+"偏差、干擾與交互作用"
+],
+"zh": "某高盛行率疾病的世代研究依性別分層（數字見原文）。性別在關聯中的角色是什麼？",
+"ozh": [
+"不是干擾也不是交互作用",
+"不是干擾，是交互作用",
+"不是交互作用，是干擾",
+"兩者之一"
+]
+},
+{
+"id": "n-epi-4",
+"source": "本站練習",
+"num": 4,
+"stem": "不抽菸不喝酒風險 0.120，只抽菸 0.195，只喝酒 0.126，兩者都有 0.306。加法尺度的判斷何者正確？",
+"options": [
+"預期 0.201，實際較高，為協同作用",
+"預期 0.321，實際較低，為拮抗作用",
+"預期 0.306，沒有交互作用",
+"加法尺度無法判斷"
+],
+"answer": 0,
+"explain": "預期＝0.195 ＋ 0.126 − 0.120＝**0.201**，實際 0.306 比較高，是**協同**。",
+"tags": [
+"偏差、干擾與交互作用"
+]
+},
+{
+"id": "n-epi-5",
+"source": "本站練習",
+"num": 5,
+"stem": "同上題，乘法尺度下兩者都有時的預期 RR 為何？",
+"options": [
+"1.050",
+"1.625",
+"1.706",
+"2.550"
+],
+"answer": 2,
+"explain": "0.195 ÷ 0.120＝1.625；0.126 ÷ 0.120＝1.050；相乘＝**1.706**。實際是 2.550，也是協同。",
+"tags": [
+"偏差、干擾與交互作用"
+]
+},
+{
+"id": "n-epi-6",
+"source": "本站練習",
+"num": 6,
+"stem": "50 名病例自述 10 人用藥，但沒承認的 40 人中有 10% 其實用過；200 名對照自述 20 人用藥且正確。關於 OR 的敘述何者正確？",
+"options": [
+"觀察 2.25、真實 3.50，屬差異性誤分，偏向 1",
+"觀察 3.50、真實 2.25，屬差異性誤分，偏離 1",
+"觀察 2.25、真實 3.50，屬非差異性誤分",
+"兩者相同"
+],
+"answer": 0,
+"explain": "觀察：10×180 ÷（40×20）＝2.25。真實：14×180 ÷（36×20）＝3.50。**只有病例組漏報**，所以是差異性誤分，往 1 靠。",
+"tags": [
+"偏差、干擾與交互作用"
+]
+}
+]

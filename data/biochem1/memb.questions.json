@@ -1,0 +1,228 @@
+[
+{
+"id": "bm-1",
+"source": "114 學年期中考古",
+"num": 1,
+"stem": "The fluidity of a lipid bilayer will be increased by:",
+"options": [
+"Decreasing the number of unsaturated fatty acids.",
+"Decreasing the temperature.",
+"Increasing the length of the alkyl chains.",
+"Increasing the temperature."
+],
+"answer": 3,
+"explain": "溫度越高膜越**流動**。不飽和脂肪酸越少、碳鏈越長，都會讓膜變硬。",
+"tags": [
+"細胞膜與運輸"
+],
+"zh": "下列何者會增加脂雙層的流動性？",
+"ozh": [
+"減少不飽和脂肪酸",
+"降低溫度",
+"增加碳鏈長度",
+"升高溫度"
+]
+},
+{
+"id": "bm-2",
+"source": "114 學年期中考古",
+"num": 2,
+"stem": "Phospholipase C hydrolyzes phosphatidylinositol 4,5-bisphosphate to form which signaling molecule that triggers Ca²⁺ release from the endoplasmic reticulum?",
+"options": [
+"Diacylglycerol phosphate",
+"Inositol 5-monophosphate",
+"Diacylglycerol",
+"Inositol 1,4,5-triphosphate"
+],
+"answer": 3,
+"explain": "PLC 切 PIP₂ 得到 **IP₃ 和 DAG**。IP₃ 讓內質網放出 Ca²⁺，DAG 留在膜上活化 PKC。",
+"tags": [
+"細胞膜與運輸"
+],
+"zh": "Phospholipase C 水解 PIP₂，產生哪一個會讓內質網放出 Ca²⁺ 的訊息分子？",
+"ozh": [
+"磷酸二醯甘油",
+"肌醇 5-單磷酸",
+"二醯甘油（DAG）",
+"肌醇 1,4,5-三磷酸（IP₃）"
+]
+},
+{
+"id": "bm-3",
+"source": "114 學年期中考古",
+"num": 3,
+"stem": "Which statement is false about the chloride-bicarbonate exchanger?",
+"options": [
+"The chloride-bicarbonate exchange protein increases the rate of bicarbonate transport across the membrane.",
+"The chloride-bicarbonate exchange protein uses ATP as an energy source to drive bicarbonate transport.",
+"The chloride-bicarbonate exchange protein transports chloride ions across the membrane.",
+"The chloride-bicarbonate exchange protein is classified as an antiporter."
+],
+"answer": 1,
+"explain": "這個交換器順著濃度梯度走，**不用 ATP**。它一進一出，是 antiporter。",
+"tags": [
+"細胞膜與運輸"
+],
+"zh": "關於氯離子–碳酸氫根交換器，何者錯誤？",
+"ozh": [
+"加快碳酸氫根穿過細胞膜",
+"用 ATP 推動碳酸氫根運輸",
+"會運送氯離子",
+"屬於反向運輸器（antiporter）"
+]
+},
+{
+"id": "bm-4",
+"source": "114 學年期中考古",
+"num": 4,
+"stem": "In one catalytic cycle, the Na⁺/K⁺ ATPase transporter transports _______, and consumes _______.",
+"options": [
+"Two Na⁺ out, three K⁺ in; ATP to ADP + Pi",
+"Three Na⁺ out, two K⁺ in; ATP to ADP + Pi",
+"Three Na⁺ in, two K⁺ out; ATP to ADP + Pi",
+"One Na⁺ out, one K⁺ in; ATP to ADP + Pi"
+],
+"answer": 1,
+"explain": "口訣：**3 鈉出、2 鉀進**，用掉一個 ATP。",
+"tags": [
+"細胞膜與運輸"
+],
+"zh": "Na⁺/K⁺ ATPase 一個循環運送什麼、用掉什麼？",
+"ozh": [
+"2 Na⁺ 出、3 K⁺ 進；ATP → ADP＋Pi",
+"3 Na⁺ 出、2 K⁺ 進；ATP → ADP＋Pi",
+"3 Na⁺ 進、2 K⁺ 出；ATP → ADP＋Pi",
+"1 Na⁺ 出、1 K⁺ 進；ATP → ADP＋Pi"
+]
+},
+{
+"id": "bm-5",
+"source": "114 學年期中考古",
+"num": 5,
+"stem": "FRAP experiments are generally used in membrane studies to examine:",
+"options": [
+"Transverse diffusion rates.",
+"Active transport rates.",
+"Lateral diffusion rates.",
+"Both transverse diffusion rates and active transport rates."
+],
+"answer": 2,
+"explain": "FRAP 是把一塊螢光漂白，看旁邊的分子多快補過來，測**側向擴散**。",
+"tags": [
+"細胞膜與運輸"
+],
+"zh": "FRAP（螢光漂白回復）用來研究膜的什麼？",
+"ozh": [
+"上下翻轉的速率",
+"主動運輸速率",
+"側向擴散速率",
+"翻轉與主動運輸兩者"
+]
+},
+{
+"id": "bm-6",
+"source": "114 學年期中考古",
+"num": 6,
+"stem": "For membrane proteins the hydropathy plot can be used to:",
+"options": [
+"Determine the carbohydrate attached to a protein.",
+"Deduce the quaternary structure of a membrane protein.",
+"Determine the percent of water embedded in the protein structure.",
+"Predict whether a given protein sequence contains membrane-spanning segments."
+],
+"answer": 3,
+"explain": "疏水性圖連續約 20 個疏水胺基酸，就可能是一段**穿膜螺旋**。",
+"tags": [
+"細胞膜與運輸"
+],
+"zh": "膜蛋白的疏水性圖（hydropathy plot）可以做什麼？",
+"ozh": [
+"判斷接了什麼醣",
+"推出四級結構",
+"測蛋白質中含水比例",
+"預測有沒有穿膜片段"
+]
+},
+{
+"id": "bm-7",
+"source": "114 學年期中考古",
+"num": 7,
+"stem": "Glucose transport into erythrocytes is an example of:",
+"options": [
+"Active transport",
+"Antiport",
+"Electrogenic uniport",
+"Facilitated diffusion"
+],
+"answer": 3,
+"explain": "紅血球用 **GLUT1**，順著濃度走、不耗能，是促進擴散。",
+"tags": [
+"細胞膜與運輸"
+],
+"zh": "葡萄糖進入紅血球屬於哪一種運輸？",
+"ozh": [
+"主動運輸",
+"反向運輸",
+"產生電位的單向運輸",
+"促進擴散"
+]
+},
+{
+"id": "bm-8",
+"source": "114 學年期中考古",
+"num": 8,
+"stem": "A major evolutionary advantage of eukaryotic cells over prokaryotic cells is the presence of internal membrane-bound organelles. What is the primary biochemical benefit of this cellular compartmentalization?",
+"options": [
+"It prevents the cell from taking in any foreign DNA or viruses.",
+"It allows the cell to survive without needing to consume ATP.",
+"It completely eliminates the need for a plasma membrane.",
+"It allows for the spatial separation of competing metabolic pathways and the concentration of specific enzymes and substrates."
+],
+"answer": 3,
+"explain": "隔間讓**互相衝突的反應分開**，也讓酵素和受質集中。例如脂肪酸合成在細胞質、分解在粒線體。",
+"tags": [
+"細胞膜與運輸"
+],
+"zh": "真核細胞有膜包住的胞器，最主要的生化好處是什麼？",
+"ozh": [
+"防止外來 DNA 或病毒進入",
+"不用 ATP 也能活",
+"完全不需要細胞膜",
+"把互相衝突的代謝分開，並集中酵素與受質"
+]
+},
+{
+"id": "n-bio-9",
+"source": "本站練習",
+"num": 9,
+"stem": "下列何者是次級主動運輸（secondary active transport）？",
+"options": [
+"GLUT1",
+"SGLT1",
+"Na⁺/K⁺-ATPase",
+"離子通道"
+],
+"answer": 1,
+"explain": "**SGLT1** 借鈉離子的梯度把葡萄糖拉進來。Na⁺/K⁺-ATPase 直接用 ATP，是初級。",
+"tags": [
+"細胞膜與運輸"
+]
+},
+{
+"id": "n-bio-10",
+"source": "本站練習",
+"num": 10,
+"stem": "膽固醇對細胞膜流動性的影響，下列敘述何者正確？",
+"options": [
+"在高溫與低溫都使膜更流動",
+"高溫時使膜變穩、低溫時避免凝固",
+"只存在於細菌細胞膜",
+"使膜的相變溫度更明顯"
+],
+"answer": 1,
+"explain": "膽固醇是**緩衝**：熱的時候卡住脂肪酸，冷的時候防止排太整齊。",
+"tags": [
+"細胞膜與運輸"
+]
+}
+]

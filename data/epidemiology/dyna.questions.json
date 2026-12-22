@@ -1,0 +1,145 @@
+[
+{
+"id": "em1-22",
+"source": "114 級期中考古",
+"num": 22,
+"stem": "關於傳染病流行病學(Infectious Disease Epidemiology)，下列何者正確？",
+"options": [
+"研究對象僅限人類(humans only)",
+"病例本身不會影響他人暴露風險",
+"傳染病的致病原因通常未知",
+"一個病例(case)可能成為他人的暴露風險",
+"不涉及傳染媒介(vector or vehicles)"
+],
+"answer": 3,
+"explain": "傳染病特別的地方：**病人本身就是別人的暴露**。",
+"tags": [
+"傳染病動態與疫情調查"
+]
+},
+{
+"id": "em1-23",
+"source": "114 級期中考古",
+"num": 23,
+"stem": "下列何者為「毒性(Virulence)」的正確定義？",
+"options": [
+"number infected/number susceptible",
+"number with clinical disease/number infected",
+"number of deaths/number with disease",
+"proportion immune in a population",
+"number exposed/total number in population"
+],
+"answer": 2,
+"explain": "毒性（virulence）＝死亡或重症 ÷ **發病的人**。A 是感染力，B 是致病力。",
+"tags": [
+"傳染病動態與疫情調查"
+]
+},
+{
+"id": "em1-24",
+"source": "114 級期中考古",
+"num": 24,
+"stem": "下列何者情境無法形成群體免疫(herd Immunity)？",
+"options": [
+"病原僅能在人與人間直接傳播",
+"病原只感染一種宿主物種",
+"病原具有重要的傳染窩(Reservoir)",
+"感染後可產生持久免疫",
+"族群中免疫覆蓋率達到群體免疫閾值(threshold)"
+],
+"answer": 2,
+"explain": "病原在環境或動物有**傳染窩**，人都免疫也斷不掉，所以沒有群體免疫。破傷風就是例子。",
+"tags": [
+"傳染病動態與疫情調查"
+]
+},
+{
+"id": "em1-25",
+"source": "114 級期中考古",
+"num": 25,
+"stem": "一次餐會造成急性腸胃炎，病例在一個潛伏期內急中發生且流行曲線呈尖峰後漸降，最可能為何種疫情型態？",
+"options": [
+"Propagated outbreak(連鎖感染)",
+"Continuous common source(持續共同來源)",
+"Intermittent exposure(持續共同來源)",
+"Endemic pattern(地方性流行)",
+"Point source outbreak(點源共同來源)"
+],
+"answer": 4,
+"explain": "一個潛伏期內**急升再降**，是點源。連鎖感染會有一波一波的高峰。",
+"tags": [
+"傳染病動態與疫情調查"
+]
+},
+{
+"id": "em1-26",
+"source": "114 級期中考古",
+"num": 26,
+"stem": "若基本再生數(basic reproduction number,R0)=4，則群體免疫閾值(herd immunity threshold,HIT)=？",
+"options": [
+"25%",
+"50%",
+"60%",
+"75%",
+"90%"
+],
+"answer": 3,
+"explain": "1 − 1/R₀＝1 − 1/4＝**75%**。",
+"tags": [
+"傳染病動態與疫情調查"
+]
+},
+{
+"id": "em1-27",
+"source": "114 級期中考古",
+"num": 27,
+"stem": "關於潛伏期(Incubation Period)的敘述，下列何者正確？",
+"options": [
+"指感染後立刻出現臨床症狀的時間",
+"感染後出現臨床症狀前的無症狀期間",
+"僅受宿主年齡影響",
+"與感染劑量無關",
+"僅見於病毒不見於細菌"
+],
+"answer": 1,
+"explain": "感染到**出現症狀**之間的時間。會受劑量、病原和宿主影響。",
+"tags": [
+"傳染病動態與疫情調查"
+]
+},
+{
+"id": "em1-28",
+"source": "114 級期中考古",
+"num": 28,
+"stem": "「二次侵襲率(secondary attack rate)」的正確解釋為何？",
+"options": [
+"所有人中發病者佔比",
+"初次暴露後立刻感染者比例",
+"暴露於 primary case 的易感者中發病比例",
+"所有進食某食物者中發病比例",
+"在一地持續存在疾病的程度"
+],
+"answer": 2,
+"explain": "分母是**接觸過第一個病例、又會被感染的人**。",
+"tags": [
+"傳染病動態與疫情調查"
+]
+},
+{
+"id": "n-epi-10",
+"source": "本站練習",
+"num": 10,
+"stem": "某家庭聚會後，指標病例傳給同住的 8 名家人中的 2 名，其中 1 名家人已因疫苗而免疫。二次侵襲率為何？",
+"options": [
+"2/9",
+"2/8",
+"2/7",
+"3/8"
+],
+"answer": 2,
+"explain": "分母只算**會被感染的人**：8 − 1＝7，所以是 2/7。",
+"tags": [
+"傳染病動態與疫情調查"
+]
+}
+]

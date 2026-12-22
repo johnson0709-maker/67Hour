@@ -1,0 +1,192 @@
+[
+{
+"id": "ef1-10",
+"source": "114 級期末考古",
+"num": 10,
+"stem": "Identify the correct interpretation with respect to the cause and effect of HIV and AIDS.",
+"options": [
+"Sufficient but not necessary cause",
+"Necessary and sufficient cause",
+"Necessary but not sufficient cause",
+"Neither necessary nor sufficient",
+"None of the above"
+],
+"answer": 2,
+"explain": "沒有 HIV 就沒有 AIDS（**必要**），但有 HIV 不一定變 AIDS（**不充分**）。",
+"tags": [
+"因果推論"
+],
+"zh": "HIV 和 AIDS 的因果關係，何者正確？",
+"ozh": [
+"充分但非必要",
+"必要且充分",
+"必要但非充分",
+"既非必要也非充分",
+"以上皆非"
+]
+},
+{
+"id": "ef1-11",
+"source": "114 級期末考古",
+"num": 11,
+"stem": "High blood cholesterol has been associated with coronary heart disease in hundreds of epidemiological studies conducted in dozens of countries. Which of Hill's guidelines best applies to this example?",
+"options": [
+"Temporal sequence of events",
+"Dose-response effect",
+"Strength of association",
+"Consistency upon repetition",
+"Biologic plausibility"
+],
+"answer": 3,
+"explain": "很多國家、很多研究都看到同樣結果，是**一致性**。",
+"tags": [
+"因果推論"
+],
+"zh": "數十國、數百個研究都看到高膽固醇與冠心病有關。最符合 Hill 的哪一項？",
+"ozh": [
+"時序性",
+"劑量反應",
+"關聯強度",
+"一致性",
+"生物合理性"
+]
+},
+{
+"id": "ef1-15",
+"source": "114 級期末考古",
+"num": 15,
+"stem": "A study finds an association between an exposure and a disease, which turns out to be due to a selection bias in the study. What is the term for this type of association?",
+"options": [
+"Artifactual (spurious)",
+"Non-causal",
+"Indirect causal",
+"Direct causal",
+"Partial causal"
+],
+"answer": 0,
+"explain": "由偏差造成的，是**假的關聯**（artifactual / spurious）。",
+"tags": [
+"因果推論"
+],
+"zh": "研究發現的關聯其實來自選擇偏差，這種關聯叫什麼？",
+"ozh": [
+"人為造成的假關聯",
+"非因果",
+"間接因果",
+"直接因果",
+"部分因果"
+]
+},
+{
+"id": "ef1-16",
+"source": "114 級期末考古",
+"num": 16,
+"stem": "A study finds an association between type 2 diabetes and quality of life, and this association may be partially explained by sleep duration and quality. What is the role of sleep in this causal pathway?",
+"options": [
+"Modifier",
+"Mediator",
+"Confounder",
+"Bias factor",
+"Predictor"
+],
+"answer": 1,
+"explain": "在因果路徑**中間**的，是中介因子（mediator）。",
+"tags": [
+"因果推論"
+],
+"zh": "第二型糖尿病和生活品質有關，而且可以部分由睡眠解釋。睡眠在因果路徑中的角色是什麼？",
+"ozh": [
+"修飾因子",
+"中介因子",
+"干擾因子",
+"偏差因子",
+"預測因子"
+]
+},
+{
+"id": "ef1-24",
+"source": "114 級期末考古",
+"num": 24,
+"stem": "A study reported the protective effect of NSAIDs on colorectal cancer. With longer cumulative use, the OR fell from 0.96 to 0.83 to 0.74. Which of Hill's guidelines best applies?",
+"options": [
+"Temporal sequence of events",
+"Dose-response effect",
+"Strength of association",
+"Consistency upon repetition",
+"Coherence"
+],
+"answer": 1,
+"explain": "用得越久保護越強，是**劑量反應**。",
+"tags": [
+"因果推論"
+],
+"zh": "NSAIDs 累積使用越久，大腸直腸癌的 OR 由 0.96 降到 0.83、0.74。最符合 Hill 的哪一項？",
+"ozh": [
+"時序性",
+"劑量反應",
+"關聯強度",
+"一致性",
+"連貫性"
+]
+},
+{
+"id": "ef1-35",
+"source": "114 級期末考古",
+"num": 35,
+"stem": "Which statement is FALSE about the causal pies?",
+"options": [
+"Each pie represents a sufficient cause of disease.",
+"Each pie represents a different mechanism leading to the same incidence of disease.",
+"No single component can cause disease alone.",
+"In each pie, components interact, indicating biological interaction.",
+"Once the necessary cause has been removed, we can prevent the disease development."
+],
+"answer": 1,
+"explain": "每個派是不同的致病路徑，但**發生率不會一樣**，要看族群裡有多少人湊齊那個派。",
+"tags": [
+"因果推論"
+],
+"zh": "關於因果派，何者錯誤？",
+"ozh": [
+"每個派是一個充分原因",
+"每個派是不同機轉，但造成相同的發生率",
+"單一成分不能獨自致病",
+"派裡的成分互相作用，代表生物性交互作用",
+"移除必要原因就能預防疾病"
+]
+},
+{
+"id": "n-epi-11",
+"source": "本站練習",
+"num": 11,
+"stem": "三個因果派分別是 (A, B)、(A, C)、(A, B, C, D)。何者是必要原因？",
+"options": [
+"A",
+"B",
+"C",
+"D"
+],
+"answer": 0,
+"explain": "**每個派都有**的才是必要原因。",
+"tags": [
+"因果推論"
+]
+},
+{
+"id": "n-epi-12",
+"source": "本站練習",
+"num": 12,
+"stem": "下列 Hill 準則中，哪一項是推論因果時**絕對必要**的？",
+"options": [
+"關聯強度",
+"時序性",
+"劑量反應",
+"特異性"
+],
+"answer": 1,
+"explain": "原因一定要在結果**之前**。其他都只是加分。",
+"tags": [
+"因果推論"
+]
+}
+]

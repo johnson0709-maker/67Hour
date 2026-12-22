@@ -1,0 +1,229 @@
+[
+{
+"id": "bn-1",
+"source": "114 學年期末考古",
+"num": 1,
+"stem": "Which of the following is a commonly found four-carbon ketose in carbohydrates?",
+"options": [
+"Fructose",
+"Xylulose",
+"Erythrulose",
+"Xylose"
+],
+"answer": 2,
+"explain": "四碳酮糖是 **erythrulose**。Fructose 六碳酮、xylulose 五碳酮、xylose 五碳醛。",
+"tags": [
+"醣類"
+],
+"zh": "哪一個是常見的四碳酮糖？",
+"ozh": [
+"果糖",
+"木酮糖",
+"赤蘚酮糖",
+"木糖"
+]
+},
+{
+"id": "bn-2",
+"source": "114 學年期末考古",
+"num": 2,
+"stem": "Which of the following pairs of monosaccharides are epimers?",
+"options": [
+"D-galactose and D-mannose",
+"D-glucose and D-mannose",
+"D-glucose and L-glucose",
+"α-D-glucose and β-D-glucose"
+],
+"answer": 1,
+"explain": "只差**一個**手性碳叫 epimer。葡萄糖和甘露糖差在 **C2**，和半乳糖差在 **C4**。",
+"tags": [
+"醣類"
+],
+"zh": "下列哪一對單醣互為差向異構物（epimer）？",
+"ozh": [
+"D-半乳糖與 D-甘露糖",
+"D-葡萄糖與 D-甘露糖",
+"D-葡萄糖與 L-葡萄糖",
+"α 與 β-D-葡萄糖"
+]
+},
+{
+"id": "bn-3",
+"source": "114 學年期末考古",
+"num": 3,
+"stem": "Among the different forms of glucose found in nature, which of the following ranks them from highest to lowest in abundance?",
+"options": [
+"β-D-glucose > α-D-glucose > Open-chain form",
+"α-D-glucose > β-D-glucose > Open-chain form",
+"β-D-glucose > Open-chain form > α-D-glucose",
+"Open-chain form > β-D-glucose > α-D-glucose"
+],
+"answer": 0,
+"explain": "β 型約 64%（大基團都在赤道位，最穩），α 型約 36%，開鏈不到 0.1%。",
+"tags": [
+"醣類"
+],
+"zh": "自然界中各種葡萄糖形式的含量，由高到低為何？",
+"ozh": [
+"β > α > 開鏈",
+"α > β > 開鏈",
+"β > 開鏈 > α",
+"開鏈 > β > α"
+]
+},
+{
+"id": "bn-4",
+"source": "114 學年期末考古",
+"num": 4,
+"stem": "Which of the following represents lactose?",
+"options": [
+"Glc(α1→4)Gal",
+"Gal(β1→4)Glc",
+"Gal(α1→4)Glc",
+"Glc(β1→4)Gal"
+],
+"answer": 1,
+"explain": "乳糖＝**Gal(β1→4)Glc**。",
+"tags": [
+"醣類"
+],
+"zh": "哪一個是乳糖？"
+},
+{
+"id": "bn-5",
+"source": "114 學年期末考古",
+"num": 5,
+"stem": "Which of the following is a non-reducing sugar?",
+"options": [
+"Lactose",
+"Maltose",
+"Sucrose",
+"Fructose"
+],
+"answer": 2,
+"explain": "蔗糖把兩個變旋碳都用掉了，所以**沒有還原性**。",
+"tags": [
+"醣類"
+],
+"zh": "哪一個是非還原糖？",
+"ozh": [
+"乳糖",
+"麥芽糖",
+"蔗糖",
+"果糖"
+]
+},
+{
+"id": "bn-6",
+"source": "114 學年期末考古",
+"num": 6,
+"stem": "Which of the following polysaccharides is branched?",
+"options": [
+"Chitin",
+"Cellulose",
+"Glycogen",
+"Amylose"
+],
+"answer": 2,
+"explain": "肝醣每 8 到 12 個葡萄糖就有一個 **α1→6 分支**。",
+"tags": [
+"醣類"
+],
+"zh": "哪一種多醣有分支？",
+"ozh": [
+"幾丁質",
+"纖維素",
+"肝醣",
+"直鏈澱粉"
+]
+},
+{
+"id": "bn-7",
+"source": "114 學年期末考古",
+"num": 7,
+"stem": "Which of the following polysaccharides has anticoagulant properties?",
+"options": [
+"Chondroitin sulfate",
+"Keratan sulfate",
+"Cellulose",
+"Heparin sulfate"
+],
+"answer": 3,
+"explain": "題目要的是**肝素**，它讓 antithrombin 抓住凝血酶和 Xa。嚴格說，體內的 heparan sulfate 抗凝力弱很多。",
+"tags": [
+"醣類"
+],
+"zh": "哪一種多醣有抗凝血作用？",
+"ozh": [
+"硫酸軟骨素",
+"硫酸角質素",
+"纖維素",
+"肝素（heparin）"
+]
+},
+{
+"id": "bn-8",
+"source": "114 學年期末考古",
+"num": 8,
+"stem": "Which of the following carbohydrates belong to the component of “aggrecan”?",
+"options": [
+"Amylose",
+"Chondroitin sulfate",
+"Heparin sulfate",
+"Glycogen"
+],
+"answer": 1,
+"explain": "軟骨的 aggrecan 掛著 **chondroitin sulfate 和 keratan sulfate**，負電吸水，所以耐壓。",
+"tags": [
+"醣類"
+],
+"zh": "哪一種醣是 aggrecan（軟骨蛋白聚醣）的成分？",
+"ozh": [
+"直鏈澱粉",
+"硫酸軟骨素",
+"肝素",
+"肝醣"
+]
+},
+{
+"id": "bn-9",
+"source": "114 學年期末考古",
+"num": 9,
+"stem": "The anti-influenza drugs zanamivir and oseltamivir are derivatives of which of the following carbohydrates?",
+"options": [
+"Mannose 6-phosphate",
+"Glucose",
+"N-acetylneuraminic acid",
+"Fructose"
+],
+"answer": 2,
+"explain": "兩種藥都模仿唾液酸（**N-acetylneuraminic acid**），擋住流感的 neuraminidase，病毒放不出去。",
+"tags": [
+"醣類"
+],
+"zh": "抗流感藥 zanamivir 和 oseltamivir 是哪一種醣的衍生物？",
+"ozh": [
+"甘露糖 6-磷酸",
+"葡萄糖",
+"N-乙醯神經胺酸（唾液酸）",
+"果糖"
+]
+},
+{
+"id": "n-bio-11",
+"source": "本站練習",
+"num": 11,
+"stem": "下列哪一種糖苷鍵人體無法消化？",
+"options": [
+"α1→4",
+"α1→6",
+"纖維素的 β1→4",
+"蔗糖的 α1→β2"
+],
+"answer": 2,
+"explain": "人沒有纖維素酶。乳糖雖然也是 β1→4，但有**乳糖酶**可以切。",
+"tags": [
+"醣類"
+]
+}
+]

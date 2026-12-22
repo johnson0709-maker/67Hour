@@ -1,0 +1,557 @@
+[
+{
+"id": "bm-9",
+"source": "114 學年期中考古",
+"num": 9,
+"stem": "If a solution contains a weak acid (HA) and its conjugate base (A⁻), and the pH of the solution is exactly equal to the pKa of the weak acid, what is the ratio of [A⁻] to [HA]?",
+"options": [
+"1:10",
+"1:1",
+"10:1",
+"100:1"
+],
+"answer": 1,
+"explain": "Henderson–Hasselbalch：pH＝pKa 時 log 比值＝0，所以是 **1:1**。這也是緩衝力最強的地方。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "弱酸溶液的 pH 剛好等於 pKa 時，[A⁻] 與 [HA] 的比是多少？",
+"ozh": [
+"1:10",
+"1:1",
+"10:1",
+"100:1"
+]
+},
+{
+"id": "bm-10",
+"source": "114 學年期中考古",
+"num": 10,
+"stem": "A given amino acid has an alpha-COOH pKa of 2.3, an alpha-NH₃⁺ pKa of 9.6, and a side-chain pKa of 6.0 (Histidine). What is its approximate isoelectric point (pI)?",
+"options": [
+"5.95",
+"7.8",
+"4.15",
+"9.6"
+],
+"answer": 1,
+"explain": "組胺酸要取**夾住中性態**的兩個 pKa：（6.0 ＋ 9.6）÷ 2＝**7.8**。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "某胺基酸 α-COOH 的 pKa 2.3、α-NH₃⁺ 9.6、側鏈 6.0（組胺酸），等電點約為多少？",
+"ozh": [
+"5.95",
+"7.8",
+"4.15",
+"9.6"
+]
+},
+{
+"id": "bm-11",
+"source": "114 學年期中考古",
+"num": 11,
+"stem": "Which of the following amino acids absorbs ultraviolet light most strongly at a wavelength of 280 nm?",
+"options": [
+"Tryptophan",
+"Alanine",
+"Histidine",
+"Arginine"
+],
+"answer": 0,
+"explain": "280 nm 主要靠**色胺酸**，其次酪胺酸。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "哪一個胺基酸在 280 nm 吸收紫外光最強？",
+"ozh": [
+"色胺酸",
+"丙胺酸",
+"組胺酸",
+"精胺酸"
+]
+},
+{
+"id": "bm-12",
+"source": "114 學年期中考古",
+"num": 12,
+"stem": "The peptide bond is generally planar primarily because:",
+"options": [
+"Of strong steric hindrance around the peptide bond.",
+"Of resonance that gives the C–N bond partial double-bond character.",
+"Hydrogen bonding locks the adjacent amino acids together.",
+"Only double bonds can form polypeptide chains."
+],
+"answer": 1,
+"explain": "共振讓 C–N 帶**部分雙鍵**，不能轉，所以六個原子在同一平面。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "胜肽鍵大致在同一平面，主要原因是什麼？",
+"ozh": [
+"周圍的立體阻礙很大",
+"共振使 C–N 帶部分雙鍵性質",
+"氫鍵鎖住相鄰胺基酸",
+"只有雙鍵能形成多肽鏈"
+]
+},
+{
+"id": "bm-13",
+"source": "114 學年期中考古",
+"num": 13,
+"stem": "Which two amino acids are frequently found in beta-turns (primary function is to reverse the direction of the polypeptide chain)?",
+"options": [
+"Proline and Glycine",
+"Valine and Isoleucine",
+"Glutamate and Aspartate",
+"Tryptophan and Tyrosine"
+],
+"answer": 0,
+"explain": "**Pro** 天生彎，**Gly** 很小很靈活，兩個都適合轉彎。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "β 轉彎（讓多肽鏈折返）最常出現哪兩個胺基酸？",
+"ozh": [
+"脯胺酸與甘胺酸",
+"纈胺酸與異白胺酸",
+"麩胺酸與天門冬胺酸",
+"色胺酸與酪胺酸"
+]
+},
+{
+"id": "bm-14",
+"source": "114 學年期中考古",
+"num": 14,
+"stem": "Vitamin C (Ascorbate) deficiency leads to scurvy (壞血病) because it is required for:",
+"options": [
+"The formation of disulfide bonds in keratin.",
+"The binding of heme in myoglobin.",
+"The hydroxylation of Proline in collagen.",
+"The formation of peptide bonds during protein synthesis."
+],
+"answer": 2,
+"explain": "維生素 C 讓 prolyl hydroxylase 的鐵維持 Fe²⁺。缺了就不能**羥化脯胺酸**，膠原蛋白三股螺旋不穩。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "缺乏維生素 C 會得壞血病，因為它參與什麼？",
+"ozh": [
+"角蛋白的雙硫鍵形成",
+"肌紅素結合血基質",
+"膠原蛋白的脯胺酸羥化",
+"蛋白質合成的胜肽鍵形成"
+]
+},
+{
+"id": "bm-15",
+"source": "114 學年期中考古",
+"num": 15,
+"stem": "Protein denaturation usually disrupts which levels of structure?",
+"options": [
+"Only primary structure.",
+"Secondary, tertiary, and quaternary structures, but leaves primary structure intact.",
+"Hydrolyzes all peptide bonds.",
+"Only quaternary structure."
+],
+"answer": 1,
+"explain": "變性破壞二、三、四級結構，**一級（胜肽鍵）還在**。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "蛋白質變性通常破壞哪些層級的結構？",
+"ozh": [
+"只有一級",
+"二、三、四級，一級保持完整",
+"把胜肽鍵全部水解",
+"只有四級"
+]
+},
+{
+"id": "bm-16",
+"source": "114 學年期中考古",
+"num": 16,
+"stem": "Cleavage of an IgG antibody with the protease papain yields:",
+"options": [
+"Two separate Fab fragments and one Fc fragment.",
+"One F(ab′)₂ fragment and one Fc fragment.",
+"Four separate polypeptide chains (2 heavy, 2 light).",
+"Complete degradation into free amino acids."
+],
+"answer": 0,
+"explain": "Papain 切在雙硫鍵上方：**2 個 Fab ＋ 1 個 Fc**。Pepsin 切在下方才得到 F(ab′)₂。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "用 papain 切 IgG 會得到什麼？",
+"ozh": [
+"兩個 Fab 和一個 Fc",
+"一個 F(ab′)₂ 和一個 Fc",
+"四條分開的鏈（2 重 2 輕）",
+"完全分解成胺基酸"
+]
+},
+{
+"id": "bm-17",
+"source": "114 學年期中考古",
+"num": 17,
+"stem": "In the mechanism of muscle contraction, what specific biochemical event directly causes the “power stroke” (the physical pivoting of the myosin head that pulls the actin filament)?",
+"options": [
+"The binding of ATP to the myosin head.",
+"The hydrolysis of ATP to ADP and Pi.",
+"The release of inorganic phosphate (Pi) from the myosin head.",
+"The influx of Calcium ions into the sarcomere."
+],
+"answer": 2,
+"explain": "**放出 Pi** 觸發 power stroke。ATP 結合是讓肌凝蛋白**放手**，水解是**上膛**。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "肌肉收縮時，哪一個事件直接引起 power stroke（肌凝蛋白頭轉動拉肌動蛋白）？",
+"ozh": [
+"ATP 接上肌凝蛋白頭",
+"ATP 水解成 ADP 和 Pi",
+"Pi 從肌凝蛋白頭放出",
+"Ca²⁺ 流入肌節"
+]
+},
+{
+"id": "bm-18",
+"source": "114 學年期中考古",
+"num": 18,
+"stem": "The binding of 2,3-Bisphosphoglycerate (BPG) to hemoglobin is highly dependent on electrostatic interactions. The central cavity of the hemoglobin tetramer provides a binding pocket for BPG. Which amino acid residues line this pocket and facilitate BPG binding?",
+"options": [
+"Negatively charged residues like Glu and Asp.",
+"Hydrophobic residues like Val, Leu, and Ile.",
+"Positively charged residues like His, Lys, and Arg.",
+"Aromatic residues like Trp and Tyr."
+],
+"answer": 2,
+"explain": "BPG 帶很多負電，所以口袋是**帶正電**的 His、Lys、Arg。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "2,3-BPG 靠電荷接在血紅素中央的空腔，空腔內排列的是哪類胺基酸？",
+"ozh": [
+"帶負電（Glu、Asp）",
+"疏水（Val、Leu、Ile）",
+"帶正電（His、Lys、Arg）",
+"芳香族（Trp、Tyr）"
+]
+},
+{
+"id": "bm-19",
+"source": "114 學年期中考古",
+"num": 19,
+"stem": "In the concerted (MWC, Monod-Wyman-Changeux) model of allosteric regulation, which of the following is a fundamental assumption?",
+"options": [
+"Subunits can independently change their conformation one by one upon ligand binding.",
+"The protein complex exists in an equilibrium between exclusively all-T or all-R states; mixed T/R tetramers do not exist.",
+"Ligand binding only occurs in the T state.",
+"The binding of the first ligand decreases the affinity for subsequent ligands."
+],
+"answer": 1,
+"explain": "MWC（協同）模型：四個次單元**一起**是 T 或一起是 R，沒有混合。一個一個變的是 KNF 序列模型。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "異位調控的協同（MWC）模型，基本假設是什麼？",
+"ozh": [
+"次單元一個一個獨立改變",
+"只有全 T 或全 R，沒有混合型",
+"配體只接在 T 態",
+"第一個配體接上後親和力下降"
+]
+},
+{
+"id": "bm-20",
+"source": "114 學年期中考古",
+"num": 20,
+"stem": "X-ray crystallography and Nuclear Magnetic Resonance (NMR) spectroscopy are two primary methods for determining 3D protein structures. A major limitation of X-ray crystallography that NMR can overcome is:",
+"options": [
+"X-ray crystallography cannot be used for proteins larger than 30 kDa.",
+"X-ray crystallography requires the protein to be in a static crystalline solid state, whereas NMR captures the dynamic structure of proteins in aqueous solution.",
+"X-ray crystallography cannot resolve individual atoms, whereas NMR routinely yields sub-angstrom resolution.",
+"X-ray crystallography destroys the protein sample through radiation damage."
+],
+"answer": 1,
+"explain": "NMR 在**溶液**中測，看得到動態。但 NMR 只適合比較小的蛋白質。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "X 光晶體學有哪個限制，是 NMR 可以克服的？",
+"ozh": [
+"不能用在大於 30 kDa 的蛋白質",
+"蛋白質必須是靜止的晶體，NMR 可看水溶液中的動態",
+"無法分辨單一原子",
+"輻射會破壞樣品"
+]
+},
+{
+"id": "bm-21",
+"source": "114 學年期中考古",
+"num": 21,
+"stem": "The structural stability of collagen relies heavily on cross-linking between separate tropocollagen molecules. These covalent cross-links are primarily formed by an oxidase action on:",
+"options": [
+"Pro",
+"Gly",
+"Arg",
+"Lys residues"
+],
+"answer": 3,
+"explain": "**Lysyl oxidase**（需要銅）把 Lys 變成醛基，形成交聯。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "膠原蛋白分子之間的共價交聯，主要是哪個胺基酸被氧化後形成的？",
+"ozh": [
+"脯胺酸",
+"甘胺酸",
+"精胺酸",
+"離胺酸"
+]
+},
+{
+"id": "bm-22",
+"source": "114 學年期中考古",
+"num": 22,
+"stem": "On a Ramachandran plot, a polypeptide conformation featuring phi-angle (φ) approximately −60° and psi-angle (ψ) approximately −45°, corresponds to which secondary structure?",
+"options": [
+"Parallel beta-sheet",
+"Antiparallel beta-sheet",
+"Right-handed alpha-helix",
+"Left-handed triple-helix"
+],
+"answer": 2,
+"explain": "（−60°, −45°）是**右手 α 螺旋**。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "Ramachandran 圖上 φ 約 −60°、ψ 約 −45°，是哪種二級結構？",
+"ozh": [
+"平行 β 摺板",
+"反平行 β 摺板",
+"右手 α 螺旋",
+"左手三股螺旋"
+]
+},
+{
+"id": "bm-23",
+"source": "114 學年期中考古",
+"num": 23,
+"stem": "Which of the following molecules is NOT a protein component of the thin filament in the muscle contraction mechanism?",
+"options": [
+"Actin",
+"Myosin",
+"Tropomyosin",
+"Troponin"
+],
+"answer": 1,
+"explain": "**肌凝蛋白**是粗絲。細絲有 actin、tropomyosin、troponin。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "下列何者不是細絲（thin filament）的成分？",
+"ozh": [
+"肌動蛋白",
+"肌凝蛋白",
+"原肌凝蛋白",
+"肌鈣蛋白"
+]
+},
+{
+"id": "bm-24",
+"source": "114 學年期中考古",
+"num": 24,
+"stem": "A peptide sequence is Asp-Lys-Trp-Arg-Gly. At pH 7.0, the net charge of this peptide is closest to:",
+"options": [
+"−1",
+"0",
+"+1",
+"+2"
+],
+"answer": 2,
+"explain": "Asp −1、Lys ＋1、Arg ＋1，兩端的電荷抵消，合計 **＋1**。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "胜肽 Asp-Lys-Trp-Arg-Gly 在 pH 7.0 的淨電荷最接近多少？",
+"ozh": [
+"−1",
+"0",
+"＋1",
+"＋2"
+]
+},
+{
+"id": "bm-25",
+"source": "114 學年期中考古",
+"num": 25,
+"stem": "The primary pathogenic mechanism of Prion diseases (e.g., mad cow disease) is:",
+"options": [
+"A virus inserting its DNA into the host genome.",
+"Complete inhibition of the cellular protein synthesis machinery.",
+"A conformational change in normal brain protein (PrPC to PrPSc), triggering a chain reaction of misfolding.",
+"Macrophages over-attacking brain tissue."
+],
+"answer": 2,
+"explain": "PrPSc 會把正常的 PrPC **拉成一樣的錯誤摺疊**，β 摺板變多。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "普利昂疾病（如狂牛病）的主要致病機轉是什麼？",
+"ozh": [
+"病毒把 DNA 插入宿主基因體",
+"完全抑制蛋白質合成",
+"正常的 PrPC 變形成 PrPSc，連鎖引起錯誤摺疊",
+"巨噬細胞過度攻擊腦組織"
+]
+},
+{
+"id": "bm-26",
+"source": "114 學年期中考古",
+"num": 26,
+"stem": "Which of the following statements about Keratin is true?",
+"options": [
+"It is a structural protein rich in beta-sheets.",
+"It is the main oxygen-transporting protein in the blood.",
+"It primarily participates in intracellular signal transduction.",
+"Its tough physical properties are partly due to abundant disulfide cross-linkages."
+],
+"answer": 3,
+"explain": "角蛋白的硬度來自**雙硫鍵**，指甲比頭髮多。它的主體是 α 螺旋。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "關於角蛋白（keratin），何者正確？",
+"ozh": [
+"富含 β 摺板的結構蛋白",
+"血液中主要的運氧蛋白",
+"主要參與細胞內訊息傳遞",
+"大量雙硫鍵交聯使它堅韌"
+]
+},
+{
+"id": "bm-27",
+"source": "114 學年期中考古",
+"num": 27,
+"stem": "Carbon monoxide (CO) is highly toxic to humans primarily because:",
+"options": [
+"It cleaves the peptide bonds of hemoglobin.",
+"It oxidizes the iron ion to Fe3+.",
+"Its binding affinity for the heme iron is much higher than that of oxygen.",
+"It binds to the BPG binding site."
+],
+"answer": 2,
+"explain": "CO 和血基質鐵的親和力比氧高約 **200 多倍**，還會讓剩下的氧放不掉。把鐵氧化成 Fe³⁺ 的是亞硝酸鹽。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "一氧化碳為什麼對人很毒？",
+"ozh": [
+"切斷血紅素的胜肽鍵",
+"把鐵氧化成 Fe³⁺",
+"對血基質鐵的親和力遠高於氧",
+"接在 BPG 的位置"
+]
+},
+{
+"id": "bm-28",
+"source": "114 學年期中考古",
+"num": 28,
+"stem": "The oxygen-binding curve of hemoglobin exhibits what shape?",
+"options": [
+"Sigmoidal",
+"Linear",
+"Hyperbolic",
+"Bell-shaped"
+],
+"answer": 0,
+"explain": "血紅素有合作性，所以是 **S 形**。肌紅素是雙曲線。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "血紅素的氧結合曲線是什麼形狀？",
+"ozh": [
+"S 形",
+"直線",
+"雙曲線",
+"鐘形"
+]
+},
+{
+"id": "bm-29",
+"source": "114 學年期中考古",
+"num": 29,
+"stem": "Which neurotransmitter does not make up the “love cocktail” (愛的雞尾酒) that causes extreme excitement, boundless energy, and makes a person blind to their partner’s flaws during the initial stage of falling in love?",
+"options": [
+"Norepinephrine",
+"Dopamine",
+"PEA",
+"Serotonin"
+],
+"answer": 3,
+"explain": "熱戀期多的是 PEA、dopamine、norepinephrine。**Serotonin** 這時反而下降。",
+"tags": [
+"胺基酸與蛋白質"
+],
+"zh": "哪個神經傳導物質不屬於熱戀初期的「愛的雞尾酒」？",
+"ozh": [
+"正腎上腺素",
+"多巴胺",
+"苯乙胺（PEA）",
+"血清素"
+]
+},
+{
+"id": "n-bio-6",
+"source": "本站練習",
+"num": 6,
+"stem": "下列何者會讓血紅素的氧解離曲線右移？",
+"options": [
+"pH 上升",
+"CO₂ 下降",
+"2,3-BPG 上升",
+"體溫下降"
+],
+"answer": 2,
+"explain": "右移＝**容易放氧**：BPG↑、CO₂↑、H⁺↑、溫度↑。",
+"tags": [
+"胺基酸與蛋白質"
+]
+},
+{
+"id": "n-bio-7",
+"source": "本站練習",
+"num": 7,
+"stem": "鐮刀型血球貧血症的 β 鏈第 6 個胺基酸發生何種變化？",
+"options": [
+"Glu → Val",
+"Glu → Lys",
+"Val → Glu",
+"Lys → Glu"
+],
+"answer": 0,
+"explain": "親水的 **Glu 變成疏水的 Val**，去氧時互相黏成纖維。Glu → Lys 是 HbC。",
+"tags": [
+"胺基酸與蛋白質"
+]
+},
+{
+"id": "n-bio-8",
+"source": "本站練習",
+"num": 8,
+"stem": "pH 7.4 時，pKa 7.2 的磷酸緩衝液中 [HPO₄²⁻] / [H₂PO₄⁻] 約為多少？",
+"options": [
+"0.6",
+"1.0",
+"1.6",
+"10"
+],
+"answer": 2,
+"explain": "10^(7.4−7.2)＝10^0.2≈**1.6**。",
+"tags": [
+"胺基酸與蛋白質"
+]
+}
+]

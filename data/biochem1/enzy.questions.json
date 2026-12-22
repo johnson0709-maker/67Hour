@@ -1,0 +1,228 @@
+[
+{
+"id": "bm-30",
+"source": "114 學年期中考古",
+"num": 30,
+"stem": "Which of the following best describes the fundamental nature and function of most enzymes?",
+"options": [
+"They are inorganic catalysts that increase the equilibrium constant of a reaction.",
+"They are primarily proteins that lower the activation energy of a reaction.",
+"They are RNA molecules that provide the energy needed for endergonic reactions.",
+"They are consumed during a reaction to ensure the product is formed rapidly."
+],
+"answer": 1,
+"explain": "酵素降低**活化能**，不改變平衡常數，也不會被用掉。",
+"tags": [
+"酵素與輔酶"
+],
+"zh": "下列何者最能描述多數酵素的本質與功能？",
+"ozh": [
+"提高平衡常數的無機催化劑",
+"主要是蛋白質，能降低活化能",
+"提供能量給吸能反應的 RNA",
+"在反應中被消耗"
+]
+},
+{
+"id": "bm-31",
+"source": "114 學年期中考古",
+"num": 31,
+"stem": "To compare the catalytic efficiency of two different enzymes, which ratio is the most reliable indicator?",
+"options": [
+"Vmax / [S]",
+"Km / Kcat",
+"Kcat / Km",
+"Vmax / Km"
+],
+"answer": 2,
+"explain": "**kcat / Km** 是催化效率，上限是擴散速率。",
+"tags": [
+"酵素與輔酶"
+],
+"zh": "比較兩個酵素的催化效率，看哪個比值最可靠？",
+"ozh": [
+"Vmax / [S]",
+"Km / kcat",
+"kcat / Km",
+"Vmax / Km"
+]
+},
+{
+"id": "bm-32",
+"source": "114 學年期中考古",
+"num": 32,
+"stem": "The enzyme Hexokinase (EC 2.7.1.1) catalyzes the transfer of a phosphate group from ATP to D-glucose. To which major enzyme class does it belong?",
+"options": [
+"Hydrolases",
+"Transferases",
+"Oxidoreductases",
+"Isomerases"
+],
+"answer": 1,
+"explain": "EC 開頭 **2 是轉移酶**。順序：氧化還原、轉移、水解、裂解、異構、連接。",
+"tags": [
+"酵素與輔酶"
+],
+"zh": "Hexokinase（EC 2.7.1.1）把 ATP 的磷酸根轉給葡萄糖，屬於哪一類酵素？",
+"ozh": [
+"水解酶",
+"轉移酶",
+"氧化還原酶",
+"異構酶"
+]
+},
+{
+"id": "bm-33",
+"source": "114 學年期中考古",
+"num": 33,
+"stem": "Using the Michaelis-Menten equation, if an enzyme has a Km of 2 mM, at what substrate concentration [S] will the reaction velocity V₀ be exactly 80% of Vmax?",
+"options": [
+"8 mM",
+"10 mM",
+"4 mM",
+"16 mM"
+],
+"answer": 0,
+"explain": "0.8＝[S] ÷（2＋[S]），得 [S]＝**8 mM**，也就是 4 倍 Km。",
+"tags": [
+"酵素與輔酶"
+],
+"zh": "某酵素 Km＝2 mM，受質濃度多少時反應速率剛好是 Vmax 的 80%？",
+"ozh": [
+"8 mM",
+"10 mM",
+"4 mM",
+"16 mM"
+]
+},
+{
+"id": "bm-34",
+"source": "114 學年期中考古",
+"num": 34,
+"stem": "In a Lineweaver-Burk (double-reciprocal) plot, the experimental data provides a y-intercept of 0.05 nmol/min⁻¹ and an x-intercept of −0.2 mM⁻¹. What are the values of Vmax and Km?",
+"options": [
+"Vmax = 5 nmol/min; Km = 20 mM",
+"Vmax = 20 nmol/min; Km = 5 mM",
+"Vmax = 20 nmol/min; Km = 0.2 mM",
+"Vmax = 0.05 nmol/min; Km = 0.2 mM"
+],
+"answer": 1,
+"explain": "y 截距＝1/Vmax → 1 ÷ 0.05＝**20**；x 截距＝−1/Km → 1 ÷ 0.2＝**5**。",
+"tags": [
+"酵素與輔酶"
+],
+"zh": "雙倒數圖的 y 截距 0.05、x 截距 −0.2 mM⁻¹，Vmax 和 Km 是多少？",
+"ozh": [
+"Vmax 5；Km 20 mM",
+"Vmax 20；Km 5 mM",
+"Vmax 20；Km 0.2 mM",
+"Vmax 0.05；Km 0.2 mM"
+]
+},
+{
+"id": "bm-35",
+"source": "114 學年期中考古",
+"num": 35,
+"stem": "How do the kinetic parameters Vmax and Km change in the presence of a competitive inhibitor?",
+"options": [
+"Vmax decreases; Km increases.",
+"Vmax remains unchanged; Km decreases.",
+"Both Vmax and Km decrease.",
+"Vmax remains unchanged; Km increases."
+],
+"answer": 3,
+"explain": "競爭型：受質多就能蓋過去，所以 **Vmax 不變、Km 變大**。",
+"tags": [
+"酵素與輔酶"
+],
+"zh": "有競爭型抑制劑時，Vmax 和 Km 怎麼變？",
+"ozh": [
+"Vmax 下降、Km 上升",
+"Vmax 不變、Km 下降",
+"兩者都下降",
+"Vmax 不變、Km 上升"
+]
+},
+{
+"id": "bm-36",
+"source": "114 學年期中考古",
+"num": 36,
+"stem": "Which of the following is NOT an example of enzyme regulation through covalent modification?",
+"options": [
+"Phosphorylation of a Hydroxyl group on Serine.",
+"Acetylation of an epsilon-amino group on Lysine.",
+"Allosteric binding of a modulator to a site other than the active site.",
+"Methylation of a Glutamate carboxyl group."
+],
+"answer": 2,
+"explain": "異位調控是**非共價**結合。磷酸化、乙醯化、甲基化都是共價修飾。",
+"tags": [
+"酵素與輔酶"
+],
+"zh": "下列何者不是用共價修飾來調控酵素？",
+"ozh": [
+"絲胺酸羥基磷酸化",
+"離胺酸 ε-胺基乙醯化",
+"調節物結合在活性位置以外（異位結合）",
+"麩胺酸羧基甲基化"
+]
+},
+{
+"id": "bm-44",
+"source": "114 學年期中考古",
+"num": 44,
+"stem": "Which of the following cofactor is derived from vitamin B3?",
+"options": [
+"NAD⁺",
+"Coenzyme A",
+"FAD",
+"Lipoic acid"
+],
+"answer": 0,
+"explain": "B3（niacin）→ **NAD⁺、NADP⁺**。B2 → FAD，B5 → CoA。",
+"tags": [
+"酵素與輔酶"
+],
+"zh": "哪一個輔因子來自維生素 B3？",
+"ozh": [
+"NAD⁺",
+"輔酶 A",
+"FAD",
+"硫辛酸"
+]
+},
+{
+"id": "n-bio-4",
+"source": "本站練習",
+"num": 4,
+"stem": "非競爭型抑制劑（pure noncompetitive）對 Km 與 Vmax 的影響為何？",
+"options": [
+"Km 上升、Vmax 不變",
+"Km 不變、Vmax 下降",
+"Km 與 Vmax 都下降",
+"Km 與 Vmax 都上升"
+],
+"answer": 1,
+"explain": "它不搶活性位置，等於**少了幾個酵素**，所以只有 Vmax 降。Km 和 Vmax 一起降的是 uncompetitive。",
+"tags": [
+"酵素與輔酶"
+]
+},
+{
+"id": "n-bio-5",
+"source": "本站練習",
+"num": 5,
+"stem": "某酵素總濃度 2 μM，Vmax 為 100 μM/s。kcat 為何？",
+"options": [
+"0.02 s⁻¹",
+"50 s⁻¹",
+"100 s⁻¹",
+"200 s⁻¹"
+],
+"answer": 1,
+"explain": "kcat＝Vmax ÷ [E]＝100 ÷ 2＝**50 s⁻¹**，每個酵素每秒做 50 次。",
+"tags": [
+"酵素與輔酶"
+]
+}
+]

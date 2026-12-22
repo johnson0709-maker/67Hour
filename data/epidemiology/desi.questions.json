@@ -1,0 +1,288 @@
+[
+{
+"id": "ef1-1",
+"source": "114 級期末考古",
+"num": 1,
+"stem": "The investigator plans to study a low-incidence disease with a long induction period and highly prevalent risk factors. Which study design would be the most appropriate?",
+"options": [
+"Experimental study",
+"Case-crossover study",
+"Cross-sectional study",
+"Cohort study",
+"Case-control study"
+],
+"answer": 4,
+"explain": "少見、潛伏期長、暴露常見 → **病例對照**，從病人往回問。",
+"tags": [
+"研究設計"
+],
+"zh": "想研究發生率低、潛伏期長、危險因子很普遍的疾病，哪種設計最合適？",
+"ozh": [
+"實驗",
+"病例交叉",
+"橫斷面",
+"世代",
+"病例對照"
+]
+},
+{
+"id": "ef1-2",
+"source": "114 級期末考古",
+"num": 2,
+"stem": "Which of the following is a characteristic of cross-sectional study designs?",
+"options": [
+"Exposure and outcome are measured in a geographic unit",
+"Not useful for studying rare diseases or diseases with short duration",
+"Cases identified are incidence cases",
+"Can establish strong causal relationships",
+"Exposure and outcome are measured at different points in time"
+],
+"answer": 1,
+"explain": "橫斷面抓到的是**盛行病例**，少見或很快結束的病抓不到。",
+"tags": [
+"研究設計"
+],
+"zh": "橫斷面研究的特徵是什麼？",
+"ozh": [
+"以地理單位測量",
+"不適合罕見或病程短的疾病",
+"找到的是新發病例",
+"能建立強的因果關係",
+"暴露和結果在不同時間測量"
+]
+},
+{
+"id": "ef1-3",
+"source": "114 級期末考古",
+"num": 3,
+"stem": "A study was conducted to determine the association between low-level lead exposure and intellectual function among young adulthood. Inveatigators enrolled children at birth and followed them until they were 10 years old. Blood lead levels were obtained at birth and several times thereafter. Children were given development assessments when they reached 10 years of age. What type of study design is this?",
+"options": [
+"Case-control study",
+"Cross-sectional study",
+"Ambidirectional cohort study",
+"Retrospective cohort study(i.e., Non-concurrent cohort study)",
+"Prospective cohort study(i.e., Concurrent cohort study)"
+],
+"answer": 4,
+"explain": "從出生開始**往前追**，是前瞻性世代。",
+"tags": [
+"研究設計"
+],
+"zh": "研究低濃度鉛暴露與智能：孩子出生就收案，追蹤到 10 歲，期間多次抽血驗鉛，10 歲時評估發展。這是哪種設計？",
+"ozh": [
+"病例對照",
+"橫斷面",
+"雙向世代",
+"回溯性世代",
+"前瞻性世代"
+]
+},
+{
+"id": "ef1-4",
+"source": "114 級期末考古",
+"num": 4,
+"stem": "A study was conducted to investigate the association between temperature and preterm birth. A sampling was employed to select three control periods, one to three weeks before the event, where each case serves as her own matched control. What type of study design is this?",
+"options": [
+"Nested Case-control study",
+"Case-crossover study",
+"Prospective cohort study",
+"Case-cohort study",
+"Cross-sectional study"
+],
+"answer": 1,
+"explain": "同一個人拿**自己的其他時段**當對照，是 case-crossover。適合短暫暴露、急性結果。",
+"tags": [
+"研究設計"
+],
+"zh": "研究氣溫與早產：取事件發生前 1 到 3 週的三個時段當對照，每個病例當自己的對照。這是哪種設計？",
+"ozh": [
+"巢式病例對照",
+"病例交叉",
+"前瞻性世代",
+"病例世代",
+"橫斷面"
+]
+},
+{
+"id": "ef1-5",
+"source": "114 級期末考古",
+"num": 5,
+"stem": "A cohort study is planned to investigate the potential adverse health effects of daily alcohol consumption. In assessing the risk of liver cancer related to alcoholism, which of the following is not an important methodological consideration in terms of study design?",
+"options": [
+"The difficulty of finding enough persons with liver cancer at the beginning of the study in whom alcohol consumption could be determined.",
+"The need to study a large number of persons for a common disease outcome.",
+"The possible bias associated with persons describing alcohol usage.",
+"The likelihood that doctors would monitor alcoholics more closely for liver cancers.",
+"The possibility that persons would change their alcohol consumption practices during the study period."
+],
+"answer": 0,
+"explain": "世代研究一開始收的是**還沒得病的人**，不需要先找到肝癌病人。",
+"tags": [
+"研究設計"
+],
+"zh": "規劃世代研究看每天喝酒和肝癌，哪一項不是重要的方法考量？",
+"ozh": [
+"一開始很難找到足夠的肝癌病人",
+"常見的結果也要很多人",
+"受試者描述飲酒量可能有偏差",
+"醫師可能更密切檢查酗酒者",
+"追蹤期間飲酒習慣可能改變"
+]
+},
+{
+"id": "ef1-6",
+"source": "114 級期末考古",
+"num": 6,
+"stem": "Which of the following best describes the type of situation for which case-control studies are most advantageous compared to other designs?",
+"options": [
+"Common exposure and rare disease",
+"Rare exposure and rare disease",
+"Common exposure and common disease",
+"Rare exposure and common disease",
+"No advantage in any of these situations"
+],
+"answer": 0,
+"explain": "病例對照最適合：**常見暴露、少見疾病**。",
+"tags": [
+"研究設計"
+],
+"zh": "哪種情況下，病例對照研究最有優勢？",
+"ozh": [
+"暴露常見、疾病罕見",
+"暴露罕見、疾病罕見",
+"兩者都常見",
+"暴露罕見、疾病常見",
+"都沒有優勢"
+]
+},
+{
+"id": "ef1-7",
+"source": "114 級期末考古",
+"num": 7,
+"stem": "Which of the following is NOT an advantage of a prospective cohort study?",
+"options": [
+"Precise measurement of exposure is possible.",
+"Incidence can be calculated.",
+"It usually costs less than a case-control study.",
+"Many disease outcomes can be studied simultaneously.",
+"Rare exposures are more easily studied than with a case-control study."
+],
+"answer": 2,
+"explain": "世代研究又久又**貴**。",
+"tags": [
+"研究設計"
+],
+"zh": "哪一項不是前瞻性世代研究的優點？",
+"ozh": [
+"能精確測量暴露",
+"能算發生率",
+"通常比病例對照便宜",
+"能同時看多種結果",
+"比較容易研究罕見暴露"
+]
+},
+{
+"id": "ef1-23",
+"source": "114 級期末考古",
+"num": 23,
+"stem": "Which statement is TRUE about observational studies in epidemiology?",
+"options": [
+"Researchers need to assign participants to be exposed to risk factors.",
+"The intensity of exposure is more important than its timing and duration.",
+"Observational studies primarily target populations, which differs from many clinical studies(i.e., case reports).",
+"Cohort studies provide stronger evidence for causality than many other observational designs, regardless of systematic bias.",
+"One should not start an observational study if only potential biological mechanisms are available to infer a causal effect."
+],
+"answer": 2,
+"explain": "觀察性研究主要看**族群**。D 錯在「不管有沒有偏差」。",
+"tags": [
+"研究設計"
+],
+"zh": "關於觀察性研究，何者正確？",
+"ozh": [
+"研究者要指派誰暴露",
+"暴露強度比時間點和持續時間重要",
+"主要看族群，和病例報告等臨床研究不同",
+"不管有沒有系統性偏差，世代研究的因果證據都較強",
+"只有生物機制的推測時不該開始觀察性研究"
+]
+},
+{
+"id": "ef1-28",
+"source": "114 級期末考古",
+"num": 28,
+"stem": "Dr. Chen and his team studied urban greenspace and mortality in Taipei City. They used greenspace, all-cause mortality and socioeconomic data of 456 villages (里) in 2020, with the village as the unit of analysis. What type of study design is this?",
+"options": [
+"Experimental study",
+"Ecological study",
+"Cross-sectional study",
+"Cohort study",
+"Case-control study"
+],
+"answer": 1,
+"explain": "分析單位是**里**，不是個人，所以是生態研究。",
+"tags": [
+"研究設計"
+],
+"zh": "用 2020 年台北市 456 個里的綠地、總死亡率與社經資料做分析，單位是里。這是哪種設計？",
+"ozh": [
+"實驗",
+"生態",
+"橫斷面",
+"世代",
+"病例對照"
+]
+},
+{
+"id": "ef1-30",
+"source": "114 級期末考古",
+"num": 30,
+"stem": "Dr. Chen and his team studied urban greenspace and mortality in Taipei City. They used greenspace, all-cause mortality and socioeconomic data of 456 villages (里) in 2020, with the village as the unit of analysis. Which is the best reason for conducting this type of study design?",
+"options": [
+"No aggregate information for geographic units is available.",
+"Only individual-level data are available.",
+"For hypothesis testing, we want to infer the causal relationship.",
+"The exposure of interest varies substantially between individuals but varies little between geographic units.",
+"The exposure or interest varies substantially between geographic units but varies little between individuals."
+],
+"answer": 4,
+"explain": "暴露在**地區之間差很多、地區內差不多**，用生態研究最合適。",
+"tags": [
+"研究設計"
+],
+"zh": "承上（以里為單位的綠地與死亡率研究），選這種設計最好的理由是什麼？",
+"ozh": [
+"沒有地區的彙總資料",
+"只有個人資料",
+"想檢驗並推論因果",
+"暴露在個人間差很多、地區間差很少",
+"暴露在地區間差很多、個人間差很少"
+]
+},
+{
+"id": "ef1-31",
+"source": "114 級期末考古",
+"num": 31,
+"stem": "In 2015, 34,088 adult ESRD patients who started dialysis between 2000 and 2013 were identified from the NHIRD. PM2.5 exposure was assigned by residential address, and patients were followed from dialysis initiation until death or the end of 2013. What type of study design is this?",
+"options": [
+"Case-control study",
+"Cross-sectional study",
+"Ecological study",
+"Retrospective cohort study",
+"Prospective cohort study"
+],
+"answer": 3,
+"explain": "2015 年才開始，但用 2000 到 2013 的紀錄往後追，是**回溯性世代**。",
+"tags": [
+"研究設計"
+],
+"zh": "2015 年從健保資料庫找出 2000 到 2013 年開始透析的末期腎病患者，依住址給 PM2.5 暴露，追蹤到死亡或 2013 年底。這是哪種設計？",
+"ozh": [
+"病例對照",
+"橫斷面",
+"生態",
+"回溯性世代",
+"前瞻性世代"
+]
+}
+]

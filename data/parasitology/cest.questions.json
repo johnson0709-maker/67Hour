@@ -1,0 +1,543 @@
+[
+{
+"id": "p31-1",
+"source": "考古（絛蟲）",
+"num": 1,
+"stem": "下列有關人體寄生蟲成蟲形態的敘述，何者錯誤？",
+"options": [
+"A. duodenale 具有兩對齒鉤",
+"E. vermicularis 具有頭翼（cephalic alae）",
+"F. hepatica 具有頭錐（cephalic cone）",
+"D. latum 具有圓形吸盤（sucker）"
+],
+"answer": 3,
+"explain": "廣節裂頭絛蟲是假葉目，頭節是兩條**吸溝**。有四個圓形吸盤的是圓葉目。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-2",
+"source": "考古（絛蟲）",
+"num": 2,
+"stem": "有一眼眶嚴重浮腫之病患，其病史為數天前以蛙肉塗敷眼框周邊傷口，就診時自傷口取出 2 隻約 3 公分之白色蟲體，依據以上敘述，該病患最可能感染何種寄生蟲？",
+"options": [
+"A. cantonensis",
+"T. solium",
+"D. mansoni",
+"D. latum"
+],
+"answer": 2,
+"explain": "生蛙肉敷眼睛，**曼森裂頭絛蟲**的 plerocercoid 會鑽進傷口，造成 sparganosis。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-3",
+"source": "考古（絛蟲）",
+"num": 3,
+"stem": "下列寄生蟲與其在人體導致的症狀或疾病之配對中，何者錯誤？",
+"options": [
+"D. caninum——肛門搔癢（pruritus）",
+"S. haematobium——血尿（hematuria）",
+"T. saginata——囊蟲症（cysticercosis）",
+"F. hepatica——異位寄生（ectopic parasitism）"
+],
+"answer": 2,
+"explain": "囊蟲症是**有鉤**絛蟲（*T. solium*）。無鉤絛蟲不會。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-4",
+"source": "考古（絛蟲）",
+"num": 4,
+"stem": "下列有關 H. nana 感染人體的敘述，何者錯誤？ (1) 吞食蟲卵為唯一的感染途徑 (2) 主要感染小孩 (3) 輕度感染即會引起腹痛及腹瀉 (4) 有可能引起過度感染（hyperinfection）",
+"options": [
+"（2）（4）",
+"（1）（3）",
+"（1）（2）",
+"（3）（4）"
+],
+"answer": 1,
+"explain": "短小絛蟲除了吃蟲卵，還可以吃到帶幼蟲的**昆蟲**；輕度感染通常沒症狀。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-5",
+"source": "考古（絛蟲）",
+"num": 5,
+"stem": "何種絛蟲的幼蟲可以在人體小腸的絨毛內發育？",
+"options": [
+"E. multilocularis",
+"H. nana",
+"D. latum",
+"D. caninum"
+],
+"answer": 1,
+"explain": "短小絛蟲的似囊尾幼蟲直接長在**小腸絨毛**裡，所以不需要中間宿主。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-6",
+"source": "考古（絛蟲）",
+"num": 6,
+"stem": "下列為人體感染 D. caninum 的途徑，那些是錯誤的？（1）誤食蟲卵（2）誤食狗身上的帶蟲跳蚤（3）誤食 GP",
+"options": [
+"（1）（2）",
+"（1）（3）",
+"（2）（3）",
+"（1）（2）（3）"
+],
+"answer": 1,
+"explain": "犬複殖器絛蟲只能靠誤食**帶蟲的跳蚤**感染。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-7",
+"source": "考古（絛蟲）",
+"num": 7,
+"stem": "D. mansoni 哪些發育時期的蟲體可以感染人？（1）六鉤幼蟲卵（2）cysticeroid （3）procercoid （4）plerocercoid",
+"options": [
+"（1）（2）",
+"（1）（3）",
+"（2）（4）",
+"（3）（4）"
+],
+"answer": 3,
+"explain": "曼森裂頭絛蟲：喝水吞到劍水蚤裡的 **procercoid**，或吃／敷蛙蛇肉裡的 **plerocercoid**。",
+"tags": [
+"絛蟲"
+],
+"rep": [
+"考古（絛蟲）第 24 題"
+]
+},
+{
+"id": "p31-8",
+"source": "考古（絛蟲）",
+"num": 8,
+"stem": "下列有關 D. latum 的敘述，何者錯誤？",
+"options": [
+"蟲卵具有卵蓋（operculum）",
+"Plerocercoid 具感染人體之能力",
+"感染人體會引起缺鐵性貧血",
+"生活史需經過兩個中間宿主的發育過程"
+],
+"answer": 2,
+"explain": "廣節裂頭絛蟲搶**維生素 B12**，造成巨母紅血球性貧血，不是缺鐵。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-9",
+"source": "考古（絛蟲）",
+"num": 9,
+"stem": "What is the lab diagnosis for Hymenolepis diminuta?",
+"options": [
+"Mature Proglottids in the stool",
+"Cysticercoids in the stool",
+"Ova in the stool",
+"Scolex in the stool"
+],
+"answer": 2,
+"explain": "縮小包膜絛蟲驗糞便找**蟲卵**。",
+"tags": [
+"絛蟲"
+],
+"zh": "縮小包膜絛蟲的實驗室診斷靠什麼？",
+"ozh": [
+"糞便中的成熟節片",
+"糞便中的似囊尾幼蟲",
+"糞便中的蟲卵",
+"糞便中的頭節"
+]
+},
+{
+"id": "p31-10",
+"source": "考古（絛蟲）",
+"num": 10,
+"stem": "Which parasite can cause pernicious anemia?",
+"options": [
+"D. mansoni",
+"Hook worm",
+"T. solium",
+"D. caninum",
+"D. latum"
+],
+"answer": 4,
+"explain": "惡性貧血樣（缺 B12）是**廣節裂頭絛蟲**。",
+"tags": [
+"絛蟲"
+],
+"rep": [
+"考古（絛蟲）第 15 題"
+],
+"zh": "哪一種寄生蟲會引起惡性貧血（缺 B12）？"
+},
+{
+"id": "p31-11",
+"source": "考古（絛蟲）",
+"num": 11,
+"stem": "Who is the intermediate host for Hymenolepis nana ?",
+"options": [
+"Rat",
+"Snail",
+"Various arthropod",
+"Dog",
+"Mice"
+],
+"answer": 2,
+"explain": "短小絛蟲可以用**節肢動物**當中間宿主，但不是必要。",
+"tags": [
+"絛蟲"
+],
+"zh": "短小包膜絛蟲的中間宿主是誰？",
+"ozh": [
+"大鼠",
+"螺",
+"各種節肢動物",
+"狗",
+"小鼠"
+]
+},
+{
+"id": "p31-12",
+"source": "考古（絛蟲）",
+"num": 12,
+"stem": "病人抱怨有白色片狀約 1-2 公分長的物體自肛門蠕動爬出，判斷應是肉絛蟲屬的受孕體節，如果要確認是亞洲無鉤絛蟲，則其子宮形態應是：",
+"options": [
+"子宮形狀分成 4~6 葉",
+"一側分支數小於等於",
+"一側分支數大於等於",
+"成熟卵囊",
+"呈麻花似絞繞"
+],
+"answer": 2,
+"explain": "亞洲無鉤絛蟲和牛肉絛蟲像，子宮一側分支**超過 12**。有鉤絛蟲較少，約 7 到 13。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-13",
+"source": "考古（絛蟲）",
+"num": 13,
+"stem": "下列哪種絛蟲可 auto-infection 形成重度感染：",
+"options": [
+"D. mansoni",
+"T. saginata",
+"H. diminuta",
+"H. nana",
+"E. granulosus"
+],
+"answer": 3,
+"explain": "會自體感染的絛蟲是**短小絛蟲**。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-14",
+"source": "考古（絛蟲）",
+"num": 14,
+"stem": "下列何者是 Sparganosis 的病原蟲：",
+"options": [
+"T. saginata",
+"T. solium",
+"D. mansoni",
+"H. nana",
+"E.granulosus"
+],
+"answer": 2,
+"explain": "Sparganosis 對應**曼森裂頭絛蟲**。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-16",
+"source": "考古（絛蟲）",
+"num": 16,
+"stem": "下列何者是 Cysticercosis 的病原蟲：",
+"options": [
+"T. saginata",
+"H. nana",
+"D. mansoni",
+"T. solium",
+"E.granulosus"
+],
+"answer": 3,
+"explain": "Cysticercosis 對應**有鉤絛蟲**，因為吃到牠的**蟲卵**。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-17",
+"source": "考古（絛蟲）",
+"num": 17,
+"stem": "下列何者是 Hydatid Disease 的病原蟲：",
+"options": [
+"T. saginata",
+"H. nana",
+"D. mansoni",
+"T. solium",
+"E.granulosus"
+],
+"answer": 4,
+"explain": "包蟲囊對應**單胞絛蟲**（*E. granulosus*）。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-18",
+"source": "考古（絛蟲）",
+"num": 18,
+"stem": "可感染人類的蠕蟲，下列何者體型最大：",
+"options": [
+"T. solium",
+"D. latum",
+"D. medinensis",
+"A. lumbricoides",
+"T. saginata asiatica"
+],
+"answer": 1,
+"explain": "最長的是**廣節裂頭絛蟲**，可超過 10 公尺。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-19",
+"source": "考古（絛蟲）",
+"num": 19,
+"stem": "下列那些絛蟲在人類會引起自體感染（autoinfection）？（10201）（1）有鈎絛蟲（Taenia solium）（2）廣節裂頭絛蟲（Diphyllobothrium latum）（3）短小包膜絛蟲（Hymenolepis nana）（4）顆粒性包生絛蟲（Echinococcus granulosus）",
+"options": [
+"（1）（2）",
+"（1）（3）",
+"（2）（4）",
+"（3）（4）"
+],
+"answer": 1,
+"explain": "有鉤絛蟲和短小絛蟲會自體感染。",
+"tags": [
+"絛蟲"
+],
+"rep": [
+"考古（絛蟲）第 29 題"
+]
+},
+{
+"id": "p31-20",
+"source": "考古（絛蟲）",
+"num": 20,
+"stem": "下列那些寄生蟲的幼蟲可穿過皮膚進入人體而造成感染？（10202）（1）單胞絛蟲（Echinococcus granulosus）（2）曼森裂頭絛蟲（Spirometra mansonoides）（3）日本血吸蟲（Schistosoma japonicum）（4）橫川吸蟲（Metagonimus yokogawai）",
+"options": [
+"（1）（2）",
+"（1）（4）",
+"（2）（3）",
+"（3）（4）"
+],
+"answer": 2,
+"explain": "曼森裂頭絛蟲靠敷生肉、日本血吸蟲靠尾動幼蟲鑽皮膚。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-21",
+"source": "考古（絛蟲）",
+"num": 21,
+"stem": "下列有關單胞絛蟲（Echinococcus granulosus）感染人體的敘述，共有幾項敘述錯誤？（10502）（1）人為終宿主（final host）（2）最容易在肌肉形成包生囊（hydatid cyst）（3）因誤食含未熟帶蟲之牛肉而感染（4）感染後數週即迅速發病",
+"options": [
+"1 項",
+"2 項",
+"3 項",
+"4 項"
+],
+"answer": 3,
+"explain": "四項全錯。人是**中間**宿主，囊多在**肝和肺**，感染來自狗糞裡的**蟲卵**，而且長得很慢。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-22",
+"source": "考古（絛蟲）",
+"num": 22,
+"stem": "藉由改善飲用水系統最能達到防治下列何種寄生蟲之感染？ (1041)",
+"options": [
+"旋毛蟲（Trichinella spiralis）",
+"麥地那線蟲（Dracunculus medinensis）",
+"廣節裂頭絛蟲（Diphyllobothrium latum）",
+"廣東住血線蟲（Angiostrongylus cantonensis）"
+],
+"answer": 1,
+"explain": "**麥地那線蟲**是喝到有劍水蚤的水，過濾飲水就能預防。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-23",
+"source": "考古（絛蟲）",
+"num": 23,
+"stem": "下列那些寄生蟲會造成患者之自體感染（autoinfection）？(1071) ①短小包膜絛蟲（Hymenolepis nana） ②菲律賓毛線蟲（Capillaria philippinensis） ③隱胞子蟲（Cryptosporidium parvum） ④糞小桿線蟲（Strongyloides stercoralis）",
+"options": [
+"1 種",
+"2 種",
+"3 種",
+"4 種"
+],
+"answer": 3,
+"explain": "四種都會：短小絛蟲、菲律賓毛線蟲、隱孢子蟲、糞小桿線蟲。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-25",
+"source": "考古（絛蟲）",
+"num": 25,
+"stem": "下列絛蟲中，何者之成蟲體型最小？",
+"options": [
+"多胞絛蟲（Echinococcus multilocularis）",
+"短小包膜絛蟲（Hymenolepis nana）",
+"縮小包膜絛蟲（Hymenolepis diminuta）",
+"犬複殖器絛蟲（Dipylidium caninum）"
+],
+"answer": 0,
+"explain": "*Echinococcus* 成蟲只有**幾毫米、3 到 5 節**，比短小絛蟲（1.5 到 4 公分）更小。",
+"tags": [
+"絛蟲"
+],
+"note": "原檔答案為 B（短小包膜絛蟲），本站依成蟲長度改為 A。短小包膜絛蟲是「以人為終宿主」的絛蟲中最小的。"
+},
+{
+"id": "p31-26",
+"source": "考古（絛蟲）",
+"num": 26,
+"stem": "節肢動物可當下列那些絛蟲的中間宿主？(1071) ①豬肉絛蟲（Taenia solium） ②犬複殖器絛蟲（Dipylidium caninum） ③縮小包膜絛蟲（Hymenolepis diminuta） ④單胞絛蟲（Echinococcus granulosus）",
+"options": [
+"①③",
+"①④",
+"②③",
+"②④ 3"
+],
+"answer": 2,
+"explain": "犬複殖器絛蟲用**跳蚤**，縮小包膜絛蟲用**穀物甲蟲、跳蚤**。",
+"tags": [
+"絛蟲"
+]
+},
+{
+"id": "p31-31",
+"source": "考古（絛蟲）",
+"num": 31,
+"stem": "A 30-year-old man has sudden onset of headache, stomache and diarrhea after a weekend in which he consumed large amount of raw insects. He also developed some utricle-liked lesions on his right thigh. Under bare eye examination, his stool showed no abnormality. However, after examining his stool under the microscope, some parasitic ova and gravid proglottides were discovered. These ova are considered to be infective to human. Which is the most likely parasite to produce these finding？",
+"options": [
+"Eurytrema pancreaticum",
+"Taenia solium",
+"Hymenolepis diminuta",
+"Hymenolepis nana",
+"Enterobius vermicularis"
+],
+"answer": 3,
+"explain": "吃了昆蟲、蟲卵對人有感染力，符合**短小絛蟲**。縮小包膜絛蟲的卵對人沒有感染力。",
+"tags": [
+"絛蟲"
+],
+"zh": "30 歲男性吃了大量生昆蟲後頭痛、胃痛、腹瀉。糞便鏡檢看到蟲卵和受孕節片，這些蟲卵對人有感染力。最可能是哪一種？"
+},
+{
+"id": "p31-32",
+"source": "考古（絛蟲）",
+"num": 32,
+"stem": "Which parasite’s definitive host does not include dogs?",
+"options": [
+"Diphyllobothrium mansoni",
+"Hymenolepis diminuta",
+"Echinococcus granulosus",
+"Dipylidium caninum",
+"Echinococcis multilocularis"
+],
+"answer": 1,
+"explain": "縮小包膜絛蟲的終宿主是**老鼠**。",
+"tags": [
+"絛蟲"
+],
+"zh": "哪一種寄生蟲的終宿主不包括狗？"
+},
+{
+"id": "p31-34",
+"source": "考古（絛蟲）",
+"num": 34,
+"stem": "Humanity may be the final and the intermediate host of ?",
+"options": [
+"Taenia saginata",
+"Hymenolepis diminuta",
+"Diphyllobothrium mansoni",
+"Taenia solium"
+],
+"answer": 3,
+"explain": "**有鉤絛蟲**：吃豬肉裡的囊蟲，人是終宿主；吃到蟲卵，人是中間宿主。",
+"tags": [
+"絛蟲"
+],
+"zh": "人可以同時當哪一種寄生蟲的終宿主和中間宿主？"
+},
+{
+"id": "p31-35",
+"source": "考古（絛蟲）",
+"num": 35,
+"stem": "Class Cestoda has the following characteristics , EXCEPT",
+"options": [
+"Flat worm",
+"The worms are segmented",
+"Has alimentary tract",
+"Hermaphrodite"
+],
+"answer": 2,
+"explain": "絛蟲**沒有消化道**，靠體表吸收養分。",
+"tags": [
+"絛蟲"
+],
+"zh": "絛蟲綱的特徵，下列何者除外？",
+"ozh": [
+"扁平",
+"分節",
+"有消化道",
+"雌雄同體"
+]
+},
+{
+"id": "p31-37",
+"source": "考古（絛蟲）",
+"num": 37,
+"stem": "After going on a fishing trip with his friend and eating some uncooked fish, a 45-year-old man had sudden onset of dizziness, stomachache and vomiting. He even developed anemia later on and his peripheral blood smear was taken under examination. Under the microscope, the red cells were larger than normal (macrocytic and oval) and contained ample hemoglobin. Stool examination also showed presence of parasite ova. Which is the most likely parasite to produce these finding?",
+"options": [
+"C. philipinensis",
+"A. duodenale",
+"D. mansoni",
+"D. latum",
+"C. sinesis"
+],
+"answer": 3,
+"explain": "生魚加大球性貧血，是**廣節裂頭絛蟲**。",
+"tags": [
+"絛蟲"
+],
+"zh": "45 歲男性吃了沒煮熟的魚後頭暈、胃痛、嘔吐，後來貧血，紅血球變大（大球性）。糞便有蟲卵。最可能是哪一種？"
+}
+]

@@ -1,0 +1,137 @@
+[
+{
+"id": "ef1-8",
+"source": "114 級期末考古",
+"num": 8,
+"stem": "A study explored the association between maternal exposure to air pollution one week preceding birth and preterm birth using logistic regression to estimate the odds ratio (OR) and found this association was positive and significant. Which one of the OR (95% confidence intervals) agrees with the result?",
+"options": [
+"1.40 (1.28, 1.52)",
+"1.20 (0.50, 1.90)",
+"0.85 (0.78, 0.92)",
+"0.95 (0.88, 1.02)",
+"1.00 (0.98, 1.02)"
+],
+"answer": 0,
+"explain": "正相關且顯著：OR > 1，而且信賴區間**不含 1**。",
+"tags": [
+"風險估計"
+],
+"zh": "空污與早產有正向且顯著的關聯。哪一個 OR（95% 信賴區間）符合？"
+},
+{
+"id": "ef1-9",
+"source": "114 級期末考古",
+"num": 9,
+"stem": "The odds ratio (OR) may be a good approximation of the risk ratio (RR). Thus, we could interpret OR as a RR. Which of the following statements best describes this situation?",
+"options": [
+"The OR may overestimate the RR when the outcome is rare.",
+"The OR may underestimate the RR when the outcome is common.",
+"The OR approximates the RR when the outcome is common.",
+"The OR approximates the RR when the outcome is rare.",
+"The OR approximates the RR when the outcome is rare or common."
+],
+"answer": 3,
+"explain": "**疾病罕見**時 OR ≈ RR。疾病常見時 OR 會離 1 更遠。",
+"tags": [
+"風險估計"
+],
+"zh": "OR 可以近似 RR，哪個敘述最正確？",
+"ozh": [
+"結果罕見時 OR 高估 RR",
+"結果常見時 OR 低估 RR",
+"結果常見時 OR 近似 RR",
+"結果罕見時 OR 近似 RR",
+"不管罕見或常見都近似"
+]
+},
+{
+"id": "ef1-26",
+"source": "114 級期末考古",
+"num": 26,
+"stem": "A case-control study was conducted to evaluate the effect of passive smoking on lower respiratory tract infections (LRTIs) in children 2-12 years. A total of 150 children with LRTIs and 150 healthy children (matched with cases according to age and sex) were included in the study. There were 70 pairs with both cases and controls without exposure to passive smoking; however, 32 pairs with the cases were exposed to passive smoking, but the controls were not exposed. Calculate the matched odds ratio in this case-control study.",
+"options": [
+"0.56",
+"0.68",
+"1.50",
+"1.78",
+"3.65"
+],
+"answer": 3,
+"explain": "配對研究只看**不一致的對**。另一邊＝150 − 70 − 32 − 30（兩者都暴露）＝18，OR＝32 ÷ 18＝**1.78**。",
+"tags": [
+"風險估計"
+],
+"note": "題目漏記「兩者都暴露」的對數，18 對是由答案反推。",
+"zh": "二手菸與兒童下呼吸道感染的配對研究，共 150 對。兩者都沒暴露的有 70 對，病例有暴露而對照沒有的有 32 對。配對 OR 是多少？"
+},
+{
+"id": "ef1-32",
+"source": "114 級期末考古",
+"num": 32,
+"stem": "In 2015, 34,088 adult ESRD patients who started dialysis between 2000 and 2013 were identified from the NHIRD. PM2.5 exposure was assigned by residential address, and patients were followed from dialysis initiation until death or the end of 2013. Low PM2.5: 1971 deaths in 40,084.56 person-years. High PM2.5: 2340 deaths in 49,692.74 person-years. Calculate the incidence rate ratio (IRR) of high versus low exposure.",
+"options": [
+"0.833",
+"0.958",
+"1.044",
+"1.133",
+"1.201"
+],
+"answer": 1,
+"explain": "（2340 ÷ 49692.74）÷（1971 ÷ 40084.56）＝0.0471 ÷ 0.0492＝**0.958**。",
+"tags": [
+"風險估計"
+],
+"zh": "低 PM2.5 組：40,084.56 人年中 1971 人死亡。高 PM2.5 組：49,692.74 人年中 2340 人死亡。高對低的發生率比（IRR）是多少？"
+},
+{
+"id": "n-epi-1",
+"source": "本站練習",
+"num": 1,
+"stem": "某世代研究，暴露組 5 年發病率 30%，非暴露組 10%。暴露組的可歸因危險性百分比（AR%）為何？",
+"options": [
+"33.3%",
+"50.0%",
+"66.7%",
+"300%"
+],
+"answer": 2,
+"explain": "AR%＝（30 − 10）÷ 30＝**66.7%**。意思是暴露組的病例有三分之二可歸因於暴露。",
+"tags": [
+"風險估計"
+]
+},
+{
+"id": "n-epi-2",
+"source": "本站練習",
+"num": 2,
+"stem": "吸菸者 920 人中 120 人得冠心病，不吸菸者 2000 人中 100 人得病。整個族群的 PAR% 最接近何者？",
+"options": [
+"22%",
+"34%",
+"50%",
+"62%"
+],
+"answer": 1,
+"explain": "全體風險 220 ÷ 2920＝7.53%，不吸菸 5%。（7.53 − 5）÷ 7.53＝**33.6%**。只看吸菸者的 AR% 才是 61.7%。",
+"tags": [
+"風險估計"
+]
+},
+{
+"id": "n-epi-3",
+"source": "本站練習",
+"num": 3,
+"stem": "標靶治療使惡化率由 60% 降到 40%。每減少一個惡化需要治療幾人（NNT）？",
+"options": [
+"2",
+"5",
+"20",
+"50"
+],
+"answer": 1,
+"explain": "絕對差 0.6 − 0.4＝0.2，NNT＝1 ÷ 0.2＝**5**。",
+"tags": [
+"風險估計"
+]
+}
+]

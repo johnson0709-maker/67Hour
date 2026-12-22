@@ -1,0 +1,419 @@
+[
+{
+"id": "art1-16",
+"source": "考古（節肢動物）",
+"num": 16,
+"stem": "下列有關恙蟲病（scrub typhus）之敘述，何者錯誤？（104 醫師 1）",
+"options": [
+"其致病原在自然界中以鼠類為主要儲菌宿主（reservoir host）",
+"臺閩地區之病媒蟎種主要為地里恙蟎（Leptotrombidium deliense）",
+"恙蟲病為一種廣泛世界性分布之人畜共通傳染病",
+"人類感染而未能及時治療之死亡率約 1～60%"
+],
+"answer": 2,
+"explain": "恙蟲病只在**亞太三角區**流行，不是全世界。全球都有的是跳蚤傳的地方性斑疹傷寒。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-17",
+"source": "考古（節肢動物）",
+"num": 17,
+"stem": "下列何者為臨床上常見造成小兒氣喘之致敏原（allergen）？（105 醫師 1）",
+"options": [
+"頭蝨（head louse）",
+"跳蚤（flea）",
+"塵蟎（dust mite）",
+"狗蜱（dog tick）"
+],
+"answer": 2,
+"explain": "小兒氣喘最常見的過敏原是**塵蟎**。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-18",
+"source": "考古（節肢動物）",
+"num": 18,
+"stem": "下列有關采采蠅（tsetse fly）的敘述，何者正確？（93 醫師 1）",
+"options": [
+"只有雌蠅吸血",
+"喜歡夜間吸血",
+"喜歡產卵於潮濕富腐植質的鬆土內",
+"雌蠅直接產下三齡幼蟲",
+"只出現於非洲與美洲地區"
+],
+"answer": 3,
+"explain": "采采蠅**直接生幼蟲**，不產卵。雌雄都吸血，只在非洲。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-19",
+"source": "考古（節肢動物）",
+"num": 19,
+"stem": "下列敘述何者正確：",
+"options": [
+"Leishmania spp.的 vector 為 louse",
+"Plasmodium spp.的 vector 為 flea",
+"T. cruzi 的 vector 為 triatoma（kissing bug）",
+"T. rhodesiense 的 vector 為 Anopheles",
+"E. dispar 的 vector 為 ants"
+],
+"answer": 2,
+"explain": "枯西氏錐蟲靠**錐蝽**。利什曼靠白蛉、瘧疾靠瘧蚊、羅德西亞錐蟲靠采采蠅。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-20",
+"source": "考古（節肢動物）",
+"num": 20,
+"stem": "在臺灣已被證實可傳播瘧疾的病媒蚊是：",
+"options": [
+"甘比亞瘧蚊（Anopheles gambiae）",
+"史帝芬塞瘧蚊（Anopheles stephensi）",
+"密拉斯瘧蚊（Anopheles melas）",
+"矮小瘧蚊（Anopheles minimus）",
+"以上皆是"
+],
+"answer": 3,
+"explain": "台灣傳瘧疾的是**矮小瘧蚊**。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-21",
+"source": "考古（節肢動物）",
+"num": 21,
+"stem": "錐鼻蟲（reduviid bug）可以媒介下列何種寄生蟲病？（101 醫師 1）",
+"options": [
+"查加斯氏病（Chagas’ disease）",
+"利什曼症（Leishmaniasis）",
+"睡眠病（Sleeping sickness）",
+"黑熱病（Kala-azar）"
+],
+"answer": 0,
+"explain": "錐蝽對應**查加斯氏病**。",
+"tags": [
+"節肢動物"
+],
+"rep": [
+"考古（節肢動物）第 34 題"
+]
+},
+{
+"id": "art1-22",
+"source": "考古（節肢動物）",
+"num": 22,
+"stem": "下列何者為傳播人畜共通萊姆病（Lyme disease）之病媒？（101 醫師 1）",
+"options": [
+"鹿蜱（Ixodes dammini）",
+"鼠蚤（Xenopsylla cheopis）",
+"體蝨（body louse）",
+"臭蟲（bed bug）"
+],
+"answer": 0,
+"explain": "萊姆病靠**硬蜱**（*Ixodes*）。",
+"tags": [
+"節肢動物"
+],
+"rep": [
+"考古（節肢動物）第 33 題"
+]
+},
+{
+"id": "art1-23",
+"source": "考古（節肢動物）",
+"num": 23,
+"stem": "下列何種疾病之病原體是經由鼠蚤所傳播？（101 醫師 2）",
+"options": [
+"叢林斑疹傷寒（scrub typhus）",
+"落磯山斑疹熱（Rocky mountain spotted fever）",
+"地方性斑疹傷寒（endemic typhus）",
+"流行性斑疹傷寒（epidemic typhus）"
+],
+"answer": 2,
+"explain": "鼠蚤傳**地方性斑疹傷寒**（*Rickettsia typhi*）和鼠疫。",
+"tags": [
+"節肢動物"
+],
+"rep": [
+"考古（節肢動物）第 27 題"
+]
+},
+{
+"id": "art1-24",
+"source": "考古（節肢動物）",
+"num": 24,
+"stem": "下列何種蚊種之幼蟲，曾經被用做防治登革熱病媒蚊之天敵（predator）？（102 醫師 1）",
+"options": [
+"安邦巨蚊（Toxorhynchites amboinensis）",
+"熱帶家蚊（Culex quinquefasciatus）",
+"環紋家蚊（Culex annulus）",
+"矮小瘧蚊（Anopheles minimus）"
+],
+"answer": 0,
+"explain": "**巨蚊**幼蟲吃其他孑孓，成蚊不吸血。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-25",
+"source": "考古（節肢動物）",
+"num": 25,
+"stem": "下列何者不是體蝨（body louse）傳播的疾病？（102 醫師 2）",
+"options": [
+"恙蟲病（scrub typhus）",
+"流行性斑疹傷寒（epidemic typhus）",
+"回歸熱（relapsing fever）",
+"戰壕熱（trench fever）"
+],
+"answer": 0,
+"explain": "體蝨傳三種：**流行性斑疹傷寒、回歸熱、戰壕熱**。恙蟲病是恙蟎。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-26",
+"source": "考古（節肢動物）",
+"num": 26,
+"stem": "下列何者為台灣地區傳播日本腦炎（Japanese B encephalomyelitis）的主要病媒蚊種？（103 醫師 1）",
+"options": [
+"埃及斑蚊（Aedes aegypti）",
+"白線斑蚊（Aedes albopictus）",
+"熱帶家蚊（Culex fatigans）",
+"三斑家蚊（Culex tritaeniorhynchus）"
+],
+"answer": 3,
+"explain": "日本腦炎的主要病媒是**三斑家蚊**。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-28",
+"source": "考古（節肢動物）",
+"num": 28,
+"stem": "下列何者曾是台灣離島金門地區傳播絲蟲病（filariasis）的主要病媒蚊種？（103 醫師 2）",
+"options": [
+"環紋家蚊（Culex annulus）",
+"埃及斑蚊（Aedes aegypti）",
+"三斑家蚊（Culex tritaeniorhynchus）",
+"熱帶家蚊（Culex fatigans）"
+],
+"answer": 3,
+"explain": "金門的絲蟲病由**熱帶家蚊**傳播。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-29",
+"source": "考古（節肢動物）",
+"num": 29,
+"stem": "白蛉（sandfly）可以媒介下列何種寄生蟲感染症？（104 醫師 1）",
+"options": [
+"黑水熱（blackwater fever）",
+"斷骨熱（break bone fever）",
+"黑熱病（kala azar）",
+"黑死病（black death）"
+],
+"answer": 2,
+"explain": "白蛉傳**黑熱病**。斷骨熱是登革熱，黑死病是鼠疫。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-30",
+"source": "考古（節肢動物）",
+"num": 30,
+"stem": "下列有關蜱媒介人畜共通萊姆病（Lyme disease）之敘述，何者錯誤？（104 醫師 2）",
+"options": [
+"高度流行區內常有共同感染（coinfection）巴貝氏原蟲（Babesia spp.）",
+"其致病原為伯氏疏螺旋體（Borrelia burgdorferi）",
+"感染早期以遊走性紅斑（erythema migrans）為主要病癥",
+"人類感染之早期診斷以血液抹片鏡檢為主"
+],
+"answer": 3,
+"explain": "萊姆病靠**血清學**和遊走性紅斑診斷，血液抹片很難看到螺旋體。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-31",
+"source": "考古（節肢動物）",
+"num": 31,
+"stem": "病媒蜱（tick）目前仍是許多感染症之病媒，下列何種感染症不是經由病媒蜱所傳播？（105 醫師 1）",
+"options": [
+"巴貝氏原蟲症（babesiosis）",
+"艾利克次體症（ehrlichiosis）",
+"萊姆病（Lyme disease）",
+"戰壕熱（trench fever）"
+],
+"answer": 3,
+"explain": "戰壕熱是**體蝨**傳的。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-32",
+"source": "考古（節肢動物）",
+"num": 32,
+"stem": "某科技公司主管林先生於二週前赴美國紐澤西地區參訪旅遊，旅遊期間曾遭受不知名具有八隻腳蟲體叮咬，回國一週後出現發燒、寒顫、頭痛及肌痛等症狀，經醫院檢驗結果發現血小板減少、輕度溶血性貧血及紅血球內發現有雙核形（binucleate form）之寄生蟲。依據上述結果，林先生最可能感染何種寄生蟲病？",
+"options": [
+"萊姆病（Lyme disease）",
+"巴貝氏原蟲症（babesiosis）",
+"恙蟲病（scrub typhus）",
+"艾利克次體症（ehrlichiosis）"
+],
+"answer": 1,
+"explain": "美國東北部、被八隻腳的蟲咬、溶血、紅血球內有蟲，是**巴貝氏原蟲症**。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-35",
+"source": "考古（節肢動物）",
+"num": 35,
+"stem": "下列何種節肢動物，主要以機械性傳播（mechanical transmission）方式媒介病原體？",
+"options": [
+"蚊（mosquito）",
+"家蠅（housefly）",
+"跳蚤（flea）",
+"體蝨（body louse）"
+],
+"answer": 1,
+"explain": "**家蠅**只是用腳和毛把病原帶來帶去，叫機械性傳播。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-36",
+"source": "考古（節肢動物）",
+"num": 36,
+"stem": "Which following statements about Aedes aegypti is wrong?",
+"options": [
+"Live in tropical and subtropical area",
+"Is a vector for dengue fever in the south of Taiwan",
+"Likes to bite people outdoors",
+"It has a pair of white lines in the middle of its mesonotum"
+],
+"answer": 2,
+"explain": "埃及斑蚊喜歡**室內**叮人。胸背兩側有白色彎線、中間有一對縱線。",
+"tags": [
+"節肢動物"
+],
+"zh": "關於埃及斑蚊，何者錯誤？",
+"ozh": [
+"住在熱帶和亞熱帶",
+"南台灣登革熱的病媒",
+"喜歡在室外叮人",
+"胸背中間有一對白線"
+]
+},
+{
+"id": "art1-37",
+"source": "考古（節肢動物）",
+"num": 37,
+"stem": "Avi keeps a dog and often plays with it very intimately. He was accidentally found to have a parasite in his brain in an examination. Which of the following is less likely to be the parasite he was infected with?",
+"options": [
+"Toxocara canis",
+"Echinococcus granulosus",
+"Ancylostoma caninum",
+"Echinococcus multilocularis"
+],
+"answer": 2,
+"explain": "犬鉤蟲只在**皮下**走，不到腦。犬蛔蟲和包生絛蟲會。",
+"tags": [
+"節肢動物"
+],
+"zh": "Avi 養狗而且很親密，檢查發現腦中有寄生蟲。哪一種比較不可能？",
+"ozh": [
+"犬蛔蟲",
+"單胞絛蟲",
+"犬鉤蟲",
+"多胞絛蟲"
+]
+},
+{
+"id": "art1-38",
+"source": "考古（節肢動物）",
+"num": 38,
+"stem": "下列有關病媒滋生感染症之臨床病癥敘述，何者正確？（103 醫師 2）",
+"options": [
+"巴貝氏原蟲症（babesiosis）感染病患通常呈現高度寄生蟲血症及惡性貧血",
+"萊姆病（Lyme disease）感染早期症狀主要為關節炎及顏面神經麻痺等病症",
+"艾立克次體症（ehrlichiosis）感染病患主要呈現白血球及血小板減少等病症",
+"恙蟲病（scrub typhus）感染主要症狀為皮膚出現特異性的遊走性焦痂"
+],
+"answer": 2,
+"explain": "艾利克次體症：**白血球和血小板減少**。巴貝氏是溶血性貧血；萊姆病早期是遊走性紅斑。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-39",
+"source": "考古（節肢動物）",
+"num": 39,
+"stem": "下列何者不屬於蜱媒介人畜共通感染症（tick-borne zoonoses）？（107 醫師 1）",
+"options": [
+"萊姆病（Lyme disease）",
+"西尼羅病毒症（West Nile）",
+"巴貝氏原蟲症（babesiosis）",
+"落磯山斑疹熱（Rocky Mountain spotted fever）"
+],
+"answer": 1,
+"explain": "西尼羅病毒靠**蚊子**。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-40",
+"source": "考古（節肢動物）",
+"num": 40,
+"stem": "下列何種疾病之病原體是經由體蝨（body louse）傳播？（107 醫師 1）",
+"options": [
+"流行性斑疹傷寒（epidemic typhus）",
+"地方性斑疹傷寒（endemic typhus）",
+"落磯山斑疹熱（Rocky mountain spotted fever）",
+"恙蟲病（scrub typhus）"
+],
+"answer": 0,
+"explain": "體蝨對應**流行性**斑疹傷寒。",
+"tags": [
+"節肢動物"
+]
+},
+{
+"id": "art1-41",
+"source": "考古（節肢動物）",
+"num": 41,
+"stem": "人類感染恙蟲病（scrub typhus）主要是經由下列何者之叮咬而感染？（107 醫師 2）",
+"options": [
+"感染性成蜱（tick）",
+"感染性幼蜱（tick）",
+"感染性成蟎（mite）",
+"感染性幼蟎（mite）"
+],
+"answer": 3,
+"explain": "恙蟲病由**幼蟲**（六隻腳）叮人，成蟲不叮人。",
+"tags": [
+"節肢動物"
+]
+}
+]

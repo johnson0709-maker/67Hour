@@ -1,0 +1,447 @@
+[
+{
+"id": "p338-1",
+"source": "考古（原蟲）",
+"num": 1,
+"stem": "以下何者寄生蟲屬於 Apicomplexa 球蟲? (Which of the following parasite belongs to Apicomplexa coccidia?)",
+"options": [
+"Trypanosoma cruzi",
+"Leishmania infantum",
+"Naegleria fowleri",
+"Cryptosporidium parvum"
+],
+"answer": 3,
+"explain": "頂端複合器門的球蟲：**隱孢子蟲**、弓蟲、環孢子蟲、等孢子蟲。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-7",
+"source": "考古（原蟲）",
+"num": 7,
+"stem": "下列寄生蟲之配對中，何者在患者新鮮糞便中均含有對人類之感染型（infective forms）？",
+"options": [
+"環胞子蟲（Cyclospora cayetanensis）及雙核阿米巴（Dientamoeba fragilis）",
+"人肉胞子蟲（Sarcocystis hominis）及梨形鞭毛蟲（Giardia lamblia）",
+"隱胞子蟲（Cryptosporidium parvum）及嗜碘阿米巴（Iodamoeba bütschlii）",
+"等胞子蟲（Isospora belli）及大腸纖毛蟲（Balantidium coli）"
+],
+"answer": 2,
+"explain": "隱孢子蟲的卵囊一排出來就**有感染力**。等孢子蟲、環孢子蟲要在外面成熟幾天。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-13",
+"source": "考古（原蟲）",
+"num": 13,
+"stem": "下列致病原與其導致疾病之配對中，何者正確？(1041)",
+"options": [
+"微小阿米巴（Endolimax nana）－腹瀉（diarrhea）",
+"大腸纖毛蟲（Balantidium coli）－赤痢（dysentery）",
+"福氏內格里阿米巴（Naegleria fowleri）－阿米巴肉芽腫性腦炎（granulomatous amebic encephalitis）",
+"波列基阿米巴（Entamoeba polecki）－肝膿瘍（amebic liver abscess）"
+],
+"answer": 1,
+"explain": "**大腸纖毛蟲**會造成痢疾。福氏內格里造成的是急性的 PAM，不是肉芽腫性腦炎。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-15",
+"source": "考古（原蟲）",
+"num": 15,
+"stem": "下列有關陰道滴蟲（Trichomonas vaginalis）或其引起的病症，何者錯誤？(1042)",
+"options": [
+"性伴侶中，男性如果沒有症狀可不必投藥，只需治療出現症狀的女方即可",
+"沒有保蟲宿主（reservoir host）",
+"女性患者之症狀包括陰道搔癢、白帶增多且常呈黃綠色等",
+"根據非洲的研究顯示，陰道滴蟲症（vaginal trichomoniasis）患者感染 HIV 的機率較高"
+],
+"answer": 0,
+"explain": "陰道滴蟲要**伴侶一起治療**，沒症狀也要。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-17",
+"source": "考古（原蟲）",
+"num": 17,
+"stem": "下列寄生蟲之配對，其生活史中皆無囊體期（cyst stage）者為何？(1051)",
+"options": [
+"麥氏唇鞭毛蟲（Chilomastix mesnili）及陰道滴蟲（Trichomonas vaginalis）",
+"雙核阿米巴（Dientamoeba fragilis）及腸道滴蟲［Trichomonas（Pentatrichomonas） hominis］",
+"大腸纖毛蟲（Balantidium coli）及齒齦阿米巴（Entamoeba gingivalis）",
+"嗜碘阿米巴（Iodamoeba bütschlii）及口腔滴蟲（Trichomonas tenax）"
+],
+"answer": 1,
+"explain": "沒有囊體期：**雙核阿米巴、滴蟲類、齒齦阿米巴**。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-18",
+"source": "考古（原蟲）",
+"num": 18,
+"stem": "下列敘述何者錯誤？(1051)",
+"options": [
+"福氏內格里阿米巴（Naegleria fowleri）的患者通常為身體虛弱的老人，發病前一週曾經游泳",
+"原發性阿米巴腦膜腦炎（primary amebic meningoencephalitis）患者，如未及時診治，通常在症狀出現後 3～6 天內死亡",
+"如在患者組織切片中同時發現滋養體（trophozoites）及囊體（cysts），患者最可能是感染了棘阿米巴（Acanthamoeba spp.）",
+"棘阿米巴（Acanthamoeba spp.）也可能造成角膜炎及皮膚潰瘍"
+],
+"answer": 0,
+"explain": "福氏內格里多見於**健康的年輕人**，游泳後發病。棘阿米巴才偏好免疫低下的人。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-20",
+"source": "考古（原蟲）",
+"num": 20,
+"stem": "下列敘述中，何者錯誤？(1061)",
+"options": [
+"大腸纖毛蟲（Balantidium coli）及梨形鞭毛蟲（Giardia lamblia）之滋養體（trophozoites）都具有兩個細胞核",
+"目前治療陰道滴蟲症（Vaginal trichomoniasis）的首選用藥為 metronidazole",
+"自來水廠之過濾及一般氯處理殺菌方式，可移除及殺死水中隱胞子蟲（Cryptosporidium spp.）的卵囊",
+"野外露營如果無法煮沸飲水，可利用碘液處理方式殺死水中梨形鞭毛蟲（Giardia lamblia）的囊體"
+],
+"answer": 2,
+"explain": "隱孢子蟲的卵囊**不怕氯**，一般加氯殺不死。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-21",
+"source": "考古（原蟲）",
+"num": 21,
+"stem": "下列有關阿米巴之敘述中，何者錯誤？(1061)",
+"options": [
+"利用 PCR 技術可鑑別痢疾阿米巴（Entamoeba histolytica）及迪斯帕阿米巴（Entamoeba dispar）",
+"Metronidazole 為痢疾阿米巴症之首選治療藥物",
+"痢疾阿米巴（Entamoeba histolytica）的滋養體（trophozoites）會吞噬紅血球",
+"人體寄生性阿米巴之寄生部位均在大腸"
+],
+"answer": 3,
+"explain": "齒齦阿米巴住在**口腔**，所以「均在大腸」錯。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-22",
+"source": "考古（原蟲）",
+"num": 22,
+"stem": "下列那些原蟲的感染型（infective form）通常具有四個細胞核？(1061)",
+"options": [
+"梨形鞭毛蟲（Giardia lamblia）及大腸阿米巴（Entamoeba coli）",
+"梨形鞭毛蟲（Giardia lamblia）及痢疾阿米巴（Entamoeba histolytica）",
+"哈氏阿米巴（Entamoeba hartmanni）及嗜碘阿米巴（Iodamoeba bütschlii）",
+"微小阿米巴（Endolimax nana）及雙核阿米巴（Dientamoeba fragilis）"
+],
+"answer": 1,
+"explain": "成熟囊體 4 個核：**梨形鞭毛蟲、痢疾阿米巴**。大腸阿米巴 8 個核。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-23",
+"source": "考古（原蟲）",
+"num": 23,
+"stem": "李姓學童日前於居家附近池塘游泳返家後，陸續出現發燒、頭痛、鼻塞及嗅覺失常等症狀，經住院檢查發現白血球高達 24,000/cmm（>90%為嗜中性白血球）、頸部僵硬及凱尼格氏徵象（Kernig’s sign），並於住院五天後死亡。依據上述結果，李姓學童最可能感染何種寄生蟲？(1062)",
+"options": [
+"福氏內格里阿米巴（Naegleria fowleri）",
+"痢疾阿米巴（Entamoeba histolytica）",
+"棘阿米巴（Acanthamoeba spp.）",
+"大腸阿米巴（Entamoeba coli）"
+],
+"answer": 0,
+"explain": "游泳後幾天內腦膜腦炎、嗜中性球上升、很快死亡，是**福氏內格里**。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-25",
+"source": "考古（原蟲）",
+"num": 25,
+"stem": "下列有關痢疾阿米巴（Entamoeba histolytica）的敘述中，何者正確？(1062)",
+"options": [
+"阿米巴肝膿瘍（amebic liver abscess）常發生在左葉肝臟",
+"在膿瘍的中央採檢體，檢出其滋養體（trophozoites）的機會比較大",
+"阿米巴肝膿瘍（amebic liver abscess）的第一線用藥為 mebendazole",
+"阿米巴腫（ameboma）常易被誤診為惡性腫瘤"
+],
+"answer": 3,
+"explain": "阿米巴腫（ameboma）會被當成**大腸癌**。肝膿瘍多在**右葉**，滋養體在膿瘍**邊緣**，用 metronidazole。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-26",
+"source": "考古（原蟲）",
+"num": 26,
+"stem": "下列敘述，何者錯誤？(1071)",
+"options": [
+"齒齦阿米巴（Entamoeba gingivalis）的滋養體（trophozoites）會吞噬紅血球",
+"嗜碘阿米巴（Iodamoeba bütschlii）的滋養體具有一個很大的肝醣泡（glycogen vacuole）",
+"大腸纖毛蟲（Balantidium coli）是體型最大的人體寄生性原蟲",
+"大腸纖毛蟲（Balantidium coli）具有大核及小核"
+],
+"answer": 1,
+"explain": "嗜碘阿米巴的大肝醣泡在**囊體**，不在滋養體。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-27",
+"source": "考古（原蟲）",
+"num": 27,
+"stem": "下列之寄生蟲配對中，何者在患者組織切片皆可能檢出其囊體期（cyststage）？(1072)",
+"options": [
+"哈氏阿米巴（Entamoeba hartmanni）及棘阿米巴（Acanthamoeba spp.）",
+"棘阿米巴（Acanthamoeba spp.）及痢疾阿米巴（Entamoeba histolytica）",
+"棘阿米巴（Acanthamoeba spp.）及巴氏阿米巴（Balamuthia mandrillaris）",
+"棘阿米巴（Acanthamoeba spp.）及福氏內格里阿米巴（Naegleria fowleri）"
+],
+"answer": 2,
+"explain": "組織裡會看到囊體的只有**棘阿米巴和巴氏阿米巴**。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-29",
+"source": "考古（原蟲）",
+"num": 29,
+"stem": "In which stage of the protozoa does the organism possess an undulating membrane?",
+"options": [
+"The cyst of Giardia lamblia",
+"The trophozoite of Entameoba histolytica",
+"The trophozoite of Balantidium coli",
+"The trophozoite of Trichomonas vaginalis",
+"The trophozoite of Giardia lamblia"
+],
+"answer": 3,
+"explain": "波動膜：**陰道滴蟲**的滋養體，還有錐蟲。",
+"tags": [
+"腸道與自由生活原蟲"
+],
+"rep": [
+"108 醫技期末 第 1 題"
+],
+"zh": "哪一種原蟲的哪個時期有波動膜？",
+"ozh": [
+"梨形鞭毛蟲囊體",
+"痢疾阿米巴滋養體",
+"大腸纖毛蟲滋養體",
+"陰道滴蟲滋養體",
+"梨形鞭毛蟲滋養體"
+]
+},
+{
+"id": "p338-30",
+"source": "考古（原蟲）",
+"num": 30,
+"stem": "Which of the following statements is CORRECT?",
+"options": [
+"Giardia lamblia has no cyst",
+"The matured cyst of Entameoba coli has 4 nuclei",
+"Trichomonas vaginalis can be treated by Praziquantel",
+"Entameoba histolytica only cause colitis in large intestine",
+"The trophozoite of Balantidium coli contains macronucleus and micronucleus"
+],
+"answer": 4,
+"explain": "大腸纖毛蟲有**大核和小核**。大腸阿米巴成熟囊體 8 核；滴蟲用 metronidazole。",
+"tags": [
+"腸道與自由生活原蟲"
+],
+"rep": [
+"108 醫技期末 第 2 題"
+],
+"zh": "下列何者正確？",
+"ozh": [
+"梨形鞭毛蟲沒有囊體",
+"大腸阿米巴成熟囊體有 4 核",
+"陰道滴蟲用 praziquantel 治療",
+"痢疾阿米巴只造成大腸炎",
+"大腸纖毛蟲滋養體有大核與小核"
+]
+},
+{
+"id": "p338-31",
+"source": "考古（原蟲）",
+"num": 31,
+"stem": "Which of the following statements about Entameoba histolytica is FALSE?",
+"options": [
+"Feed on RBC",
+"Adhere mucosal epithelial cells by mannose binding lectin",
+"Can be treated by Metronidazole",
+"The matured cyst of Entameoba histolytica has 4 nuclei",
+"Can cause extra-intestinal amoebiasis"
+],
+"answer": 1,
+"explain": "痢疾阿米巴用 **Gal/GalNAc lectin** 黏附，不是 mannose。",
+"tags": [
+"腸道與自由生活原蟲"
+],
+"rep": [
+"108 醫技期末 第 3 題"
+],
+"zh": "關於痢疾阿米巴，何者錯誤？",
+"ozh": [
+"吃紅血球",
+"用甘露糖結合凝集素黏附黏膜",
+"可用 metronidazole 治療",
+"成熟囊體有 4 核",
+"可造成腸道外阿米巴病"
+]
+},
+{
+"id": "p338-46",
+"source": "考古（原蟲）",
+"num": 46,
+"stem": "下列有關各種阿米巴原蟲與其導致之疾病的配對，何者不正確? （Which of the following amoeba- diseases-matchings is FALSE?）",
+"options": [
+"Acanthamoeb spp.–granulomatous amebic encephalitis",
+"Entamoeba histolytica–amebic keratitis",
+"Entamoeba dispar–non-pathogenicity",
+"Naegleria fowleri–primary amebic meningoencephalitis"
+],
+"answer": 1,
+"explain": "角膜炎是**棘阿米巴**，不是痢疾阿米巴。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-47",
+"source": "考古（原蟲）",
+"num": 47,
+"stem": "下列何種是屬於自由生活阿米巴原蟲對人體具致病性? （Which of the following is free-living amoeba and is pathogenic to human beings?）",
+"options": [
+"Entamoeba histolytica",
+"Acanthamoeba spp.",
+"Entamoeba dispar",
+"Giardia intestinalis"
+],
+"answer": 1,
+"explain": "自由生活又會致病：**棘阿米巴**、福氏內格里、巴氏阿米巴。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-48",
+"source": "考古（原蟲）",
+"num": 48,
+"stem": "如何區別E. histolytica與E. dispar的成熟囊體? （How to differentiate the matured cyst between E. histolytica and E.dispar?）",
+"options": [
+"依賴染色質體：前者的兩端是圓鈍的，而後者的兩端是分裂的（According to the end of chromatoid body: the former one is round and blunt, the latter is splinter）",
+"依細胞核數：前者數目為4個，後者數目為3個（According to the number of nuclear: the former one has 4, the latter has 3）",
+"依核仁位置：前者的位於中央位置，而後者偏位（According to the location of karyosome: the former one is in the centre, the latter is off-centre）",
+"依致病性：前者有致病性，而後者無致病性（According to the pathogenicity: the former one is pathogenic, the latter is non-pathogenic）"
+],
+"answer": 3,
+"explain": "兩者**外形完全一樣**，只能靠致病性、PCR 或抗原區分。吞了紅血球的滋養體才支持痢疾阿米巴。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-49",
+"source": "考古（原蟲）",
+"num": 49,
+"stem": "某一托兒所近日發生幼兒集體腹瀉的現象，病童糞便有異味但不帶血或黏液，糞便直接鏡檢發現有大量行落葉般運動（falling-leaf motility）且帶有鞭毛的活動體，則下列何者為治療此感染性腹瀉最理想的藥物?（Which of the following drug is the best to treat kindergarten children with diarrhea in which stinky stool contains mucus with no blood and numerous strophozoites showing falling-leaf motility?）",
+"options": [
+"Paromomoycin",
+"Metronidazole",
+"Mefloquine",
+"Trimethoprim+Sulfamethoxazole"
+],
+"answer": 1,
+"explain": "落葉狀運動是**梨形鞭毛蟲**，用 metronidazole。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p338-51",
+"source": "考古（原蟲）",
+"num": 51,
+"stem": "下列敘述，何者錯誤? （Which of the following statement is false?）",
+"options": [
+"配戴隱形眼鏡者是罹患棘阿米巴性角膜炎（Acanthamoeba keratitis）的高危險群（People who wear the contact lens are the high-risk group susceptible to Acanthamoeba infection causing keratitis）",
+"早期棘阿米巴性角膜炎患者常需進行角膜移植恢復視力，近年來多已可用藥物治癒（In early time, patients with Acanthamoeba keratitis require keratoplasty to recover the eye vision; while recently, it can be treated well with drugs）",
+"自營生活的阿米巴（free-livingamoebae）所造成的腦部感染均與游泳有關（Cerebral infection by free-living amoeba is always acquired from swimming-related activities）",
+"棘阿米巴的患者通常免疫力較差（Patients with Acanthamoeba infection usually present with weaker immunity）"
+],
+"answer": 2,
+"explain": "棘阿米巴和巴氏阿米巴的腦炎可經**肺或皮膚**傳入，和游泳無關。",
+"tags": [
+"腸道與自由生活原蟲"
+]
+},
+{
+"id": "p391-14",
+"source": "108 醫技期末考古",
+"num": 14,
+"stem": "Which of the following statement regarding Cryptosporidium parvum is FALSE?",
+"options": [
+"Can cause auto-infection",
+"The oocyst contains 4 sporozoites",
+"Invade red blood cell",
+"The transmission is mainly through drinking water",
+"The infective form is thick-walled oocyst"
+],
+"answer": 2,
+"explain": "隱孢子蟲住在**腸道上皮**的表面，不在紅血球。",
+"tags": [
+"腸道與自由生活原蟲"
+],
+"zh": "關於隱孢子蟲，何者錯誤？",
+"ozh": [
+"會自體感染",
+"卵囊含 4 個孢子體",
+"侵犯紅血球",
+"主要經飲水傳播",
+"感染型是厚壁卵囊"
+]
+},
+{
+"id": "p391-15",
+"source": "108 醫技期末考古",
+"num": 15,
+"stem": "Which of the following statement about free living amoeba is CORRECT?",
+"options": [
+"Naegleria fowleri infection can cause severe keratitis",
+"Acanthamoeba spp. infection do not cause CNS damages",
+"Balamuthia mandrillaris can invade through lung or ulcer of the skin mucosa",
+"It is safe to use neti pot with tap water",
+"The infective form of free living amoeba is oocyst"
+],
+"answer": 2,
+"explain": "**巴氏阿米巴**可從肺或皮膚傷口進入。洗鼻要用煮過的水；感染型不是 oocyst。",
+"tags": [
+"腸道與自由生活原蟲"
+],
+"zh": "關於自由生活阿米巴，何者正確？",
+"ozh": [
+"福氏內格里造成嚴重角膜炎",
+"棘阿米巴不傷中樞神經",
+"巴氏阿米巴可從肺或皮膚潰瘍進入",
+"用自來水洗鼻很安全",
+"感染型是卵囊"
+]
+}
+]

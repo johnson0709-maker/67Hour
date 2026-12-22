@@ -1,0 +1,32 @@
+> **依據：** 依 114 學年大一生化期中、期末考題的範圍整理，不是共筆。上課有另外強調的，以老師的投影片為準。
+
+## 一頁重點
+
+【必背】糖解不可逆：==hexokinase（1）、PFK-1（3）、pyruvate kinase（10）==。淨得 ==2 ATP、2 NADH==。
+
+【必背】糖質新生繞路：==pyruvate carboxylase（biotin）、PEPCK（GTP）、FBPase-1、glucose 6-phosphatase==。
+
+【必背】糖質新生一個葡萄糖用掉 ==4 ATP、2 GTP、2 NADH==。
+
+【必背】PPP 氧化期：==2 NADPH＋核糖＋CO₂==，速率決定酵素 ==G6PD==。
+
+【必背】肝醣分解 → ==glucose 1-phosphate==；合成用 ==UDP-glucose==。
+
+【必懂】肌肉沒有 ==glucose 6-phosphatase==，所以肌肉肝醣不能補血糖。
+
+【必懂】F2,6BP：胰島素 → 上升 → ==開糖解==；升糖素 → 下降 → ==開糖質新生==。同一個分子同時控制兩邊，才不會空轉。
+
+【易錯陷阱】Glucokinase（肝）==Km 高、不受 G6P 抑制==；hexokinase ==Km 低、受 G6P 抑制==。
+
+【臨床連結】G6PD 缺乏 → NADPH 不足 → glutathione 無法還原 → ==蠶豆、磺胺類、primaquine 後溶血==，看得到 ==Heinz body==。
+
+## 開關一張表
+
+| 酵素 | 活化 | 抑制 |
+|---|---|---|
+| PFK-1 | AMP、F2,6BP | ATP、citrate |
+| Pyruvate kinase | F1,6BP | ATP、alanine、升糖素 |
+| Pyruvate carboxylase | Acetyl-CoA | ADP |
+| FBPase-1 | Citrate | AMP、F2,6BP |
+| Glycogen phosphorylase | AMP、升糖素、腎上腺素 | ATP、G6P、胰島素 |
+| Glycogen synthase | G6P、胰島素 | 升糖素、腎上腺素 |

@@ -1,0 +1,156 @@
+[
+{
+"id": "em1-1",
+"source": "114 級期中考古",
+"num": 1,
+"stem": "In the definition of epidemiology, the terms “distribution” and “determinants” together refer to:",
+"options": [
+"Knowledge, attitudes, and practices related to health",
+"Frequency, patterns, and causes of health events",
+"The natural history of disease and its prevention",
+"Dissemination of information to those who need to know",
+"Public health services"
+],
+"answer": 1,
+"explain": "Distribution 是**誰、何時、何地、多少**（頻率與型態），determinants 是**原因**。",
+"tags": [
+"流行病學概論與預防"
+],
+"zh": "流行病學定義中的「distribution」和「determinants」合起來指什麼？",
+"ozh": [
+"健康的知識、態度與行為",
+"健康事件的頻率、型態與原因",
+"疾病自然史與預防",
+"把資訊傳給需要的人",
+"公共衛生服務"
+]
+},
+{
+"id": "em1-2",
+"source": "114 級期中考古",
+"num": 2,
+"stem": "Which of the following statements regarding the three levels and five stages of preventive medicine in the COVID-19 pandemic is CORRECT?",
+"options": [
+"Wearing masks in the general population belongs to the first level of primary prevention, health promotion.",
+"Vaccination in the general population belongs to the first level of primary prevention, health promotion.",
+"Screening high-risk communities using throat swabs among asymptomatic individuals belongs to secondary prevention.",
+"Prescribing Remdesivir(an antiviral medication used to treat COVID-19) for patients who have been diagnosed with COVID-19 belongs to secondary prevention.",
+"Screening and treatment for people who have obvious COVID-19 symptoms belong to secondary prevention."
+],
+"answer": 2,
+"explain": "無症狀時去篩檢，是**次級預防**（早期診斷）。戴口罩、打疫苗是初級預防的特殊保護；確診後用藥是臨床治療。",
+"tags": [
+"流行病學概論與預防"
+],
+"zh": "新冠疫情中，關於三段五級預防，何者正確？",
+"ozh": [
+"一般民眾戴口罩屬於健康促進",
+"一般民眾打疫苗屬於健康促進",
+"在高風險社區用咽拭子篩檢無症狀的人，屬於次級預防",
+"給確診者用 remdesivir 屬於次級預防",
+"對有明顯症狀的人篩檢與治療屬於次級預防"
+]
+},
+{
+"id": "em1-3",
+"source": "114 級期中考古",
+"num": 3,
+"stem": "Which of the following is the primary difference between a clinical approach and an epidemiologic approach?",
+"options": [
+"Clinical research quantifies the magnitude of the biological basis of disease, which has little relevance to the epidemiologic approach to disease prevention and control.",
+"The epidemiologic approach examines disease occurrence among populations, whereas the clinical approach examines disease occurrence among individuals.",
+"The epidemiologic approach describes specific signs and symptoms and prescribes individual treatment, whereas clinical observations assess the casuality between symptoms and disease.",
+"A randomized controlled trial belongs to clinical medicine but not to the epidemiologic approach, as the intervention is conducted."
+],
+"answer": 1,
+"explain": "流病看**一群人**，臨床看**一個人**。",
+"tags": [
+"流行病學概論與預防"
+],
+"zh": "臨床與流行病學取向最主要的差別是什麼？",
+"ozh": [
+"臨床研究量化疾病的生物基礎，和流病無關",
+"流病看族群的疾病發生，臨床看個人",
+"流病描述症狀並開立個人治療",
+"隨機對照試驗屬於臨床，不屬於流病"
+]
+},
+{
+"id": "em1-4",
+"source": "114 級期中考古",
+"num": 4,
+"stem": "Which of the following statements is CORRECT regarding basic and epidemiologic research?",
+"options": [
+"Multiple factors need to be considered in an epidemiologic study.",
+"Both basic and epidemiologic research require random assignment.",
+"While epidemiologic studies primarily focus on human populations, animals can be used as alternatives in epidemiologic research.",
+"Both basic and epidemiologic research provide strong evidence for causal relationships.",
+"People can intentionally exposed to toxic substances in epidemiologic research, as in basic animal research."
+],
+"answer": 0,
+"explain": "流病在真實世界做，**很多因素同時影響**，所以要控制干擾。基礎研究才能動物實驗、隨機操控。",
+"tags": [
+"流行病學概論與預防"
+],
+"zh": "關於基礎研究與流病研究，何者正確？",
+"ozh": [
+"流病研究要考慮很多因素",
+"兩者都要隨機分派",
+"流病研究可以用動物代替人",
+"兩者都能提供強的因果證據",
+"流病研究可以故意讓人暴露毒物"
+]
+},
+{
+"id": "em1-5",
+"source": "114 級期中考古",
+"num": 5,
+"stem": "Which of the following studies does NOT fall within the scope of descriptive epidemiology?",
+"options": [
+"Investigation of dengue infection in southern Taiwan",
+"Analysis of seasonal variation of enterovirus infections in children",
+"Assessment of the geographical distribution of COVID-19 cases",
+"Comparison of cancer incidence across countries",
+"Examination of the association between air pollution and COVID-19 in low-income areas"
+],
+"answer": 4,
+"explain": "描述性只問人、時、地。一旦問「**A 和 B 有沒有關聯**」，就是分析性流病。",
+"tags": [
+"流行病學概論與預防"
+],
+"zh": "哪一個不屬於描述性流行病學？",
+"ozh": [
+"調查南台灣的登革熱",
+"分析兒童腸病毒的季節變化",
+"評估新冠病例的地理分布",
+"比較各國癌症發生率",
+"檢驗低收入地區空污與新冠的關聯"
+]
+},
+{
+"id": "em1-8",
+"source": "114 級期中考古",
+"num": 8,
+"stem": "Black foot disease is a peripheral vascular disorder that primarily affects the feet. It occurred during 1950- 1960 in the southeastern coastal area of Taiwan and was limited to certain specific communities. What type of disease best describes Blackfoot disease?",
+"options": [
+"Pandemic disease",
+"Endemic disease",
+"Vector-borne disease",
+"Infectious disease",
+"Blood-borne infectious disease"
+],
+"answer": 1,
+"explain": "長期固定在**某地區**發生，是地方性疾病（endemic）。烏腳病和井水的砷有關。",
+"tags": [
+"流行病學概論與預防"
+],
+"zh": "烏腳病發生在台灣西南沿海的特定社區。最適合描述它的是哪一種？",
+"ozh": [
+"大流行",
+"地方性疾病",
+"病媒傳播疾病",
+"傳染病",
+"血液傳播疾病"
+]
+}
+]
