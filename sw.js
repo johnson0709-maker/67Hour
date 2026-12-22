@@ -1,9 +1,9 @@
 /* 有網路時抓最新版並存一份，沒網路時用存好的 */
-const C="67h-5",CORE=["./","index.html","assets/style.css","assets/app.js","assets/vendor/marked.min.js","assets/vendor/purify.min.js","assets/vendor/fsrs.js","assets/vendor/minisearch.js","assets/vendor/d3.min.js","assets/vendor/markmap-view.js","data/index.json","data/roots.json","manifest.webmanifest","assets/icon-192.png"];
+const C="67h-6",CORE=["./","index.html","assets/style.css","assets/app.js","assets/cloud.js","assets/flow.js","data/quotes.json","data/cloud.json","assets/vendor/marked.min.js","assets/vendor/purify.min.js","assets/vendor/fsrs.js","assets/vendor/minisearch.js","assets/vendor/d3.min.js","assets/vendor/markmap-view.js","data/index.json","data/roots.json","manifest.webmanifest","assets/icon-192.png"];
 const fresh=l=>l.map(u=>new Request(u,{cache:"reload"}));
 addEventListener("install",e=>e.waitUntil(caches.open(C).then(async c=>{
   await c.addAll(fresh(CORE));const ix=await (await fetch("data/index.json",{cache:"reload"})).json();
-  for(const s of ix.subjects)for(const h of s.chapters)if(h.ready&&!h.nat){const d="data/"+s.id+"/";await c.addAll(fresh([...(h.notes===false?[]:[d+h.id+".notes.txt"]),d+h.id+".questions.json",...(h.figures||[]).map(f=>d+f+".figure.json"),...(h.figures||[]).map(f=>d+f+".svg")]))}
+  for(const s of ix.subjects)for(const h of s.chapters)if(h.ready&&!h.nat){const d="data/"+s.id+"/";await c.addAll(fresh([...(h.notes===false?[]:[d+h.id+".notes.txt"]),d+h.id+".questions.json",...(h.flow?[d+h.id+".flow.json"]:[]),...(h.figures||[]).map(f=>d+f+".figure.json"),...(h.figures||[]).map(f=>d+f+".svg")]))}
 }).then(()=>skipWaiting())));
 addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith("67h-")&&x!==C).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 addEventListener("fetch",e=>{

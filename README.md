@@ -83,3 +83,28 @@
 單元名稱暫依 [Study Hub](https://github.com/yienlyu/study-hub) 列出的單元，每學期依課表更正。其餘程式為自行撰寫。
 
 更新檔案後，把 `sw.js` 的 `C` 改成新編號，離線版才會整批更新。`python3 tools/check.py` 檢查資料格式。
+
+## 期中、期末
+
+章節加 `"exam": "期中"` 或 `"期末"`，科目加 `"now": "期末"` 設定預設顯示哪一段；章節的 `points` 是配分。國考題章節用 `tags`／`not` 依主題分到期中或期末。
+
+## 微免期末的題目與重點
+
+- 題目：系學會考古 W9–W15 與 108 期末，共 291 題去重後逐題校對，詳解重新撰寫。`rep` 記錄重複考過的地方；`any` 是有爭議、兩個答案都算對的題目；`note` 是校對備註。108 期末第 13–18 題屬期中範圍，考古 W12-1 第 2 題沒有正確選項，沒有收錄。
+- 重點：依系學會共筆改寫。每一章開頭寫了依據哪一份。
+
+## 圖解
+
+`data/<科目>/<章節>.flow.json`：`nodes` 放格子（`x`、`y` 是第幾欄第幾列，`k` 是 a 起點、b 傷害、d 藥物、g 好結果、n 一般），`edges` 放箭頭。章節加 `"flow": true` 就會出現「圖解」分頁。
+
+## 雲端同步（選用）
+
+不設定也能用，紀錄留在瀏覽器。要讓手機和電腦同步：
+
+1. 到 [supabase.com](https://supabase.com) 用自己的帳號開一個免費專案，地區選離台灣近的。
+2. 左邊 **SQL Editor** → 貼上 `backend/setup.sql` 全部內容 → Run。
+3. **Authentication → Sign In / Providers → Email**：關掉「Confirm email」。內建寄信每小時只能寄 2 封，開著會讓同學註冊失敗。
+4. **Project Settings → API Keys**：複製 Project URL 和 **publishable key**（`sb_publishable_` 開頭）。這把鑰匙本來就是給網頁公開用的。**secret key 絕對不要貼到網站或 GitHub。**
+5. 在 GitHub 打開 `data/cloud.json` 編輯，填成 `{"url":"https://xxxx.supabase.co","key":"sb_publishable_…"}`。
+
+每個人只能讀寫自己的那一列（資料表已開 Row Level Security）。免費專案一週沒人用會暫停，到後台按 Restore 就會恢復。
