@@ -1,0 +1,474 @@
+[
+{
+"id": "m4a-1",
+"source": "考古 W4 上",
+"num": 1,
+"stem": "Which of the following statements about negative selection during lymphocyte development is most accurate?",
+"options": [
+"The mechanism of negative selection is the death of cells whose antigen receptors are not stimulated by self-antigens.",
+"The mechanism of negative selection is apoptosis actively induced by antigen-receptor recognition of self-antigens.",
+"Negative selection ensures a self-MHC-restricted repertoire of T lymphocytes.",
+"Negative selection occurs only in T cell maturation and not in B cell maturation.",
+"The major mechanism of negative selection is inhibition of antigen receptor expression."
+],
+"answer": 1,
+"explain": "負向選擇：受體太強地認到自己 → 主動引發 apoptosis（細胞凋亡）。A 說的是「被忽略而死」；C 說的是正向選擇。",
+"zh": "關於負向選擇，何者最正確？",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "m4a-2",
+"source": "考古 W4 上",
+"num": 2,
+"stem": "γδ T cells may be important for recognition of common antigens at epithelial boundaries between the host and the external environment. The γδ T cells differ from the αβ T cells in which one of the following ways?",
+"options": [
+"γδ T cells recognize only nonprotein antigens.",
+"γδ T cells are not MHC-restricted and do not recognize MHC-associated antigens.",
+"The γδ TCR complex contains CD3γ or CD6δ but not CD3ε.",
+"Most mature γδ T cells express either CD4 or CD8 but not both.",
+"γδ T cells lack key biologic activities, including the ability to lyse target cells."
+],
+"answer": 1,
+"explain": "γδ T 細胞不受 MHC 限制，直接認脂質抗原、MIC A/B 等。多數是 CD4−CD8−，仍然會殺細胞。",
+"zh": "γδ T 細胞和 αβ T 細胞的差別？",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "m4a-3",
+"source": "考古 W4 上",
+"num": 3,
+"stem": "Which of the following descriptions of class I molecules is NOT true?",
+"options": [
+"The principal function of class I MHC molecules is to display peptides derived from cytosolic proteins on the cell surface.",
+"Class I MHC molecules bind to CD8 molecules on T cells.",
+"Human class I MHC molecules include HLA-A, HLA-B, and HLA-C.",
+"Class I MHC molecules are normally expressed only on dendritic cells and other professional antigen presenting cells.",
+"A cell expressed class I MHC molecules encoded by genes inherited from both parents."
+],
+"answer": 3,
+"explain": "MHC I 在**所有有核細胞**。只在專業 APC 上的是 MHC II。",
+"zh": "關於 MHC class I，何者錯誤？",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "m4a-4",
+"source": "考古 W4 上",
+"num": 4,
+"stem": "In the class I MHC pathway of antigen presentation, peptides generated in the cytosol are translocated into the endoplasmic reticulum in which of the following ways?",
+"options": [
+"By ATP-dependent transport via the transporter associated with antigen-processing (TAP) pump.",
+"By passive diffusion",
+"By receptor-mediated endocytosis",
+"Through membrane pores",
+"Via the proteasome"
+],
+"answer": 0,
+"explain": "胞質胜肽由 TAP 耗 ATP 打進 ER，在那裡裝上 MHC I。",
+"zh": "胞質中的胜肽如何進入內質網？",
+"rep": [
+"今年期中記題（114 級） 第 57 題"
+],
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "m4a-5",
+"source": "考古 W4 上",
+"num": 5,
+"stem": "What is thymic selection?",
+"options": [
+"Destroys T cells that don’t recognize self-molecules of MHC",
+"Destroys MHC molecules",
+"Destroys CD4+ cells that attack self",
+"Activates T cells"
+],
+"answer": 0,
+"explain": "胸腺先做正向選擇：認不得自己 MHC 的先淘汰。",
+"note": "C 也有爭議：負向選擇確實會清掉攻擊自己的 CD4 細胞。原答案為 A。",
+"zh": "胸腺選擇做什麼？",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "m4a-6",
+"source": "考古 W4 上",
+"num": 6,
+"stem": "Which of the following statement is incorrect about MHC class I?",
+"options": [
+"Highly polymorphic than MHC class II genes",
+"MHC class I genes are co-dominantly expressed",
+"MHC class I present 8-10 amino acid peptide to CD8+ cells",
+"In patients with MHC class I deficiency will have trouble to fight bacteria."
+],
+"answer": 3,
+"explain": "MHC I 缺乏主要影響**病毒**與胞內感染，不是一般細菌。",
+"zh": "關於 MHC class I，何者錯誤？",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "m4a-7",
+"source": "考古 W4 上",
+"num": 7,
+"stem": "Which of the following statement is incorrect about T cell receptor?",
+"options": [
+"Usually complex with CD3 molecule for signal transduction",
+"Rearrangement of TCR gene occurs in thymus",
+"Due to the lack of somatic hypermutation, the diversity of TCR is much less than BCR",
+"CDR3 regions of TCR is highly variable than CDR1 and CDR2"
+],
+"answer": 2,
+"explain": "TCR 沒有超突變，但理論多樣性反而比 BCR **大**，因為 J 片段多、接合處變化多。",
+"zh": "關於 TCR，何者錯誤？",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "m4a-8",
+"source": "考古 W4 上",
+"num": 8,
+"stem": "The co-receptor for helper T and cytotoxic T cells are and.",
+"options": [
+"CD3, CD8",
+"CD8, CD3",
+"CD4, CD8",
+"CD4, CD3"
+],
+"answer": 2,
+"explain": "Th 用 CD4（配 MHC II），Tc 用 CD8（配 MHC I）。口訣：4×2 = 8×1。",
+"zh": "輔助 T 與毒殺 T 的共同受體分別是？",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "m4a-9",
+"source": "考古 W4 上",
+"num": 9,
+"stem": "濾過性病毒利用細胞表面的分子當作進入接受體來選擇可感染的細胞。HIV 用 CD4 當作主要接受 體，CXCR4 和 CCR5 當作共同接受體。所以 HIV 主要感染下列那一種細胞？",
+"options": [
+"細胞毒殺性 T 細胞",
+"輔助性 T 細胞",
+"活化的 B 細胞",
+"自然殺手（NK）細胞"
+],
+"answer": 1,
+"explain": "HIV 用 CD4 當主要受體，所以感染輔助性 T 細胞。",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "m4a-10",
+"source": "考古 W4 上",
+"num": 10,
+"stem": "下列有關胸腺教育的敘述，何者與自我耐受性（Self-tolerance）的形成最不相關？",
+"options": [
+"正向選擇（Positive Selection）",
+"負向選擇（Negative Selection）",
+"調節性 T 細胞（Regulatory T Cell）之發育",
+"胸腺 APCs 表現自體抗原（Self-antigen）"
+],
+"answer": 0,
+"explain": "正向選擇決定 MHC 限制性；自我耐受靠負向選擇、Treg 與胸腺呈現自體抗原。",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "m4a-12",
+"source": "考古 W4 上",
+"num": 12,
+"stem": "在樹突細胞（Dendritic Cell）吞入抗原後，可藉由何分子呈現給 T cell？",
+"options": [
+"與 MHC class I",
+"與 MHC class II",
+"以上皆是",
+"以上皆非"
+],
+"answer": 2,
+"explain": "樹突細胞可用 MHC II 呈現外來抗原，也能用 cross-presentation（交叉呈現）放上 MHC I。",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "m4a-13",
+"source": "考古 W4 上",
+"num": 13,
+"stem": "內生性胜肽與 MHC class I 分子在細胞內何處結合後，送出表現在細胞表面？",
+"options": [
+"內質網（Endogenous reticulum）",
+"粒線體（Mitochondria）",
+"高基氏體（Golgi body）",
+"內噬體（Endosome）"
+],
+"answer": 0,
+"explain": "MHC I 在內質網裝胜肽；MHC II 在內體裝。",
+"note": "選項把 endoplasmic 誤植成 endogenous。",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "m4a-14",
+"source": "考古 W4 上",
+"num": 14,
+"stem": "T 細胞受器 TCR 中的 δ 基因是坐落於哪一個基因片段中？",
+"options": [
+"TCRα 的 V 及 J 片段中",
+"TCRβ 的 D 及 J 片段中",
+"TCRα 的 J 及 C 片段中",
+"TCRγ 的 V 及 J 片段中 The Development of T Cell & Antigen Recognition 微免考古小隊：郭柏辰、陳竑宇、鄭凱元、林錦基、姚信安 學藝：陳澤宇 授課老師：陳玫潔"
+],
+"answer": 0,
+"explain": "δ 基因夾在 α 的 V 與 J 之間，所以 α 一重組，δ 就被切掉，走 αβ 路線就回不去 γδ。",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "m4b-27",
+"source": "考古 W4 下",
+"num": 27,
+"stem": "Class II MHC genes code for.",
+"options": [
+"certain secreted complement components",
+"self receptors recognized by natural killer cells",
+"all HLA antigen",
+"receptors located primarily on macrophages, dendritic cells and B cells",
+"All of the choices are correct"
+],
+"answer": 3,
+"explain": "MHC II 主要在樹突細胞、巨噬細胞、B 細胞。補體成分由 MHC class **III** 區編碼。",
+"zh": "MHC class II 基因編碼什麼？",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "mid-y-51",
+"source": "今年期中記題（114 級）",
+"num": 51,
+"stem": "經過造血作用（hematopoiesis）產生的免疫細胞最不可能經過動物的哪裡？",
+"options": [
+"fetal heart",
+"fetal liver",
+"egg yolk",
+"bone marrow"
+],
+"answer": 0,
+"explain": "造血的場所依序是卵黃囊 → 胎兒肝臟 → 骨髓。心臟不造血。",
+"rep": [
+"113 級期中記題 第 42 題"
+],
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "mid-y-54",
+"source": "今年期中記題（114 級）",
+"num": 54,
+"stem": "有關B cell、Dendritic cell、Macrophage 的敘述，何者正確？",
+"options": [
+"三者皆表現MHC class II、B7，所以被稱為抗原呈現細胞",
+"三者皆表現MHC class II，但不表現MHC class I",
+"三者皆活化T cell，但以B cell 最容易活化 naïve T cell",
+"三者平常接維持不成熟狀態在周邊巡邏，遇到抗原後會分化進入成熟狀態，遷移至附近淋巴組織"
+],
+"answer": 0,
+"explain": "三種專業 APC 都表現 MHC II 與 B7。有核細胞都有 MHC I；最會活化 naïve T 的是**樹突細胞**；「巡邏後成熟、遷移」也是樹突細胞。",
+"rep": [
+"113 級期中記題 第 45 題"
+],
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "mid-y-55",
+"source": "今年期中記題（114 級）",
+"num": 55,
+"stem": "關於T 細胞的TCR 抗原結合位置，何者具最大變異度？",
+"options": [
+"CDR1",
+"CDR2",
+"CDR3",
+"CDR4"
+],
+"answer": 2,
+"explain": "CDR3 由 V(D)J 接合處編碼。CDR1、CDR2 主要碰 MHC。",
+"rep": [
+"113 級期中記題 第 46 題"
+],
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "mid-y-58",
+"source": "今年期中記題（114 級）",
+"num": 58,
+"stem": "下列何者是 T 細胞發育過程\"positive selection\"的最適當敘述？",
+"options": [
+"胸腺上皮細胞表現 AIRE，此蛋白可以促進組織特異性抗原（tissue-specific）的表現，以利 T 細胞進行篩選。",
+"當線細胞辨識到胸腺上皮細胞表表面的 MHC-peptide，此可以引發中等以上訊號，使其得以存活。",
+"當胸線細胞無法辨識到胸腺上皮細胞表面的 MHC-peptide，則可以被選擇出來繼續發育。",
+"當胸線細胞辨識到自己的 MHC 分子時，胸線細胞就會進行細胞凋亡（apotosis）"
+],
+"answer": 1,
+"explain": "正向選擇：對自己 MHC 有適度親和力才能活下來。AIRE 屬於**負向**選擇；認不得 MHC 的會死於忽略。",
+"rep": [
+"113 級期中記題 第 49 題"
+],
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "mid-y-59",
+"source": "今年期中記題（114 級）",
+"num": 59,
+"stem": "下列何者為涵蓋先天性免疫與後天性免疫之抗原呈現細胞？",
+"options": [
+"NK cell",
+"basophils",
+"neutralphil",
+"dendritic cell"
+],
+"answer": 3,
+"explain": "樹突細胞在周邊抓抗原，再到淋巴結教 T 細胞，連接先天與後天免疫。",
+"rep": [
+"113 級期中記題 第 50 題",
+"113 級期中記題 第 39 題"
+],
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "mid-y-60",
+"source": "今年期中記題（114 級）",
+"num": 60,
+"stem": "T細胞受體（TCR）的多樣性是因為：（1）V region 有多個基因片段 （2）V(D)J 重組（3）RAG1、RAG2的基因表現（4）AIRE基因表現（5）Terminal deoxynucleotidyl transferase（TdT）的基因表現（6）Class switch recombination（7）N addition",
+"options": [
+"12357",
+"12367",
+"12345",
+"12356"
+],
+"answer": 0,
+"explain": "AIRE 是負向選擇用的，class switch 只有 B 細胞有，所以刪掉 (4)、(6)。",
+"rep": [
+"113 級期中記題 第 51 題"
+],
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "mid-y-63",
+"source": "今年期中記題（114 級）",
+"num": 63,
+"stem": "下列關於 MHC class I 的敘述何者錯誤？",
+"options": [
+"MHC 1主要呈獻內源性抗原，並激活CD8 T細胞",
+"MHC1較MHC2可結合較長胜肽（13～17胺基酸）",
+"MHC1的輕鏈為beta2-microglobulin",
+"MHC1的主要胜肽連接處在alpha1、alpha2交界"
+],
+"answer": 1,
+"explain": "寫反了：MHC I 裝 8–10 個胺基酸（兩端封閉），MHC II 裝 13–17 個以上（兩端開放）。",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "mid-y-66",
+"source": "今年期中記題（114 級）",
+"num": 66,
+"stem": "以下關於MHCII的敘述何者錯誤?",
+"options": [
+"CD4⁺ T cell 辨識 MHC II 呈現的抗原",
+"MHC II 能呈現的胺基酸較長，約 13–17 個",
+"MHC II 主要在嗜中性球上",
+"MHC II 會在胸腺上皮細胞表現"
+],
+"answer": 2,
+"explain": "MHC II 在樹突細胞、巨噬細胞、B 細胞與胸腺上皮。嗜中性球平常沒有。",
+"rep": [
+"113 級期中記題 第 57 題"
+],
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "mid-y-69",
+"source": "今年期中記題（114 級）",
+"num": 69,
+"stem": "關於 TCR 複合體的訊號傳遞，下列敘述何者錯誤？",
+"options": [
+"TCR 的 α、β 鏈在 cytoplasmic domain 很短，無法有效傳訊",
+"TCR 會與 CD3 形成複合體",
+"TCR–CD3 複合體可活化 ITAM，傳遞訊號",
+"TCR–CD3 複合體可活化 ITIM，傳遞訊號"
+],
+"answer": 3,
+"explain": "TCR 的尾巴太短，靠 **CD3** 的 **ITAM** 傳活化訊號。ITIM 是抑制用的。",
+"note": "記題寫成「cdr3 complex」，依文意改回 CD3。",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "mid-113-40",
+"source": "113 級期中記題",
+"num": 40,
+"stem": "有關於positive selection哪個選項是正確的",
+"options": [
+"（選項沒有記到）",
+"能辨識自我 MHC 的，TCR 訊號達中等以上，會被保留",
+"不能辨識自我 MHC 的會被保留",
+"可以被自我辨識的會 apoptosis"
+],
+"answer": 1,
+"explain": "訊號「剛剛好」才能活。",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+},
+{
+"id": "mid-113-54",
+"source": "113 級期中記題",
+"num": 54,
+"stem": "有關於MHC1的敘述何者正確",
+"options": [
+"和Tc的胞殺反應有關",
+"MHC1的peptides比MHC2長",
+"β microglobulin是組成輕鏈的一部份",
+"蛋白質夾在α 1和α 2中間"
+],
+"answer": [
+0,
+3
+],
+"explain": "MHC I 呈現給 CD8 Tc；胜肽槽由 α1、α2 圍成。胜肽比 MHC II **短**；β2-microglobulin 就是整條輕鏈。",
+"any": 1,
+"note": "113 級整理的答案是 A，並註明 D 若寫「胜肽」也對。",
+"tags": [
+"MHC 與 T 細胞發育"
+]
+}
+]

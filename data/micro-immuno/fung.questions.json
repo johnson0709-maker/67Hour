@@ -1,0 +1,1022 @@
+[
+{
+"id": "m8-1",
+"source": "考古 W8",
+"num": 1,
+"stem": "A “filamentous fungus” means?",
+"options": [
+"Single celled fungus",
+"Fungus produces hyphae with septate",
+"Related to fungus produce only hyphae",
+"Equivalent to yeast",
+"Fungus produces only sexual spores"
+],
+"answer": 2,
+"explain": "Filamentous fungus = 會長菌絲（hyphae）的真菌，也就是 mold（黴菌）。單細胞的是 yeast。",
+"zh": "「絲狀真菌」是指？",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-2",
+"source": "考古 W8",
+"num": 2,
+"stem": "Which of the following fungal pathogen is a dimorphic fungus?",
+"options": [
+"Sporothrix schenkii",
+"Epidermophyton flocossum",
+"Trichophyton rubrum",
+"Microsporum canis"
+],
+"answer": 0,
+"explain": "*Sporothrix schenckii*：25°C 菌絲、37°C 雪茄形酵母。其他三個都是皮癬菌。",
+"zh": "何者是雙型性真菌？",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-4",
+"source": "考古 W8",
+"num": 4,
+"stem": "Which of the following antifungal drugs inhibited biosynthesis of 14-α-lanosterol demethylase in fungi?",
+"options": [
+"Imidazoles (Ketoconzole)",
+"Echinocandins (Caspofungin)",
+"Flucytosine (5-FC)",
+"Terbinafine (Lamisil)",
+"Polyene (Amphotericin B)"
+],
+"answer": 0,
+"explain": "Azoles（imidazole、triazole）抑制 14α-demethylase。Terbinafine 擋更前面的 squalene epoxidase。",
+"zh": "哪個抗真菌藥抑制 14-α-demethylase？",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-5",
+"source": "考古 W8",
+"num": 5,
+"stem": "What are the main components in the cell wall in fungi?",
+"options": [
+"Peptidoglycan and chitin",
+"Chitin and 1-3 α-glycan",
+"Chitin and 1-6 β-glycan",
+"Chitin and 1-4 β-glycan",
+"Chitin and 1-3 β-glycan"
+],
+"answer": 4,
+"explain": "Chitin ＋ β-1,3-glucan。Echinocandin 就是擋 β-1,3-glucan。",
+"zh": "真菌細胞壁的主要成分？",
+"rep": [
+"考古 W8 第 39 題"
+],
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-7",
+"source": "考古 W8",
+"num": 7,
+"stem": "Anamorph means a fungus is in a state of:",
+"options": [
+"Mycelium",
+"Yeast-like reproduction",
+"Sexual cycle",
+"Asexual cycle"
+],
+"answer": 3,
+"explain": "Anamorph = 無性世代；teleomorph = 有性世代。",
+"zh": "Anamorph 是指真菌處於？",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-11",
+"source": "考古 W8",
+"num": 11,
+"stem": "What are the basic cell types in fungi?",
+"options": [
+"Coenocytic hyphae and septate hyphae",
+"Budding yeast and nuclear fission yeast",
+"Yeast and hyphae",
+"Pseudohyphae and coenocytic hyphae",
+"Sexual cycle and asexual cycle"
+],
+"answer": 2,
+"explain": "真菌兩種基本型態：yeast 與 hyphae。",
+"zh": "真菌的基本細胞型態？",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-12",
+"source": "考古 W8",
+"num": 12,
+"stem": "The asexual Zygomycotina are usually in a form of:",
+"options": [
+"Blastospore",
+"Conidia or phialospore",
+"Sporangiospore",
+"Arthrospore"
+],
+"answer": 2,
+"explain": "接合菌（毛黴、根黴）無性：sporangiospore（孢子囊孢子）；有性：zygospore。",
+"zh": "接合菌的無性孢子通常是？",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-13",
+"source": "考古 W8",
+"num": 13,
+"stem": "The emerging pathogen infects AIDS in Southeast Asian and China is:",
+"options": [
+"Blastomyces dermatitidis",
+"Histoplasma capsulatum",
+"Coccidiodes immitis",
+"Paracoccidiodes brasiliensis",
+"Penicillium marneffei"
+],
+"answer": 4,
+"explain": "*Talaromyces*（舊名 *Penicillium*）*marneffei*：東南亞與中國南部的 AIDS 病人。",
+"zh": "在東南亞與中國感染 AIDS 病人的新興真菌是？",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-14",
+"source": "考古 W8",
+"num": 14,
+"stem": "The only pathogenic yeast in Basidiomycetes is:",
+"options": [
+"Penicillium marneffei",
+"Cryptococcus neoformans",
+"Rhizopus stolonifer",
+"Aspergillus fumigatus",
+"Ganoderma tsuage"
+],
+"answer": 1,
+"explain": "*Cryptococcus neoformans* 是擔子菌的致病酵母。",
+"note": "依今年講義，擔子菌還有 *Malassezia*、*Trichosporon*。選項中只有 B 是。",
+"zh": "擔子菌中的致病酵母是？",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-15",
+"source": "考古 W8",
+"num": 15,
+"stem": "Which of the following is a false description of fungi?",
+"options": [
+"Cell walls are primarily composed of chitin and glucan.",
+"They are either single-celled or multi-celled.",
+"Prokaryotic.",
+"Does not use chlorophyll."
+],
+"answer": 2,
+"explain": "真菌是**真核**生物，沒有葉綠素。",
+"zh": "關於真菌，何者錯誤？",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-16",
+"source": "考古 W8",
+"num": 16,
+"stem": "What is a commonly used method in histopathological sections for identifying fungal cells?",
+"options": [
+"Gram stain",
+"PAS stain",
+"孔雀綠 stain（Malachite Green）",
+"Methylene blue stain"
+],
+"answer": 1,
+"explain": "PAS 把細胞壁多醣染成紫紅色。Malachite green 染細菌孢子。",
+"zh": "組織切片中常用來找真菌的染色是？",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-19",
+"source": "考古 W8",
+"num": 19,
+"stem": "下列孢子屬於體細胞型（Thallic type）：",
+"options": [
+"Phialospore",
+"Chlamydospore",
+"Sporangiospore",
+"Blastospore",
+"Conidia"
+],
+"answer": 1,
+"explain": "Thallic（菌體型）：由菌絲本身變成孢子，有 arthrospore、**chlamydospore**。其他是長出來的。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-21",
+"source": "考古 W8",
+"num": 21,
+"stem": "Chlamydospore 屬於：",
+"options": [
+"源於菌絲本身，細胞壁增厚",
+"源於菌絲本身，細胞壁不增厚",
+"源於孢子發生器，細胞壁增厚",
+"源於菌絲表面，細胞壁增厚"
+],
+"answer": 0,
+"explain": "厚膜孢子是菌絲的一段細胞壁變厚，用來熬過惡劣環境。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-22",
+"source": "考古 W8",
+"num": 22,
+"stem": "真菌分類中 Amastigomycota 所指的是：",
+"options": [
+"一般所稱為 Slime molds 之真菌",
+"具有鞭毛之真菌",
+"即酵母菌",
+"所謂 True fungi"
+],
+"answer": 3,
+"explain": "Amastigomycota（無鞭毛菌門）就是一般說的 true fungi。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-23",
+"source": "考古 W8",
+"num": 23,
+"stem": "Dimorphism 之真菌常為：",
+"options": [
+"全身或皮下感染之真菌之特性",
+"由於培養基成份改變而形成不同之形態者",
+"為皮膚感染之真菌",
+"因為有大、小胞子同時出現而稱之"
+],
+"answer": [
+0,
+1
+],
+"explain": "雙型性：環境中是菌絲，體內是酵母，隨溫度或養分改變。多數全身性與皮下感染真菌都是雙型性。",
+"any": 1,
+"note": "原答案為 B。A 和今年講義「大部分 true pathogen 都是雙型性」相符，也算對。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-24",
+"source": "考古 W8",
+"num": 24,
+"stem": "Coenocytic 之真菌，如果有「有性世代」稱之為：",
+"options": [
+"Zygomycotina",
+"Basidiomycotina",
+"Ascomycotina",
+"Deuteromycotina"
+],
+"answer": 0,
+"explain": "無分隔菌絲（coenocytic）＋有性世代 = 接合菌。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-25",
+"source": "考古 W8",
+"num": 25,
+"stem": "Candida albicans 產生 Germ-tube 之培養基為：",
+"options": [
+"Sabouraud’s agar",
+"Serum agar",
+"Tween-80 之培養基",
+"馬鈴薯之培養基"
+],
+"answer": 1,
+"explain": "放在**血清** 37°C 約 2–3 小時就長出 germ tube，是 *C. albicans* 的快速鑑定。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-26",
+"source": "考古 W8",
+"num": 26,
+"stem": "Cryptococcus neoformans 之來源最多之處為：",
+"options": [
+"土壤",
+"鳥糞",
+"植物",
+"動物體中"
+],
+"answer": 1,
+"explain": "鴿糞。看到鴿子就想到新型隱球菌。",
+"rep": [
+"考古 W8 第 49 題"
+],
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-27",
+"source": "考古 W8",
+"num": 27,
+"stem": "Zygomycotina 之主要特徵為：",
+"options": [
+"Septate hyphae",
+"Produced sporangium",
+"Produced ascus",
+"Coenocytic mycelium",
+"Produced arthroconidia"
+],
+"answer": 3,
+"explain": "接合菌最主要的特徵是無分隔菌絲。",
+"zh": "接合菌的主要特徵？",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-29",
+"source": "考古 W8",
+"num": 29,
+"stem": "區別組織中真菌感染之 PAS 染色法對以下何者不可以呈色？",
+"options": [
+"Starch",
+"1-4-α-Galactan",
+"Cellulose",
+"1-6-β-mannan",
+"Chitin"
+],
+"answer": 4,
+"explain": "依原答案，PAS 染的是有相鄰羥基的多醣，chitin 的這個位置被乙醯胺基佔住。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-30",
+"source": "考古 W8",
+"num": 30,
+"stem": "當一個菌種之菌絲具有 septum 但沒有 Clamp connection 在分類上可能屬於：",
+"options": [
+"Only in Ascomycotina",
+"Only in Zygomycotina",
+"Zygomycotina or Ascomycotina",
+"Basidiomycotina or Ascomycotina"
+],
+"answer": 3,
+"explain": "有分隔就排除接合菌。沒有 clamp connection 時多是子囊菌，但擔子菌也可能。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-32",
+"source": "考古 W8",
+"num": 32,
+"stem": "Candida albicans 一般不被認為是 dimorphic fungus 之原因為：",
+"options": [
+"具有菌絲期，但形成菌絲不受到溫度影響",
+"無菌絲期",
+"產生 Ascospore",
+"以 Pseudohyphae 作為依據",
+"以 Germ tube 作為依據"
+],
+"answer": 0,
+"explain": "雙型性的定義是「隨**溫度**換型」。白色念珠菌在 37°C 同時有酵母、假菌絲、真菌絲，所以不算典型。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-33",
+"source": "考古 W8",
+"num": 33,
+"stem": "以下菌屬哪些具有 Dimorphism 之性質？ a. Candida albicans b. Cryptococcus neoformans c. Sporothrix schenckii d. Exophiala werneckii",
+"options": [
+"a, b, c, d",
+"a, b, d",
+"a, c, d",
+"b, c"
+],
+"answer": 2,
+"explain": "*Cryptococcus* 只有酵母型，所以有 b 的都刪掉。",
+"note": "這題把 *Candida* 算成雙型性，和上一題的說法不同，學界本來就有爭議。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-34",
+"source": "考古 W8",
+"num": 34,
+"stem": "以下哪一種性質不是真菌界所共有的？",
+"options": [
+"細胞經常為絲狀",
+"具有細胞核",
+"細胞內不具葉綠素",
+"細胞膜組成不含固醇",
+"具有細胞壁"
+],
+"answer": 3,
+"explain": "真菌細胞膜有**麥角固醇**（ergosterol），是 azole 與 amphotericin B 的標靶。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-35",
+"source": "考古 W8",
+"num": 35,
+"stem": "某一種真菌之菌絲為 Coenocytic hyphae，因此只能產生何種無性孢子？",
+"options": [
+"Sporangiospore",
+"Phialospore",
+"Arthrospore",
+"Chlamydospore",
+"Blastospore"
+],
+"answer": 0,
+"explain": "無分隔菌絲 = 接合菌 → 孢子囊孢子。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-36",
+"source": "考古 W8",
+"num": 36,
+"stem": "下列哪一種黴菌不屬於擔子菌綱（Basidiomycetes）？",
+"options": [
+"Cryptococcus",
+"Trichosporon",
+"Aspergillus",
+"Malassezia"
+],
+"answer": 2,
+"explain": "*Aspergillus* 是**子囊菌**。擔子菌要記 *Cryptococcus*、*Malassezia*、*Trichosporon*。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-37",
+"source": "考古 W8",
+"num": 37,
+"stem": "下列何種黴菌為主要病原菌（primary pathogen）？",
+"options": [
+"Aspergillus niger",
+"Cryptococcus neoformans",
+"Candida albicans",
+"Paracoccidioides brasiliensis"
+],
+"answer": 3,
+"explain": "*Paracoccidioides* 是地方性雙型真菌，健康人也會病。其他三個是伺機菌。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-38",
+"source": "考古 W8",
+"num": 38,
+"stem": "一位 66 歲男性，教職退休一年後，覺得缺乏運動，於是買了腳踏車準備鍛鍊身體。但是第一次出 遊就因閃避來車而撞上路邊綠籬，右手肘被樹枝穿刺約 2-3 cm 深之傷口，經送醫包紮後回家休 養，傷口紅腫、潰瘍、痛楚並有似膿分泌物，再經醫生診治後給予 7 天口服 Tetracycline 但情況並 無好轉，後換成口服 Cephalexin 也沒有改善。約 15 天後，右手肘及手臂出現直線排列多處之具滲 出液潰瘍（Oozing ulcers）及節瘤（Nodules）。檢體經 25℃培養長出絲狀真菌，菌絲有分隔 （Septate hyphae），分生孢子（Conidia）聚生於分生孢子柄的頂端以玫瑰花飾（Rosette）形狀排 列，置於 37°C 之培養則長出酵母菌菌落。這位男士感染了哪種菌？",
+"options": [
+"Conidiobolus coronatus",
+"Sporothrix schenckii",
+"Mycobacterium marinum",
+"Staphylococcus aureus"
+],
+"answer": 1,
+"explain": "樹枝刺傷 → 沿淋巴管一串結節 → 25°C 玫瑰花狀孢子、37°C 酵母 = 孢子絲菌病。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-40",
+"source": "考古 W8",
+"num": 40,
+"stem": "一位微生物實驗室助理吳小姐 25 歲，右手食指指甲發展成類似灰指甲（Onychomycosis）症狀有 6 個月，但感染指甲周邊皮膚並沒有脫皮、起水泡或搔癢。吳小姐自小學起就有咬指甲之習慣，最 近發現指甲變得很醜，於是到醫院皮膚科就診。皮膚科醫師以指甲剪取樣，其中一部分在門診以 10% KOH 處理並且以顯微鏡觀察，結果顯示指甲中有酵母菌（Yeast）、及長短不一之菌絲 （Hyphae）。兩星期後指甲培養之結果出來，感染之病原菌很可能是一種平滑（Smooth）菌落、 乳白色（Creamy）、出芽型酵母菌（Budding yeast）；有假菌絲（Pseudohyphae）及芽管（Germ tube）產生，PCR 分析也證明該菌之種類。於是醫師就開 Terbinafine 口服處方，兩個月後吳小姐 的指甲也就復原。該菌最可能是下列哪一病原？",
+"options": [
+"Trichophyton rubrum",
+"Epidermophyton floccosum",
+"Microsporum canis",
+"Candida albicans"
+],
+"answer": 3,
+"explain": "芽管＋假菌絲＋乳白菌落 = *C. albicans*。皮癬菌是黴菌，不會有酵母。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-41",
+"source": "考古 W8",
+"num": 41,
+"stem": "新型隱球菌（Cryptococcus neoformans）型態上之特徵為何？",
+"options": [
+"無莢膜（without capsule）之兩型性（dimorphic）圓球狀酵母菌",
+"雪茄型酵母菌（cigar-shaped yeast），不具兩型性",
+"中裂型具有薄層莢膜兩型性（dimorphic）橢圓形酵母菌",
+"具寬厚莢膜圓球狀酵母菌"
+],
+"answer": 3,
+"explain": "寬厚莢膜的圓形酵母，用 India ink 看。雪茄形是 *Sporothrix*。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-42",
+"source": "考古 W8",
+"num": 42,
+"stem": "從病患肺部中取出之檢體切片經 Periodic acid-Schiff（PAS）染色後，發現有許多紫紅色之寬闊帶 狀（Broad, ribbon-like），無隔膜菌絲（Coenocytic hyphae）穿過組織，診斷上極可能推向是哪一 種真菌疾病？",
+"options": [
+"新型隱球菌症（Cryptococcosis）",
+"麴菌症（Aspergillosis）",
+"孢子絲菌症（Sporotrichosis）",
+"接合菌症（Zygomycosis）"
+],
+"answer": 3,
+"explain": "寬、像緞帶、無分隔、90° 分枝 = 接合菌（毛黴）。*Aspergillus* 是有分隔、45° 分枝。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-43",
+"source": "考古 W8",
+"num": 43,
+"stem": "真菌毒素對人類的危害通常不包括：",
+"options": [
+"致癌作用",
+"過敏反應",
+"慢性中毒",
+"致畸胎作用"
+],
+"answer": 3,
+"explain": "題目認定不包括致畸胎。黃麴毒素致癌；麥角毒素造成慢性中毒。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-44",
+"source": "考古 W8",
+"num": 44,
+"stem": "白色念珠菌（Candida albicans）引起的病變，不包括下列哪一項？",
+"options": [
+"溼疹",
+"鵝口瘡",
+"陰道炎",
+"腦膜炎"
+],
+"answer": 0,
+"explain": "濕疹是過敏或發炎，不是念珠菌造成。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-45",
+"source": "考古 W8",
+"num": 45,
+"stem": "關於新型隱球菌（Cryptococcus neoformans）致病性的描述，下列何者錯誤？",
+"options": [
+"主要致病物質是莢膜多糖",
+"大多數感染者症狀不明顯",
+"主要經腸胃道入侵人體",
+"抵抗力降低時，才易侵入人體"
+],
+"answer": 2,
+"explain": "從**呼吸道**吸入，再跑到腦膜。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-46",
+"source": "考古 W8",
+"num": 46,
+"stem": "有關「真菌」的敘述，下列何者錯誤？",
+"options": [
+"有典型的細胞核",
+"細胞壁特有成分是幾丁質",
+"最適生長 pH 值為 4.0～6.0",
+"最適生長溫度為 37℃"
+],
+"answer": 3,
+"explain": "多數真菌喜歡 25–30°C、偏酸。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-47",
+"source": "考古 W8",
+"num": 47,
+"stem": "真菌中最常見的無性孢子是何種孢子？",
+"options": [
+"分生孢子",
+"芽生孢子",
+"孢子囊孢子",
+"厚膜孢子"
+],
+"answer": 0,
+"explain": "最常見的無性孢子是 conidia（分生孢子）。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-48",
+"source": "考古 W8",
+"num": 48,
+"stem": "新型隱球菌（Cryptococcus neoformans）的特徵，不包括下列哪一項？",
+"options": [
+"有莢膜",
+"能形成厚膜孢子",
+"引起皮膚黏膜感染",
+"通過呼吸道侵入"
+],
+"answer": [
+1,
+2
+],
+"explain": "厚膜孢子是 *C. albicans* 的特徵。隱球菌有莢膜、由呼吸道侵入。",
+"any": 1,
+"note": "原檔答案為 C。但隱球菌確實會造成皮膚病灶，而「厚膜孢子」不是它的典型特徵，B 較合理。兩個都算對。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-50",
+"source": "考古 W8",
+"num": 50,
+"stem": "下列有關真菌中毒症的特徵，何者錯誤？",
+"options": [
+"真菌產生的毒素所引起",
+"發病有地區性",
+"發病有季節性",
+"具有傳染性"
+],
+"answer": 3,
+"explain": "真菌中毒是吃到毒素，不會人傳人。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-51",
+"source": "考古 W8",
+"num": 51,
+"stem": "真菌菌絲的細胞壁結構不包括：",
+"options": [
+"葡聚糖層（polysaccharide layer）",
+"脂多醣層（lipopolysaccharide layer）",
+"醣蛋白（glycoprotein）"
+],
+"answer": 1,
+"explain": "LPS 是 G(−) 細菌的。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-52",
+"source": "考古 W8",
+"num": 52,
+"stem": "愛滋病患者最常見的條件致病性真菌感染為：",
+"options": [
+"白色念珠菌（Candida albicans）引起的肺部感染",
+"新型隱球菌（Cryptococcus neoformans）引起的肺部感染",
+"卡氏肺囊蟲肺炎（Pneumocystis carinii pneumonia）",
+"毛癬菌（Trichophyton）引起的組織性壞死"
+],
+"answer": 2,
+"explain": "AIDS 最具代表性的是肺囊蟲肺炎（PJP）。現在分類為真菌，學名 *Pneumocystis jirovecii*。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-53",
+"source": "考古 W8",
+"num": 53,
+"stem": "單細胞真菌的繁殖方式是：",
+"options": [
+"二分裂",
+"出芽",
+"由孢子囊釋放孢子",
+"接合"
+],
+"answer": [
+0,
+1
+],
+"explain": "酵母多數出芽，少數二分裂（如 *Talaromyces marneffei*）。",
+"any": 1,
+"note": "原答案 A、B 都給分。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-54",
+"source": "考古 W8",
+"num": 54,
+"stem": "下列哪一種真菌屬於淺部皮膚感染真菌？",
+"options": [
+"白色念珠菌（Candida albicans）",
+"新形隱球菌（Cryptococcus neoformans）",
+"白癬菌（Trichophyton tonsurans）",
+"申克氏孢絲菌（Sporothrix schenckii）"
+],
+"answer": 2,
+"explain": "皮癬菌三屬：*Trichophyton*、*Microsporum*、*Epidermophyton*。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-55",
+"source": "考古 W8",
+"num": 55,
+"stem": "Amphotericin B 破壞真菌細胞的主要標的是下列哪一項：",
+"options": [
+"細胞壁",
+"細胞膜",
+"核酸",
+"能量傳遞"
+],
+"answer": 1,
+"explain": "Amphotericin B 接上 ergosterol，在**細胞膜**打洞。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-56",
+"source": "考古 W8",
+"num": 56,
+"stem": "目前在治療真菌感染症時，仍有許多問題存在且全球真菌性感染人口數亦呈上升趨勢，其相關因 素 並不包括下列哪一項：",
+"options": [
+"真菌的菌種明顯增加",
+"抗藥性真菌的產生",
+"免疫抑制藥物的大量使用",
+"愛滋病感染者大幅增加"
+],
+"answer": 0,
+"explain": "感染變多是因為免疫低下的人變多、抗藥性增加，不是菌種變多。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-57",
+"source": "考古 W8",
+"num": 57,
+"stem": "白色念珠菌（Candida albicans）可引起的感染不包括下列哪一項：",
+"options": [
+"黏膜感染",
+"皮膚感染",
+"產毒性感染",
+"臟器感染"
+],
+"answer": 2,
+"explain": "念珠菌不靠毒素致病。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-58",
+"source": "考古 W8",
+"num": 58,
+"stem": "檢查新型隱球菌（Cryptococcus neoformans）感染常用何種染色方法？",
+"options": [
+"革蘭氏染色法（Gram staining）",
+"抗酸染色法（Acid-fast staining）",
+"鍍銀染色法（Silver staining）",
+"墨汁染色法（India ink staining）"
+],
+"answer": 3,
+"explain": "India ink 把背景染黑，莢膜呈現透明圈。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-59",
+"source": "考古 W8",
+"num": 59,
+"stem": "下列有關新型隱球菌（Cryptococcus neoformans）生物學性狀的描述，何者錯誤？",
+"options": [
+"可見寬厚的莢膜",
+"可形成假菌絲",
+"可產生芽生孢子",
+"可形成酵母型菌落"
+],
+"answer": 1,
+"explain": "假菌絲是念珠菌的特徵。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "m8-60",
+"source": "考古 W8",
+"num": 60,
+"stem": "下列真菌中最易侵犯腦組織的是：",
+"options": [
+"申克氏孢絲菌（Sporothrix schenckii）",
+"紅色毛癬菌（Trichophyton rubrum）",
+"卡氏肺孢菌（Pneumocystis carinii）",
+"新型隱球菌（Cryptococcus neoformans）"
+],
+"answer": 3,
+"explain": "新型隱球菌最愛中樞神經。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "mid-y-46",
+"source": "今年期中記題（114 級）",
+"num": 46,
+"stem": "臨床報告顯示病人有念珠球菌症，下列哪一個念珠球菌對 fluconazole 具有先天性抗藥性？",
+"options": [
+"白色念珠球菌（C. albicans）",
+"熱帶念珠球菌（C. tropicalis）",
+"克柔念珠球菌（C. krusei）",
+"近平滑念珠球菌（C. parapsilosis）"
+],
+"answer": 2,
+"explain": "*C. krusei* 對 fluconazole 天生抗藥；*C. glabrata* 也容易抗藥。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "mid-y-47",
+"source": "今年期中記題（114 級）",
+"num": 47,
+"stem": "玫瑰刺傷，沿著淋巴管形成無痛性肉芽腫結節與潰瘍，是哪一種菌導致的？",
+"options": [
+"破傷風",
+"孢子絲菌病",
+"類丹毒",
+"創傷弧菌壞死性筋膜炎"
+],
+"answer": 1,
+"explain": "玫瑰刺＋沿淋巴管的結節 = *Sporothrix schenckii*。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "mid-y-48",
+"source": "今年期中記題（114 級）",
+"num": 48,
+"stem": "當被莢膜組織胞漿菌感染時的特徵？",
+"options": [
+"肺部巨大的孢子囊",
+"巨噬細胞中有很多氣泡狀 (fish eye yeast)",
+"一個厚膜的寬包子",
+"粗大無分隔菌絲"
+],
+"answer": 1,
+"explain": "*Histoplasma* 是小酵母，塞滿巨噬細胞。巨大球囊是 *Coccidioides*；寬基底出芽是 *Blastomyces*；粗大無分隔菌絲是毛黴。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "mid-y-49",
+"source": "今年期中記題（114 級）",
+"num": 49,
+"stem": "India ink中有透明厚夾膜包著出芽的酵母，是哪種菌",
+"options": [
+"白色念珠球菌",
+"卡式費囊球菌",
+"Malassezia furfur",
+"新型隱球菌"
+],
+"answer": 3,
+"explain": "India ink 看到透明莢膜 = 新型隱球菌。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "mid-y-50",
+"source": "今年期中記題（114 級）",
+"num": 50,
+"stem": "糖尿病控制不佳合併 DKA（糖尿病酮酸中毒）或白血病的病患，真菌菌絲侵犯血管，出現面部發黑、鼻中膈穿孔壞死，並伴有眼眶腫脹、頭痛等症狀。最可能的致病菌屬於哪一個分類？",
+"options": [
+"粗球菌目",
+"毛黴菌目",
+"巴西副球孢子菌",
+"念珠菌屬"
+],
+"answer": 1,
+"explain": "糖尿病酮酸中毒（DKA）＋鼻中膈壞死＋眼眶腫 = rhino-orbital-cerebral **mucormycosis**（毛黴菌症），菌絲侵犯血管造成壞死。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "mid-113-36",
+"source": "113 級期中記題",
+"num": 36,
+"stem": "下面那個不是擔子菌門",
+"options": [
+"Malassezia",
+"Trichophyton",
+"Cryptococcus",
+"Aspergillus"
+],
+"answer": [
+1,
+3
+],
+"explain": "擔子菌：*Malassezia*、*Cryptococcus*、*Trichosporon*。*Trichophyton* 與 *Aspergillus* 都是子囊菌。",
+"any": 1,
+"note": "113 級整理的答案只寫 B，並把 Aspergillus 當成擔子菌。今年講義把 Aspergillus 列在子囊菌，所以 B、D 都算對。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "mid-113-37",
+"source": "113 級期中記題",
+"num": 37,
+"stem": "一位病患受到真菌感染，在顯微鏡下呈現厚壁，棕色圓形細胞，有暗色菌絲，可能是下列何者？",
+"options": [
+"Tinea versicolor 花斑癬",
+"sporotrichosis 孢子菌絲病",
+"Chromoblastomycosis 著色芽生菌絲病",
+"Histoplasmosis 組織胞漿菌病"
+],
+"answer": 2,
+"explain": "厚壁棕色圓形的 sclerotic（Medlar）bodies = 著色芽生菌病。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "mid-113-38",
+"source": "113 級期中記題",
+"num": 38,
+"stem": "抗真菌藥物中，polyenes藥物的作用為何",
+"options": [
+"直接與麥角固醇(ergosterol)結合造成細胞膜穿孔",
+"抑制ergosterol合成",
+"抑制幾丁質細胞壁β-glucans合成",
+"作為核苷酸類似物抑制真菌複製"
+],
+"answer": 0,
+"explain": "Polyene（amphotericin B、nystatin）直接接上 ergosterol 打洞。",
+"tags": [
+"真菌與抗真菌藥"
+]
+},
+{
+"id": "mid-113-41",
+"source": "113 級期中記題",
+"num": 41,
+"stem": "關於 Cryptococcus neoformans（新型隱球菌），下列何者錯誤？",
+"options": [
+"屬於 Basidiomycota",
+"可能造成腦膜炎",
+"可由 germ tube assay 鑑定",
+"在 Niger seed agar 上會呈棕黑色菌落"
+],
+"answer": 2,
+"explain": "Germ tube 是 *C. albicans* 的檢查。隱球菌在 Niger seed agar 因為產黑色素而呈棕黑色。",
+"tags": [
+"真菌與抗真菌藥"
+]
+}
+]

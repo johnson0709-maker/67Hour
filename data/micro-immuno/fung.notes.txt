@@ -1,0 +1,62 @@
+> **依據：** 今年共筆 W7-2（11/1 更新版，授課老師鍾筱菁）與考古 W8。今年共筆記載：會考各門真菌的有性與無性孢子；老師說新型隱球菌是國考題，要記住。
+
+## 一頁重點
+
+【必背】真菌是==真核、沒有葉綠素==。細胞膜有==ergosterol==，細胞壁是==chitin＋β-1,3-glucan==。
+
+【必背】==Anamorph = 無性==、==Teleomorph = 有性==。
+
+【必背】孢子：子囊菌==conidia／ascospore==；擔子菌==少見無性／basidiospore==；毛黴類==sporangiospore／zygospore==。
+
+【必背】無分隔菌絲（coenocytic）：==毛黴類 (Mucor、Rhizopus)==。其他多為有分隔。
+
+【必背】擔子菌要記：==Cryptococcus、Malassezia、Trichosporon==。==Aspergillus、Candida、Penicillium 都是子囊菌==。
+
+【必背】雙型性：==環境 25°C 是菌絲，體內 37°C 是酵母==。例：Sporothrix、Histoplasma、Blastomyces、Coccidioides、Paracoccidioides、Talaromyces marneffei。
+
+【必背】Cryptococcus：==鴿糞、呼吸道、腦膜炎、厚莢膜、India ink==、Niger seed agar 棕黑色。
+
+【必背】Candida albicans：==germ tube（血清 37°C）==、假菌絲、厚膜孢子。
+
+【必背】==C. krusei 對 fluconazole 天生抗藥==。
+
+【易錯陷阱】==Coccidioides 在體內是球囊 (spherule)==，不是酵母。
+
+【易錯陷阱】India ink 是把==背景==染黑，莢膜不上色。
+
+## 四門真菌
+
+| 門 | 菌絲 | 無性孢子 | 有性孢子 | 代表 |
+|---|---|---|---|---|
+| 子囊菌 | 有分隔 | 分生孢子 conidia | 子囊孢子，每囊 8 個 | Candida、Aspergillus、Penicillium、Pneumocystis |
+| 擔子菌 | 有分隔 | 少見，多靠菌絲斷裂 | 擔孢子，每個擔子 4 個 | Cryptococcus、Malassezia、香菇 |
+| 球囊菌（舊稱接合菌） | 無分隔 | 孢子囊孢子 | 接合孢子 | Mucor、Rhizopus |
+| 微孢子菌 | 無菌絲 | 胞內複製的孢子 | 無 | Encephalitozoon |
+
+## 看到這個就選它
+
+| 線索 | 菌 |
+|---|---|
+| 玫瑰刺、沿淋巴管結節、雪茄形酵母 | Sporothrix schenckii |
+| 巨噬細胞裡塞滿小酵母、蝙蝠洞 | Histoplasma capsulatum |
+| 寬基底出芽 | Blastomyces dermatitidis |
+| 大球囊含內孢子、沙漠 | Coccidioides immitis |
+| 舵輪狀多處出芽 | Paracoccidioides brasiliensis |
+| 棕色硬核體（copper pennies） | 著色芽生菌病 |
+| DKA、鼻眶壞死、寬而無分隔、90° | 毛黴 |
+| 45° 分枝、有分隔、空洞裡的球 | Aspergillus |
+| 東南亞 AIDS | Talaromyces marneffei |
+| 義大利麵加肉丸、皮膚色斑 | Malassezia（花斑癬） |
+
+## 抗真菌藥打哪裡
+
+| 藥 | 標的 | 記憶點 |
+|---|---|---|
+| Azoles | 14α-demethylase | 少了 ergosterol |
+| Terbinafine | Squalene epoxidase | 皮癬、灰指甲 |
+| Amphotericin B、nystatin | 直接結合 ergosterol 打洞 | 腎毒性 |
+| Echinocandins | β-1,3-glucan synthase | 細胞壁，對隱球菌無效 |
+| Flucytosine | 變成 5-FU，擋核酸 | 要合併用藥 |
+| Griseofulvin | 微管 | 累積在角質 |
+
+【必懂】Amphotericin B 有毒，是因為它也會接上人體的==cholesterol==。

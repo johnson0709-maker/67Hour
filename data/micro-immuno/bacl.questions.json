@@ -1,0 +1,480 @@
+[
+{
+"id": "m1-17",
+"source": "考古 W1",
+"num": 17,
+"stem": "Which of the following belongs to non-spore forming gram-positive bacilli?",
+"options": [
+"Clostridium",
+"Propionibacterium",
+"Listeria",
+"Corynebacterium"
+],
+"answer": [
+1,
+2,
+3
+],
+"explain": "不產孢的 G(+) 桿菌：Listeria、Corynebacterium、Propionibacterium。會產孢的只有 Bacillus 與 Clostridium。",
+"any": 1,
+"note": "原答案 B、C、D 都對，選任一個都算對。",
+"zh": "何者是不產孢子的 G(+) 桿菌？",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-1",
+"source": "考古 W6 芽孢桿菌",
+"num": 1,
+"stem": "Which is not the virulence factor in Bacillus anthracis?",
+"options": [
+"Spores",
+"Flagella",
+"Edema toxin",
+"Lethal toxin"
+],
+"answer": 1,
+"explain": "炭疽桿菌**沒有鞭毛**，不會動。毒力靠莢膜與 PA＋EF、PA＋LF。",
+"zh": "何者不是炭疽桿菌的毒力因子？",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-2",
+"source": "考古 W6 芽孢桿菌",
+"num": 2,
+"stem": "The major antigen of Bacillus anthracis vaccine is?",
+"options": [
+"Protective Antigen (PA83)",
+"Edema factor (EF)",
+"Lethal factor (LF)",
+"Capsule"
+],
+"answer": 0,
+"explain": "PA 是 EF 與 LF 進細胞的「門」，擋住 PA，兩個毒素都進不去。",
+"zh": "炭疽疫苗的主要抗原是？",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-3",
+"source": "考古 W6 芽孢桿菌",
+"num": 3,
+"stem": "Which food would contain emetic form of Bacillus cereus enterotoxin?",
+"options": [
+"Meat",
+"Vegetable",
+"Cola",
+"Rice"
+],
+"answer": 3,
+"explain": "嘔吐型：**米飯**、耐熱、1–6 小時。腹瀉型：肉與蔬菜、不耐熱、較晚。",
+"zh": "仙人掌桿菌嘔吐型毒素最常在哪種食物？",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-4",
+"source": "考古 W6 芽孢桿菌",
+"num": 4,
+"stem": "Which of the following bacteria can multiply in the food products, when stored in the refrigerator?",
+"options": [
+"Bacillus anthracis",
+"Bacillus cereus",
+"Listeria monocytogenes",
+"Erysipelothrix rhusiopathiae"
+],
+"answer": 2,
+"explain": "*Listeria* 能在 4°C 繁殖。另一隻是 *Yersinia enterocolitica*。",
+"zh": "冰箱裡還能繁殖的是？",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-6",
+"source": "考古 W6 芽孢桿菌",
+"num": 6,
+"stem": "Which of the following bacteria is not a zoonotic pathogen?",
+"options": [
+"Corynebacterium diphtheria",
+"Bacillus anthracis",
+"Listeria monocytogenes",
+"Erysipelothrix rhusiopathiae"
+],
+"answer": 0,
+"explain": "白喉只感染**人**。",
+"zh": "何者不是人畜共通病原？",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-7",
+"source": "考古 W6 芽孢桿菌",
+"num": 7,
+"stem": "About diphtheria toxin, which of following description is wrong?",
+"options": [
+"Can be identified by Elek test.",
+"An A-B toxin.",
+"Encoded by tox gene.",
+"Inhibit cellular protein synthesis by binding 60S subunit of ribosome."
+],
+"answer": 3,
+"explain": "白喉毒素 ADP 核糖化 **EF-2**。切 60S 的 28S rRNA 是 Shiga toxin。",
+"zh": "關於白喉毒素，何者錯誤？",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-8",
+"source": "考古 W6 芽孢桿菌",
+"num": 8,
+"stem": "DPT vaccine is the vaccine for preventing three infectious diseases, except:",
+"options": [
+"Anthrax",
+"Diphtheria",
+"Pertussis",
+"Tetanus"
+],
+"answer": 0,
+"explain": "DPT = Diphtheria、Pertussis、Tetanus。",
+"zh": "DPT 疫苗預防三種病，何者除外？",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-9",
+"source": "考古 W6 芽孢桿菌",
+"num": 9,
+"stem": "Which one of the following is an important virulence factor for Bacillus anthracis?",
+"options": [
+"Protective antigen",
+"Spore",
+"Pili",
+"A toxin that inhibits peptide chain elongation factor EF-3",
+"Lecithinase"
+],
+"answer": 0,
+"explain": "PA 是兩個毒素共用的 B 單元。抑制 EF-**2** 的是白喉毒素。",
+"zh": "何者是炭疽桿菌重要的毒力因子？",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-10",
+"source": "考古 W6 芽孢桿菌",
+"num": 10,
+"stem": "Movement of Listeria monoctogenes inside of host cells is caused by?",
+"options": [
+"Inducing host cell actin polymerization.",
+"The formation of pili (fimbriae) on the listeriae surface.",
+"Pseudopod formation.",
+"The movement of listeria flagella.",
+"Tumbling motility."
+],
+"answer": 0,
+"explain": "ActA 讓宿主 actin 聚合，像彗星尾巴一樣把菌推走。",
+"zh": "李斯特菌在宿主細胞內靠什麼移動？",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-11",
+"source": "考古 W6 芽孢桿菌",
+"num": 11,
+"stem": "Five hours after eating fried rice at a restaurant, a 24-year-old woman and her husband both developed nausea, vomiting and diarrhea. Which one of the organisms is the most likely to be involved?",
+"options": [
+"Clostridium perfringens",
+"Enterotoxigenic E. coli",
+"Bacillus cereus",
+"Salmonella typhi"
+],
+"answer": 2,
+"explain": "炒飯＋5 小時就嘔吐 = *B. cereus*。",
+"zh": "吃炒飯 5 小時後，兩人噁心、嘔吐、腹瀉。最可能是？",
+"rep": [
+"考古 W7 第 13 題"
+],
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-12",
+"source": "考古 W6 芽孢桿菌",
+"num": 12,
+"stem": "Which of the following about Corynebacteria diphtheriae is not correct?",
+"options": [
+"The toxicity of diphtheria is caused by an exotoxin",
+"Treating first giving antitoxin then antibiotic",
+"The baby was born two months for the first vaccination",
+"By immunodiffusion test (Elek test) can detect whether a person has neutralizing antibodies against the toxin"
+],
+"answer": 3,
+"explain": "Elek test 測**細菌有沒有產毒素**，不是測人有沒有抗體（那是 Schick test）。治療先給抗毒素，再給抗生素。",
+"zh": "關於白喉桿菌，何者錯誤？",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-13",
+"source": "考古 W6 芽孢桿菌",
+"num": 13,
+"stem": "An 8-year-old boy develops severe sore throat. On examination, a grayish exudate (pseudomembrane) is seen over the tonsils and pharynx. The differential diagnosis of severe pharyngitis such as this includes Group A streptococcal infection, Epstein-Barr virus infection, Neisseria gonorrhoeae pharyngitis and diphtheria. The cause of the boy’s pharyngitis is most likely to be:",
+"options": [
+"A gram-negative bacillus.",
+"A single stranded positive strand RNA.",
+"A catalase-positive gram positive coccus that grows on clusters.",
+"A club-shape gram positive bacterium.",
+"A double stranded RNA virus."
+],
+"answer": 3,
+"explain": "灰色偽膜＋喉嚨痛 = 白喉，棒狀 G(+) 桿菌。",
+"zh": "8 歲男孩嚴重喉嚨痛，扁桃腺有灰色偽膜。病原最可能是？",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-14",
+"source": "考古 W6 芽孢桿菌",
+"num": 14,
+"stem": "下列有關 Bacillus cereus 的敘述，何者錯誤？ Of the following regarding Bacillus cereus, which is incorrect?",
+"options": [
+"需要特殊培養基，細菌在低溫培養效果較好（cold enrichment）",
+"具有 heat-stable proteolysis-resistant enterotoxin 會引起嘔吐",
+"具有 heat-labile enterotoxin 會引起腹瀉",
+"在宿主體內形成 capsule 的菌株可造成肺炎"
+],
+"answer": 0,
+"explain": "Cold enrichment 是 *Listeria*、*Yersinia* 的特性。*B. cereus* 一般培養基就長。",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-15",
+"source": "考古 W6 芽孢桿菌",
+"num": 15,
+"stem": "關於 Bacillus anthracis 毒素的敘述，哪一項錯誤？ Regarding the toxin of Bacillus anthracis, which of the following is incorrect?",
+"options": [
+"是由一種質體所攜帶的基因導致",
+"protective antigen＋edema factor＝edema toxin",
+"protective antigen＋lethal factor＝lethal toxin",
+"protective antigen 單獨作用毒性最強，對細胞破壞力最大"
+],
+"answer": 3,
+"explain": "PA 單獨沒有毒性，只是「門」。要和 EF 或 LF 一起才有毒。",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-16",
+"source": "考古 W6 芽孢桿菌",
+"num": 16,
+"stem": "下列何種細菌的特徵是初步判定為單核球增多性李斯特菌（Listeria monocytogenes）感染之重要依 據？ Which significant characteristic of bacteria listed below is the initial determinant of the infectious mechanism for of Listeria monocytogenes?",
+"options": [
+"溶血性",
+"運動性",
+"染色法",
+"血清型"
+],
+"answer": 1,
+"explain": "室溫（20–25°C）的 tumbling motility（翻滾運動），是初步判定的線索。",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-17",
+"source": "考古 W6 芽孢桿菌",
+"num": 17,
+"stem": "下列關於 Bacillus anthracis 感染的敘述何者錯誤？ Which of the following regarding the infection mechanism of Bacillus anthracis, which is incorrect?",
+"options": [
+"經由皮膚感染是人類最罕見的傳染方式",
+"在草食性動物最常見的感染途徑是食入孢子",
+"吸入性傳染是畜牧業從業人員常見的感染途徑",
+"生化武器攻擊最常用的是吸入性的感染途徑"
+],
+"answer": [
+0,
+2
+],
+"explain": "人類**最常見**是皮膚型（約 90–95%）；吸入型少見但最致命，常被當生化武器。畜牧業者也以皮膚型為主。",
+"any": 1,
+"note": "原答案為 A。C 同樣說錯（W1 第 12 題就考 C），兩個都算對。",
+"rep": [
+"考古 W1 第 12 題"
+],
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-18",
+"source": "考古 W6 芽孢桿菌",
+"num": 18,
+"stem": "下列有關 Listeria monocytogenes 之敘述何者不正確？",
+"options": [
+"Humoral immunity is important",
+"Tumbling motility at 20-25°C",
+"Important pathogen in veterinary",
+"Intracellular pathogen"
+],
+"answer": 0,
+"explain": "*Listeria* 住在細胞內，防禦靠**細胞**免疫，抗體幫不上忙。",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-19",
+"source": "考古 W6 芽孢桿菌",
+"num": 19,
+"stem": "下列有關 Cutaneous anthrax 之醫療方法何者不正確？",
+"options": [
+"投與 ciprofloxacin",
+"注射 antitoxin",
+"Incision of skin lesion",
+"投與 amoxicillin"
+],
+"answer": 2,
+"explain": "不要切開皮膚炭疽病灶，會讓菌擴散。",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-20",
+"source": "考古 W6 芽孢桿菌",
+"num": 20,
+"stem": "下列何種疾病之症狀 mimic a viral respiratory illness and rapidly progress high fever？",
+"options": [
+"cutaneous anthrax",
+"inhalation anthrax",
+"gastrointestinal anthrax",
+"all of the above"
+],
+"answer": 1,
+"explain": "吸入型先像感冒，之後突然高燒、縱膈腔變寬、休克。",
+"zh": "何者先像病毒性呼吸道感染，再快速轉為高燒？",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "m6b-21",
+"source": "考古 W6 芽孢桿菌",
+"num": 21,
+"stem": "下列何者不屬於 Non-spore forming Gram-positive Bacilli？",
+"options": [
+"Clostridium",
+"Propionibacterum",
+"Listeria",
+"Corynebacterum Bacillus, Corynebacteria, Listeria 微免考古小隊:蔡昌恩、劉宜瑄、鄭向晴、楊凱淇、吳昕妤 學藝：陳冠宇 授課老師：鍾筱菁"
+],
+"answer": 0,
+"explain": "*Clostridium* 會產孢。",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "mid-y-24",
+"source": "今年期中記題（114 級）",
+"num": 24,
+"stem": "炭疽桿菌的莢膜成分為何？",
+"options": [
+"Hyaluronic acid",
+"Polysaccharide",
+"Poly-D-glutamic acid",
+"D-alanine"
+],
+"answer": 2,
+"explain": "Poly-D-glutamic acid，是少數由胺基酸構成的莢膜。",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "mid-113-31",
+"source": "113 級期中記題",
+"num": 31,
+"stem": "關於炭疽桿菌（Bacillus anthracis），何者正確？",
+"options": [
+"為Gran negative",
+"多醣構成的莢膜使其可以抵抗吞噬",
+"Emeda toxin是AB toxin",
+"吸入式是最常見的感染方式"
+],
+"answer": 2,
+"explain": "Edema toxin = PA（B 單元）＋ EF（A 單元），是 AB 毒素。它是 G(+)；莢膜是**poly-D-glutamic acid**，不是多醣；最常見是皮膚型。",
+"note": "113 級整理的答案寫 B（多醣莢膜），和今年期中第 24 題的考點矛盾，已改成 C。",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "mid-113-32",
+"source": "113 級期中記題",
+"num": 32,
+"stem": "關於白喉毒素（Diphtheria toxin），何者錯誤？",
+"options": [
+"AB Toxin",
+"由Beta 噬菌體的tox基因轉譯而來",
+"可以抑制宿主細胞的蛋白質合成",
+"Elek檢測可以測試是否有中和白喉毒素的抗體"
+],
+"answer": 3,
+"explain": "Elek test 測菌株有沒有產**毒素**。",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "mid-113-33",
+"source": "113 級期中記題",
+"num": 33,
+"stem": "下列有關仙人掌桿菌（Bacillus cereus)的敘述何者錯誤",
+"options": [
+"嘔吐型毒素為耐熱型毒素",
+"米飯為嘔吐型",
+"嘔吐型毒素發作時間平均為9hr後",
+"腹瀉型毒素為20~36hr 發作"
+],
+"answer": 2,
+"explain": "嘔吐型 1–6 小時就發作。",
+"note": "選項 D 的 20–36 小時指病程長度。",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+},
+{
+"id": "mid-113-34",
+"source": "113 級期中記題",
+"num": 34,
+"stem": "炭疽桿菌的edema toxin和霍亂毒素的共同之處",
+"options": [
+"都抑制寄主__",
+"都抑制合成蛋白",
+"都使cAMP上升",
+"都造成腹瀉"
+],
+"answer": 2,
+"explain": "EF 本身就是 adenylate cyclase，霍亂毒素是活化宿主的 adenylate cyclase，結果都是 cAMP 上升。",
+"tags": [
+"芽孢桿菌、白喉桿菌、李斯特菌"
+]
+}
+]

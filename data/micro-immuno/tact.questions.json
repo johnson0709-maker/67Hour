@@ -1,0 +1,449 @@
+[
+{
+"id": "m2-46",
+"source": "考古 W2",
+"num": 46,
+"stem": "下列何者與毒殺性 T 細胞（cytotoxin T lymphocyte, CTL）的毒殺作用沒有直接關聯？",
+"options": [
+"INF-γ",
+"FasL",
+"Perforin",
+"Granzyme"
+],
+"answer": 0,
+"explain": "IFN-γ 是活化巨噬細胞的激素。直接殺細胞的是 perforin、granzyme、FasL。",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4a-11",
+"source": "考古 W4 上",
+"num": 11,
+"stem": "有位感染 Mycobacterium leprae（M. leprae）的病人前來就診，病人主要有皮膚發炎與神經系統發 炎的症狀，血液中對抗 M. leprae 的抗體效價不高，巨噬細胞內的 M. leprae 也沒有很多，下列那種 細胞比較可能與病人臨床症狀有關？",
+"options": [
+"第一型輔助 T 細胞（Type 1 helper T cell）",
+"第二型輔助 T 細胞（Type 2 helper T cell）",
+"第三型輔助 T 細胞（Type 3 helper T cell）",
+"調節性 T 細胞（Regulatory T cell）"
+],
+"answer": 0,
+"explain": "菌少、抗體低、神經與皮膚發炎明顯 = 結核樣型痲瘋，屬 **Th1** 反應。Th2 型則菌多、抗體高（瘤型）。",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-1",
+"source": "考古 W4 下",
+"num": 1,
+"stem": "下列何者是殺手 T 淋巴細胞殺死標的細胞的主要機制之一？ Which of the following is one of the main mechanisms for killer T lymphocytes to kill cells?",
+"options": [
+"一氧化氮（NO）",
+"補體（Complement）",
+"Perforin",
+"氧自由基（O2－）"
+],
+"answer": 2,
+"explain": "Tc 用 perforin（穿孔素）打洞，讓 granzyme 進去引發細胞凋亡。NO 與氧自由基是吞噬細胞的武器。",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-2",
+"source": "考古 W4 下",
+"num": 2,
+"stem": "抗體生成過程，B cell 進行 Class Switch 及 Affinity maturation 主要依賴何種細胞幫忙？ Antibodies generation process, B cell goes through class switch and affinity maturation depends what kind of cells?",
+"options": [
+"CD4 T cell",
+"CD8 T cell",
+"NK cell",
+"Macrophage"
+],
+"answer": 0,
+"explain": "T 濾泡輔助細胞（Tfh）屬於 CD4 T 細胞，用 CD40L 和細胞激素幫 B 細胞。",
+"rep": [
+"考古 W4 下 第 37 題"
+],
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-3",
+"source": "考古 W4 下",
+"num": 3,
+"stem": "下列何者誘使 T 細胞功能性分化為 TH1 細胞？ Which of the following functional T cell to induce differentiation into TH1 cell?",
+"options": [
+"IL-4",
+"IL-10",
+"IL-12",
+"IL-13"
+],
+"answer": 2,
+"explain": "IL-12 → Th1；IL-4 → Th2；TGF-β＋IL-6 → Th17；TGF-β（無 IL-6）→ Treg。",
+"rep": [
+"考古 W4 下 第 9 題"
+],
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-4",
+"source": "考古 W4 下",
+"num": 4,
+"stem": "B 細胞在 germinal center 中發育有以下何者現象發生？ Which of the following plays a role in B cells in germinal center development? (1) 與 follicular dendritic cell 競爭結合 antigen 的能力（compete for binding to antigen） (2) Bcl-2 表現下降（Bcl-2 performance declines） (3) 進行 somatic hypermutation（cause somatic hypermutation） (4) 與 T cell 接觸 class switch（T cell class switch）",
+"options": [
+"以上皆是",
+"2, 3, 4",
+"1, 2, 3",
+"1, 3, 4"
+],
+"answer": [
+0,
+3
+],
+"explain": "生發中心 B 細胞會競爭 FDC 上的抗原、做超突變、由 T 細胞幫忙做類別轉換。",
+"any": 1,
+"note": "原答案是 D（1、3、4）。但教科書寫生發中心 B 細胞的 Bcl-2 確實**下降**，沒搶到抗原就容易凋亡，所以 (2) 也成立，A 才完整。兩個都算對。",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-5",
+"source": "考古 W4 下",
+"num": 5,
+"stem": "下列何種可使 T 淋巴細胞進行細胞凋亡（Apoptosis）？ Which of the following can lead to apoptosis of T lymphocytes?",
+"options": [
+"IL-1",
+"IL-2",
+"FasL（Fas ligand）",
+"TGF-β"
+],
+"answer": 2,
+"explain": "FasL 接上 Fas → 活化 caspase → 凋亡。IL-2 是讓 T 細胞存活增生。",
+"rep": [
+"考古 W4 下 第 35 題"
+],
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-6",
+"source": "考古 W4 下",
+"num": 6,
+"stem": "IL-2 is produced by TH cell, to?",
+"options": [
+"active macrophage",
+"active antigen-presenting cells",
+"cause phagocytosis",
+"stimulate TH cell maturation",
+"None of the above"
+],
+"answer": 3,
+"explain": "IL-2 是 T 細胞的自體生長因子，讓 Th 增生分化。",
+"zh": "Th 細胞分泌的 IL-2 作用是？",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-7",
+"source": "考古 W4 下",
+"num": 7,
+"stem": "下列何者為 TH1 所分泌的 cytokines？ Which of the following is secreted by TH1 cytokines?",
+"options": [
+"IL-4",
+"IFN-γ",
+"IL-12",
+"IL-10"
+],
+"answer": 1,
+"explain": "Th1 的代表是 IFN-γ。IL-12 是 **APC** 做來誘導 Th1 的，不是 Th1 自己分泌。",
+"rep": [
+"考古 W4 下 第 8 題"
+],
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-10",
+"source": "考古 W4 下",
+"num": 10,
+"stem": "下列哪一種細胞黏附分子（adhesion molecules）不屬於 integrin 這個家族？ Which of the following cell adhesion molecule do not belong to integrin this family?",
+"options": [
+"VLA-4",
+"LFA-1",
+"CCR3",
+"CR4"
+],
+"answer": 2,
+"explain": "CCR3 是趨化激素受體，七次穿膜、接 G protein。VLA-4、LFA-1、CR4 都是 integrin。",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-11",
+"source": "考古 W4 下",
+"num": 11,
+"stem": "IL-5 促使 isotype switch 為以下何種 antibody？",
+"options": [
+"IgM",
+"IgG1",
+"IgA",
+"IgE"
+],
+"answer": 2,
+"explain": "IL-5 促進 IgA 轉換（主要是小鼠的資料），人類最重要的是 TGF-β → IgA；IL-4 → IgE。",
+"note": "原檔的答案表寫 D，但它自己的詳解寫 C，以詳解與教科書為準。",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-13",
+"source": "考古 W4 下",
+"num": 13,
+"stem": "下列那一種細胞激素會抑制 TH1？ Which of the following will inhibit TH1？",
+"options": [
+"IFN-γ",
+"TNF-α",
+"IL-10",
+"IL-12"
+],
+"answer": 2,
+"explain": "IL-10 抑制 APC 與 Th1。IFN-γ、IL-12 是促進 Th1。",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-16",
+"source": "考古 W4 下",
+"num": 16,
+"stem": "Which of the following is true?",
+"options": [
+"Beta interferon attacks invading viruses",
+"Alpha interferon promotes phagocytosis",
+"Alpha interferon acts against specific viruses",
+"Alpha interferon is an antiviral protein",
+"Gamma interferon causes bactericidal activity by macrophages"
+],
+"answer": 4,
+"explain": "IFN-γ 活化巨噬細胞殺菌。IFN-α／β 讓細胞進入抗病毒狀態，不直接攻擊病毒，也沒有病毒專一性。",
+"zh": "何者正確？",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-17",
+"source": "考古 W4 下",
+"num": 17,
+"stem": "Which one of the following causes transmembrane channels in target cells?",
+"options": [
+"Perforin",
+"IL-1",
+"IL-2",
+"Hapten",
+"Antigen"
+],
+"answer": 0,
+"explain": "Perforin 在標的細胞膜上打洞。",
+"zh": "何者在標的細胞上形成穿膜孔道？",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-18",
+"source": "考古 W4 下",
+"num": 18,
+"stem": "Which of the following recognizes antigens displayed on host cells with MHC II?",
+"options": [
+"B cell",
+"TH cell",
+"TC cell",
+"NK cell",
+"Basophil"
+],
+"answer": 1,
+"explain": "CD4 Th 細胞認 MHC II；CD8 Tc 認 MHC I。",
+"zh": "何者辨識宿主細胞 MHC II 上的抗原？",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-33",
+"source": "考古 W4 下",
+"num": 33,
+"stem": "Cytotoxic T cell.",
+"options": [
+"stimulate B cell proliferation",
+"lack specificity for a target cell",
+"secrete granzymes and perforins that damage target cells",
+"secrete interleukin-2 to stimulate B and T cell",
+"All choices are correct"
+],
+"answer": 2,
+"explain": "Tc 分泌 perforin 與 granzyme。它有抗原專一性；分泌 IL-2 幫忙的主要是 Th。",
+"zh": "關於毒殺性 T 細胞，何者正確？",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-36",
+"source": "考古 W4 下",
+"num": 36,
+"stem": "When T lymphocyte contact with the antigen-presenting cell and activation, what does CTLA-4 molecule contact with?",
+"options": [
+"CD28",
+"CD4",
+"B7",
+"MHC class II"
+],
+"answer": 2,
+"explain": "CTLA-4 搶走 APC 上的 **B7**（CD80/86），讓 CD28 沒得接，T 細胞就停下來。",
+"zh": "T 細胞活化後，CTLA-4 和什麼結合？",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-38",
+"source": "考古 W4 下",
+"num": 38,
+"stem": "Which of the following is correct about germinal center?",
+"options": [
+"為 B cell 發育的特殊區域，因此不會有 B cell 的凋亡 A special area for B cell development, so there is no apoptosis in B cells.",
+"被大量 γδ 細胞所包圍 Surrounded by a large number of γδ cells.",
+"存在淋巴結中，抗原刺激後會消失 Will disappear after the presence of lymph nodes, antigen stimulation.",
+"是抗體反應產生記憶的主要區域 Antibody reaction is the main area of memory."
+],
+"answer": 3,
+"explain": "生發中心產生記憶 B 細胞與高親和力漿細胞。這裡 B 細胞**大量凋亡**，旁邊是 αβ T 細胞。",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-39",
+"source": "考古 W4 下",
+"num": 39,
+"stem": "Naive T lymphocyte activation in addition to passing the message through the TCR, which of the following will take delivery of the second message reaches full activation?",
+"options": [
+"CD2",
+"CD4",
+"CD19",
+"CD28"
+],
+"answer": 3,
+"explain": "第二訊號 = CD28 接 B7。只有第一訊號會變成 anergy（無反應）。",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-40",
+"source": "考古 W4 下",
+"num": 40,
+"stem": "Which cytokine is responsible for the class switching from IgM to IgE?",
+"options": [
+"IFN-γ",
+"TGF-β",
+"IL-6",
+"IL-4",
+"IL-5"
+],
+"answer": 3,
+"explain": "IL-4 → IgE。",
+"zh": "哪個細胞激素讓 IgM 轉成 IgE？",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "m4b-41",
+"source": "考古 W4 下",
+"num": 41,
+"stem": "Which cytokine, together with the proinflammatory cytokine IL-6, supports the differentiation of IL-17 producing T cells?",
+"options": [
+"IFN-γ",
+"TGF-β",
+"IL-6",
+"IL-4",
+"IL-5 T cell Activation and Cell Cooperation in the Immune Responses 微免考古小隊：郭柏辰、陳竑宇、鄭凱元、林錦基、姚信安 學藝：陳澤宇 授課老師：陳玫潔"
+],
+"answer": 1,
+"explain": "TGF-β＋IL-6 → Th17，之後靠 IL-23 維持。",
+"zh": "和 IL-6 一起促成 Th17 分化的是？",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "mid-y-61",
+"source": "今年期中記題（114 級）",
+"num": 61,
+"stem": "Follicular helper T cell（TFH）所分泌的的細胞激素為何？",
+"options": [
+"IL-21",
+"IL-22",
+"IL-23",
+"IL-27"
+],
+"answer": 0,
+"explain": "Tfh 的招牌是 IL-21，幫生發中心的 B 細胞。",
+"rep": [
+"113 級期中記題 第 52 題"
+],
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "mid-y-64",
+"source": "今年期中記題（114 級）",
+"num": 64,
+"stem": "下列細胞激素何者非由 Th2 分泌？",
+"options": [
+"IL-4",
+"IL-5",
+"IL-12",
+"IL-13"
+],
+"answer": 2,
+"explain": "IL-12 由樹突細胞與巨噬細胞分泌，誘導 Th1。Th2 分泌 IL-4、IL-5、IL-13。",
+"tags": [
+"T 細胞活化與細胞合作"
+]
+},
+{
+"id": "mid-y-70",
+"source": "今年期中記題（114 級）",
+"num": 70,
+"stem": "CD4+的 T 細胞有很多分型,請問會分泌 IL-17 的 CD4+T 細胞有何功能?",
+"options": [
+"殺胞內細菌",
+"清胞外細菌",
+"移除寄生蟲",
+"阻止 T 細胞過度活化"
+],
+"answer": 1,
+"explain": "Th17 分泌 IL-17，召來嗜中性球對付**胞外**細菌與真菌。",
+"rep": [
+"113 級期中記題 第 61 題"
+],
+"tags": [
+"T 細胞活化與細胞合作"
+]
+}
+]

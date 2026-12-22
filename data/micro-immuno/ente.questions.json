@@ -1,0 +1,642 @@
+[
+{
+"id": "m1-14",
+"source": "考古 W1",
+"num": 14,
+"stem": "Of the genus Enterobacteriaceae’s LPS, which portion contains the greatest amount of variation that we can use to distinguish species and strains apart?",
+"options": [
+"Lipid A",
+"Core polysaccharide",
+"O-antigen"
+],
+"answer": 2,
+"explain": "O antigen（O 抗原）變異最大，用來分血清型。Lipid A 最保守，也是毒性來源。",
+"zh": "腸內菌 LPS 的哪一段變異最大，可用來分菌株？",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-1",
+"source": "考古 W6 腸內菌",
+"num": 1,
+"stem": "About family Enterobacteriaceae, which of following description is wrong?",
+"options": [
+"Oxidase negative.",
+"For Salmonella infection, fewer than 100 bacterial cells can be enough to cause an infection.",
+"Uropathogenic E. coli can cause hemolytic uremic syndrome (HUS).",
+"Proteus mirabilis can swarm."
+],
+"answer": [
+1,
+2
+],
+"explain": "*Salmonella* 要約 10⁵ 以上才發病，少於 100 就會病的是 *Shigella*。HUS 是 **EHEC**，不是 UPEC。",
+"any": 1,
+"note": "B、C 都是錯誤敘述，選任一個都算對。",
+"zh": "關於腸內菌科，何者錯誤？",
+"rep": [
+"考古 W7 第 3 題"
+],
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-2",
+"source": "考古 W6 腸內菌",
+"num": 2,
+"stem": "Which of the following bacterial component is gram-negative bacterial endotoxin?",
+"options": [
+"Peptidoglycan",
+"Lipid teichoic acid",
+"Capsule",
+"Lipopolysaccharide"
+],
+"answer": 3,
+"explain": "G(−) 內毒素 = LPS。",
+"zh": "G(−) 菌的內毒素是哪個成分？",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-3",
+"source": "考古 W6 腸內菌",
+"num": 3,
+"stem": "Which of the following enteropathogenic E. coli can cause hemolytic uremic syndrome (HUS)?",
+"options": [
+"Enterotoxigenic E. coli, ETEC",
+"Enterohemorrhagic E. coli, EHEC",
+"Enteropathogenic E. coli, EPEC",
+"Enteroaggregative E. coli, EAEC"
+],
+"answer": 1,
+"explain": "EHEC（O157:H7）的 Shiga-like toxin 傷害腎絲球內皮 → 溶血、血小板低、腎衰竭。",
+"zh": "哪一種致病性大腸桿菌會造成 HUS？",
+"rep": [
+"考古 W6 腸內菌 第 17 題"
+],
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-4",
+"source": "考古 W6 腸內菌",
+"num": 4,
+"stem": "Which of the following is a shiga toxin-producing E. coli?",
+"options": [
+"Enterohemorrhagic E. coli, EHEC",
+"Enteropathogenic E. coli, EPEC",
+"Enteroinvasive E. coli, EIEC",
+"Enterotoxigenic E. coli, ETEC"
+],
+"answer": 0,
+"explain": "EHEC 又叫 STEC。",
+"zh": "何者會產生志賀毒素？",
+"rep": [
+"考古 W7 第 2 題"
+],
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-5",
+"source": "考古 W6 腸內菌",
+"num": 5,
+"stem": "Which of the following toxin resembles Labile toxin of ETEC?",
+"options": [
+"Diphtheria toxin",
+"Stable toxin of ETEC",
+"Cholera toxin",
+"Tetanus toxin"
+],
+"answer": 2,
+"explain": "LT 和霍亂毒素同機轉：活化 Gs → cAMP 上升。ST 是提高 cGMP。",
+"zh": "何者和 ETEC 的 LT 相似？",
+"rep": [
+"考古 W7 第 5 題"
+],
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-6",
+"source": "考古 W6 腸內菌",
+"num": 6,
+"stem": "About Salmonella spp., which of following description is wrong?",
+"options": [
+"Do not contain flagella.",
+"More than 2500 unique serotypes.",
+"Salmonella typhi infection can be diagnosed by Widal’s test.",
+"Associated with raw egg-induced food poisoning."
+],
+"answer": 0,
+"explain": "*Salmonella* 有鞭毛（H 抗原），會動。腸內菌中不動的是 *Shigella* 與 *Klebsiella*。",
+"zh": "關於 Salmonella，何者錯誤？",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-7",
+"source": "考古 W6 腸內菌",
+"num": 7,
+"stem": "Which is the major pathogen for causing plague?",
+"options": [
+"Salmonella typhi",
+"Yersinia pestis",
+"Yersinia enterocolitica",
+"Vibrio parahaemolyticus"
+],
+"answer": 1,
+"explain": "鼠疫 = *Yersinia pestis*，靠鼠蚤傳。",
+"zh": "鼠疫的病原是？",
+"rep": [
+"考古 W7 第 4 題"
+],
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-8",
+"source": "考古 W6 腸內菌",
+"num": 8,
+"stem": "A 65-year-old man develops dysuria（排尿困難）and hematuria（血尿）. A Gram stain of a urine sample shows gram-negative rods. Culture of the urine on EMB agar reveals lactose-negative without evidence of swarming motility. Which one of the following organisms is MOST likely to be the cause of his urinary tract infection?",
+"options": [
+"Streptococcus faecalis",
+"Pseudomonos aeruginosa",
+"Proteus vulgaris",
+"Escherichia coli"
+],
+"answer": 1,
+"explain": "不發酵乳糖、不 swarming 的 G(−) 桿菌泌尿道感染 → *P. aeruginosa*。Proteus 會 swarming；*E. coli* 發酵乳糖。",
+"zh": "65 歲男性泌尿道感染，EMB 上不發酵乳糖、沒有 swarming。最可能是？",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-9",
+"source": "考古 W6 腸內菌",
+"num": 9,
+"stem": "The pathogenesis of which one of the following organisms is MOST likely to involve invasion of the intestinal mucosa?",
+"options": [
+"Vibrio cholera",
+"Shigella sonnei",
+"Enterotoxigenic Escherichia coli",
+"Clostridium botulinum",
+"Bacteroides fragilis"
+],
+"answer": 1,
+"explain": "*Shigella* 會侵入腸黏膜。霍亂與 ETEC 只放毒素，不侵入。",
+"zh": "何者最可能侵入腸黏膜？",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-10",
+"source": "考古 W6 腸內菌",
+"num": 10,
+"stem": "Each of the following statements concerning gram-negative rods is correct EXCEPT:",
+"options": [
+"Escherichia coli is part of the normal flora of the colon; therefore, it does not cause diarrhea.",
+"coli ferments lactose, whereas the enteric pathogens Shigella and Salmonella do not.",
+"Klebsiella pneumoniae, although a cause of pneumonia, is part of the normal flora of the colon.",
+"Proteus species are highly motile organisms that are found in the human colon and cause urinary tract infections.",
+"Salmonella is part of the normal flora in animal but is a pathogen of human."
+],
+"answer": 0,
+"explain": "*E. coli* 是正常菌叢，但 ETEC、EHEC 等株照樣造成腹瀉。",
+"zh": "關於 G(−) 桿菌，何者錯誤？",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-11",
+"source": "考古 W6 腸內菌",
+"num": 11,
+"stem": "Each of the following statements concerning enterotoxins is correct EXCEPT:",
+"options": [
+"Enterotoxins typically cause bloody diarrhea with leukocytes in the stool.",
+"Staphylococcus aureus produces an enterotoxin that causes vomiting and diarrhea.",
+"Vibrio cholera causes cholera by producing an enterotoxin that activates adenylate cyclase.",
+"Escherichia coli enterotoxin activates adenylate cyclase, resulting diarrhea.",
+"Bacillus cereus enterotoxin activates adenylate cyclase, resulting diarrhea."
+],
+"answer": 0,
+"explain": "腸毒素造成的是**水瀉**，沒有白血球。血便加白血球代表侵入或 Shiga toxin。",
+"zh": "關於腸毒素，何者錯誤？",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-12",
+"source": "考古 W6 腸內菌",
+"num": 12,
+"stem": "is frequently implicated in nosocomial infections and is an important cause of community acquired pneumonia in adults.",
+"options": [
+"Escherichia coli",
+"Klebsiella",
+"Salmonella",
+"Proteus"
+],
+"answer": 1,
+"explain": "*Klebsiella pneumoniae*：院內感染，也是社區肺炎病原，莢膜厚、痰像紅醋栗果凍。",
+"zh": "常見於院內感染，也是成人社區型肺炎重要病原的是？",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-13",
+"source": "考古 W6 腸內菌",
+"num": 13,
+"stem": "某國小數十名學童在五日內先後下痢，症狀包括腹瀉、發燒、嘔吐、裡急後重（tenesmus）。其中 十多名患者的糞便中，及該校師生用來洗手的地下水中，分離出一株不發酵乳糖，無運動性之腸 內桿菌科（Enterobacteriaceae）細菌。衛生單位對患者施以家居隔離，清毒地下水，並對全校師生 授予抗生素後，疫情幸未再擴大。下列菌屬中，何者最有可能是造成此次事件的元兇？",
+"options": [
+"埃希氏菌屬（Escherichia）",
+"沙門氏菌屬（Salmonella）",
+"志賀氏菌屬（Shigella）",
+"耶爾辛氏菌屬（Yersinia）"
+],
+"answer": 2,
+"explain": "裡急後重＋不發酵乳糖＋**不動** = *Shigella*。*Salmonella* 會動。",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-14",
+"source": "考古 W6 腸內菌",
+"num": 14,
+"stem": "大腸桿菌（Escherichia coli）所引起各種不同型態的腹瀉症（diarrhea）主要取決於：",
+"options": [
+"共同感染的其他細菌之種類",
+"此菌的體表抗原性",
+"宿主的免疫力",
+"此菌所產生的毒力因素"
+],
+"answer": 3,
+"explain": "同樣是大腸桿菌，帶什麼毒力因子就造成什麼腹瀉。",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-15",
+"source": "考古 W6 腸內菌",
+"num": 15,
+"stem": "一名從越南去美國旅遊的年輕女孩，因原因不明的持續發燒而至當地一家醫院就醫。醫師發現除 了發燒，病人還有肝腫大、腹瀉的症狀，且在其中血液中分離到一株不發酵乳糖的腸內桿菌科 （Enterobacteriaceae）細菌。病人在服用能殺死該菌的抗生素 4 天後，即退燒並出院。此菌最有可 能屬於下列哪種菌屬？",
+"options": [
+"假單胞桿菌屬（Psedomonas）",
+"克雷白氏菌屬（Klebsiella）",
+"變形桿菌屬（Proteus）",
+"沙門氏菌屬（Salmonella）"
+],
+"answer": 3,
+"explain": "持續發燒＋肝腫大＋菌血症＋不發酵乳糖 = 傷寒，*Salmonella* Typhi。",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-16",
+"source": "考古 W6 腸內菌",
+"num": 16,
+"stem": "承上題，下列何者是此疾病的主要感染源？",
+"options": [
+"空調系統",
+"長期帶菌者",
+"地下水",
+"貓狗等寵物"
+],
+"answer": 1,
+"explain": "*S.* Typhi 只感染人，菌藏在膽囊，**長期帶菌者**是主要感染源（傷寒瑪莉）。",
+"note": "原檔答案是 C（地下水）。水是傳播途徑，但感染源是帶菌的人，所以改成 B。考試若遇到請再確認老師的說法。",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-18",
+"source": "考古 W6 腸內菌",
+"num": 18,
+"stem": "會侵入腸壁細胞壁，並進一步擴散至鄰近細胞，造成受侵犯細胞死亡，而破壞大腸黏膜的細菌屬 於下列何屬細菌？",
+"options": [
+"志賀氏菌屬（Shigella）",
+"霍亂弧菌屬（Vibrio）",
+"幽門桿菌屬（Helicobacter）",
+"沙門氏菌屬（Salmonella）"
+],
+"answer": 0,
+"explain": "*Shigella* 進到細胞質後推動 actin，直接鑽到隔壁細胞，造成黏膜潰瘍。",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-19",
+"source": "考古 W6 腸內菌",
+"num": 19,
+"stem": "腸內桿菌科（Enterobacteriaceae）細菌對下列何種醣類的發酵能力，常被用來作為初步鑑定之用？",
+"options": [
+"葡萄糖（glucose）",
+"蔗糖（sucrose）",
+"乳糖（lactose）",
+"阿拉伯糖（arabinose）"
+],
+"answer": 2,
+"explain": "MacConkey 上的顏色看**乳糖**：會發酵的（*E. coli*、*Klebsiella*、*Enterobacter*）呈粉紅。",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-20",
+"source": "考古 W6 腸內菌",
+"num": 20,
+"stem": "All Enterobacteriaceae share all of the following characteristics EXCEPT:",
+"options": [
+"Non-spore forming",
+"Ferment glucose",
+"Gram-positive",
+"Rod-shaped（bacilli）"
+],
+"answer": 2,
+"explain": "腸內菌科是 G(−) 桿菌，不產孢，會發酵葡萄糖，oxidase(−)。",
+"zh": "腸內菌科的共同特徵，何者除外？",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-21",
+"source": "考古 W6 腸內菌",
+"num": 21,
+"stem": "Which of the following about Salmonella is not correct?",
+"options": [
+"The most common sources of human infections are poultry, egg, dairy products and foods prepared on contaminated work surfaces.",
+"They can cross the epithelial cell membrane of intestinal tract, but can’t enter the lymphatic system and blood stream.",
+"They can colonize virtually all animals and cause animal-to-animal spread.",
+"They can enter epithelial cell of intestinal tract from M cell."
+],
+"answer": 1,
+"explain": "*Salmonella* 可進入淋巴與血流，造成傷寒或菌血症。",
+"zh": "關於 Salmonella，何者錯誤？",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m6a-22",
+"source": "考古 W6 腸內菌",
+"num": 22,
+"stem": "Which of the following about Shigella is not correct?",
+"options": [
+"They are not transmitted person to person.",
+"They can cross the epithelial cell membrane of intestinal tract, but can’t enter the lymphatic system and blood stream.",
+"Shigellosis produces a smaller volume of feces, but with blood, mucus and inflammatory cells.",
+"They can enter epithelial cell of intestinal tract from M cell. Enterobacteriaceae 微免考古小隊:蔡昌恩、劉宜瑄、鄭向晴、楊凱淇、吳昕妤 學藝：陳冠宇 授課老師：鍾筱菁"
+],
+"answer": 0,
+"explain": "*Shigella* 就是靠人傳人，10–100 隻就夠。它停在黏膜，很少進血流。",
+"zh": "關於 Shigella，何者錯誤？",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m7-1",
+"source": "考古 W7",
+"num": 1,
+"stem": "Which portion of lipopolysaccharide contains the endotoxin activity？",
+"options": [
+"Lipid A",
+"O antigen",
+"Core polysaccharide",
+"Mannose"
+],
+"answer": 0,
+"explain": "毒性在 Lipid A。O antigen 負責抗原性。",
+"zh": "LPS 的內毒素活性在哪一段？",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m7-6",
+"source": "考古 W7",
+"num": 6,
+"stem": "Which of the following bacteria is associated with food poisoning due to consumption of sea fish？",
+"options": [
+"Vibrio alginolyticus",
+"Vibrio vulnificus",
+"Vibrio parahaemolyticus",
+"Helicobacter pylori"
+],
+"answer": 2,
+"explain": "海產＋食物中毒 = *V. parahaemolyticus*（腸炎弧菌），毒素是耐熱的 Kanagawa hemolysin（TDH）。*V. vulnificus* 主要是傷口感染與敗血症。",
+"zh": "何者和食用海魚的食物中毒有關？",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "m7-21",
+"source": "考古 W7",
+"num": 21,
+"stem": "最常造成尿道感染的細菌為何？",
+"options": [
+"Salmonella. Typhi",
+"Yersinia pestis",
+"Neisseria gonorrhoeae",
+"Escherichia coli"
+],
+"answer": 3,
+"explain": "泌尿道感染約 80% 是 *E. coli*。",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "mid-y-5",
+"source": "今年期中記題（114 級）",
+"num": 5,
+"stem": "腸內桿菌科的抗原(O, H, K)中的K代表的是什麼",
+"options": [
+"莢膜",
+"纖毛",
+"鞭毛",
+"（選項沒有記到）"
+],
+"answer": 0,
+"explain": "K = 莢膜（德文 Kapsel），H = 鞭毛，O = LPS 的 O 抗原。",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "mid-y-37",
+"source": "今年期中記題（114 級）",
+"num": 37,
+"stem": "霍亂毒素（CT)進入腸道上皮細胞後，持續活化gs，而後造成米水樣糞便（Rice-water stool）的分子原因是？",
+"options": [
+"抑制蛋白質合成，造成細胞死亡",
+"抑制鳥苷酸環化酶(GMP cyclase) 活性，降低胞內cGMP含量",
+"持續活化腺苷酸環化酶（AMP cyclase)提高胞內cAMP含量造成鈉離子與水分大量流出細胞膜",
+"直接破壞鈉鉀幫浦"
+],
+"answer": 2,
+"explain": "CT 把 Gs 鎖在活化狀態 → adenylate cyclase 一直開 → cAMP 上升 → Cl⁻ 大量流出，Na⁺ 與水跟著走。",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "mid-y-38",
+"source": "今年期中記題（114 級）",
+"num": 38,
+"stem": "創傷弧菌（Vibrio vulnificus)可經由傷口或是食入受污染海鮮而感染，下列何者為其高死亡風險族群？",
+"options": [
+"氣喘患者",
+"高度近視",
+"長期胃食道逆流患者",
+"慢性肝病（如肝硬化、慢性肝炎）或是血鐵沈積症患者"
+],
+"answer": 3,
+"explain": "*V. vulnificus* 需要鐵。肝病與血鐵沉積症病人血中游離鐵多，死亡率高。",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "mid-113-6",
+"source": "113 級期中記題",
+"num": 6,
+"stem": "出血性大腸桿菌血清型O157:H7，其中H指的是下列何者？",
+"options": [
+"莢膜（capsule）",
+"鞭毛(flagella)",
+"脂多糖（lipopolysaccharide）",
+"核心多糖(core polysaccharide )"
+],
+"answer": 1,
+"explain": "H = 鞭毛，O = O 抗原，K = 莢膜。",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "mid-113-25",
+"source": "113 級期中記題",
+"num": 25,
+"stem": "下列致病性大腸桿菌與其分泌的毒素，何者正確？",
+"options": [
+"Uropathogenic E.coli分泌hemolysin",
+"Enterotoxigenic E.coli分泌shiga toxin",
+"Enterophathogenic E.coli分泌LT toxin",
+"Enteroaggregative E.coli不會產生毒素"
+],
+"answer": 0,
+"explain": "UPEC：P fimbriae ＋ hemolysin。ETEC 是 LT／ST；EPEC 靠 A/E 病灶；EAEC 有 EAST 等毒素。",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "mid-113-26",
+"source": "113 級期中記題",
+"num": 26,
+"stem": "下列有關傷寒型沙門氏菌S. Typhi，何者正確？",
+"options": [
+"主要傳染途徑為糞口傳染（fecal-oral）",
+"感染一週的患者進行血液篩檢，結果可能呈陽性",
+"少部分帶原者無症狀，細菌最後停留在膽囊",
+"近年來皆無本土病例，皆為境外移入"
+],
+"answer": [
+0,
+1,
+2
+],
+"explain": "傷寒靠糞口傳染；第一週血液培養陽性率最高；帶原者的菌藏在膽囊。A、B、C 都正確，台灣仍有本土病例，所以 D 錯。",
+"any": 1,
+"note": "113 級整理的答案是 A。依內容 B、C 也正確，都算對。",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "mid-113-27",
+"source": "113 級期中記題",
+"num": 27,
+"stem": "哪種細菌致病所需的量最小",
+"options": [
+"（選項沒有記到）",
+"Salmonella",
+"Shigella",
+"Yersinia"
+],
+"answer": 2,
+"explain": "*Shigella* 只要 10–100 隻。",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "mid-113-28",
+"source": "113 級期中記題",
+"num": 28,
+"stem": "下列關於鼠疫何者正確",
+"options": [
+"菌名為 Yersinia pestis",
+"致病的原因是吸入受感染老鼠的糞便",
+"如果沒有治療肺炎無法治癒到 100%"
+],
+"answer": 0,
+"explain": "鼠疫由鼠蚤叮咬或飛沫傳染，早期用抗生素可以治好。",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "mid-113-29",
+"source": "113 級期中記題",
+"num": 29,
+"stem": "下列關於弧菌（Vibrio）的敘述何者錯誤？",
+"options": [
+"（A 沒有記到）",
+"（B 沒有記到）",
+"Kanagawa hemolysin 是 Vibrio parahaemolyticus 中的耐熱溶血素",
+"Vibrio vulnificus 只會透過海水感染，不會透過食物感染"
+],
+"answer": 3,
+"explain": "*V. vulnificus* 傷口碰海水、吃生蠔都會感染。",
+"tags": [
+"腸內菌科與弧菌"
+]
+},
+{
+"id": "mn19",
+"source": "依今年共筆出的新題",
+"stem": "下列何者最適合說明為什麼 Shigella 只要很少的菌就能致病？",
+"options": [
+"它的莢膜很厚",
+"它會產生孢子",
+"它較耐胃酸，能活著到達大腸",
+"它在食物中大量繁殖"
+],
+"answer": 2,
+"explain": "能通過胃酸的關卡，少量就夠，所以容易在幼兒園、安養院人傳人。",
+"tags": [
+"腸內菌科與弧菌"
+]
+}
+]

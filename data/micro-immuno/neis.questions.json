@@ -1,0 +1,506 @@
+[
+{
+"id": "m7-7",
+"source": "考古 W7",
+"num": 7,
+"stem": "Which of the following bacteria causes zoonotic disease？",
+"options": [
+"Helicobacter pylori",
+"Campylobacter jejuni",
+"Neisseria meningitides",
+"Salmonella. Typhi"
+],
+"answer": 1,
+"explain": "*C. jejuni* 來自未熟的雞肉。其他三隻都只感染人。",
+"zh": "何者造成人畜共通疾病？",
+"rep": [
+"考古 W7 第 14 題"
+],
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-8",
+"source": "考古 W7",
+"num": 8,
+"stem": "Which of the following infection(s) can be caused by Pseudomonas aeruginosa？",
+"options": [
+"Urinary tract infection",
+"Wound and bum infection",
+"Respiratory tract infection",
+"All of the above"
+],
+"answer": 3,
+"explain": "綠膿桿菌是伺機菌：泌尿道、燒傷與傷口、呼吸道都可以。",
+"zh": "綠膿桿菌可造成哪些感染？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-9",
+"source": "考古 W7",
+"num": 9,
+"stem": "Which is the major bacterial components for generating Neisseria meningitidis vaccine？",
+"options": [
+"Lipooligosaccharide",
+"Flagella",
+"Polysaccharide capsule",
+"Pili"
+],
+"answer": 2,
+"explain": "腦膜炎雙球菌疫苗用**莢膜**多醣。B 型莢膜像人體的 sialic acid，抗原性差，要改用蛋白質疫苗。",
+"zh": "腦膜炎雙球菌疫苗的主要成分？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-10",
+"source": "考古 W7",
+"num": 10,
+"stem": "Which of the following is not the virulent factor of Neisseria gonorrhoeae？",
+"options": [
+"Protein II",
+"Lipooligosaccharide",
+"Flagella",
+"IgA1 protease"
+],
+"answer": 2,
+"explain": "*Neisseria* 沒有鞭毛。淋球菌靠 pili、Opa（protein II）、Por、Rmp、LOS、IgA protease。",
+"zh": "何者不是淋病雙球菌的毒力因子？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-11",
+"source": "考古 W7",
+"num": 11,
+"stem": "What enzyme in Helicobacter pylori can be used for diagnosis of Helicobacter pylori infection？",
+"options": [
+"Oxidase",
+"Urease",
+"Catalase",
+"Protease"
+],
+"answer": 1,
+"explain": "Urease（尿素酶）把尿素變成氨與 CO₂，可中和胃酸，也是 urea breath test 的原理。",
+"zh": "H. pylori 的哪個酵素可用於診斷？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-12",
+"source": "考古 W7",
+"num": 12,
+"stem": "Which of the following is not the virulence of Pseudomonas aeruginosa？",
+"options": [
+"Pyocyanin",
+"Multiple drug resistance",
+"Exotoxin A",
+"Spore forming"
+],
+"answer": 3,
+"explain": "綠膿桿菌不產孢子。",
+"zh": "何者不是綠膿桿菌的毒力特性？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-15",
+"source": "考古 W7",
+"num": 15,
+"stem": "The followings are the virulence factors of Neisseria meningitides. Except？",
+"options": [
+"Lipooligosaccharide",
+"Capsule",
+"IgA1 protease",
+"Opa proteins"
+],
+"answer": 3,
+"explain": "題目認定 Opa 是淋球菌的特徵；腦膜炎雙球菌靠莢膜、LOS、IgA protease、pili。",
+"note": "實際上腦膜炎雙球菌也有 Opa 蛋白，這題依講義的分法作答。",
+"zh": "腦膜炎雙球菌的毒力因子，何者除外？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-16",
+"source": "考古 W7",
+"num": 16,
+"stem": "Which of following statement about Pseudomonas aeruginosa is False？",
+"options": [
+"An aerobic Gram negative rod",
+"The major pathogen for causing pneumonia in the patients with cystic fibrosis",
+"Pyocyanin is one of major toxins produced by P. aeruginosa",
+"Exoenzyme S in P. aeruginosa is a protein synthesis inhibitor"
+],
+"answer": 3,
+"explain": "抑制蛋白質合成的是 **Exotoxin A**（ADP 核糖化 EF-2，同白喉毒素）。Exoenzyme S 由 T3SS 注入，破壞細胞骨架。",
+"zh": "關於綠膿桿菌，何者錯誤？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-17",
+"source": "考古 W7",
+"num": 17,
+"stem": "Which of following statement about Helicobacter pylori is True？",
+"options": [
+"A zoonotic pathogen",
+"One of the major pathogens for causing Guillain-Barre syndrome",
+"Vacuolating cytotoxin A (VacA) is one of virulence factor for causing tissue damage",
+"The noninvasive test for the diagnosis of H. pylori infection is detecting bacterial catalase enzyme"
+],
+"answer": 2,
+"explain": "VacA 在胃上皮造成空泡。Guillain-Barré 是 *C. jejuni*；非侵入檢查驗的是 **urease**。",
+"zh": "關於 H. pylori，何者正確？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-18",
+"source": "考古 W7",
+"num": 18,
+"stem": "Infertility is one of the important complications in the patients with infection of",
+"options": [
+"Measles",
+"Gonorrhea",
+"Genital Herpes",
+"Chronic pyelonephritis",
+"Varicella zoster virus"
+],
+"answer": 1,
+"explain": "淋病往上走到輸卵管 → PID → 不孕、子宮外孕。",
+"zh": "哪個感染的重要併發症是不孕？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-19",
+"source": "考古 W7",
+"num": 19,
+"stem": "Pelvic inflammatory disease and tubo ovarian abscess in female patients are usually caused by",
+"options": [
+"Cytomegalovirus",
+"Herpes simplex virus",
+"coli",
+"Streptococcus",
+"Gonorrhea"
+],
+"answer": 4,
+"explain": "PID 與輸卵管卵巢膿瘍：淋球菌與披衣菌為主。",
+"zh": "PID 與輸卵管卵巢膿瘍通常由什麼造成？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-20",
+"source": "考古 W7",
+"num": 20,
+"stem": "Neisseria gonorrhoeae 的 pili 是最重要的致病因子，下列敘述何者正確？",
+"options": [
+"藉由基因重組方式產生不同抗原性的 pili，稱之為 pili phase variation",
+"藉由 slipped-strand mispairing 的機制，使 Neisseria gonorrhoeae 不產生 pili",
+"藉由基因重組的方式產生 L-form pili，稱之為 pili antigenic variation",
+"以上皆是"
+],
+"answer": 1,
+"explain": "Slipped-strand mispairing → 開或關（**phase** variation）。基因重組換成不同樣子 → **antigenic** variation。A、C 把兩個名詞對調了。",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-22",
+"source": "考古 W7",
+"num": 22,
+"stem": "下列何種細菌在微需氧（microaerophilic）環境下才可生長？",
+"options": [
+"Aeromonas hydrophila",
+"Helicobacter pylori",
+"Vibrio parahaemolyticus",
+"Escherichia coli"
+],
+"answer": 1,
+"explain": "*Helicobacter* 與 *Campylobacter* 是微需氧菌。",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-23",
+"source": "考古 W7",
+"num": 23,
+"stem": "All Neisseriaceae share all of the following characteristics EXCEPT：",
+"options": [
+"Residents of mucous membranes of warm-blooded animals",
+"Gram-positive diplococcic",
+"Two primary human pathogens are Neisseria gonorrhoeae and Neisseria meningitidis",
+"Pathogenic species require enriched complex media and CO2"
+],
+"answer": 1,
+"explain": "*Neisseria* 是 G(**−**) 雙球菌，腎豆狀。",
+"zh": "奈瑟氏菌科的共同特徵，何者除外？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-24",
+"source": "考古 W7",
+"num": 24,
+"stem": "Which of the followings about Neisseria gonorrhoeae is NOT correct？",
+"options": [
+"Does not survive more than 1-2 hours in environment",
+"In top 5 STDs（Sexually Transmitted Diseases）",
+"Virulence factors are pili and IgM protease",
+"Infected newborns may suffer from blindness"
+],
+"answer": 2,
+"explain": "它有的是 **IgA** protease。",
+"zh": "關於淋病雙球菌，何者錯誤？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-25",
+"source": "考古 W7",
+"num": 25,
+"stem": "Which of the followings about Neisseria meningitidis is NOT correct？",
+"options": [
+"Human is common reservoir in nasopharynx",
+"High risk individuals are children ages 6 months to 3 years",
+"Virulence factors are fimbriae, capsule and endotoxin",
+"Bacteria cannot enter bloodstream"
+],
+"answer": 3,
+"explain": "腦膜炎雙球菌會進血流，造成菌血症、紫斑、Waterhouse-Friderichsen 症候群。",
+"zh": "關於腦膜炎雙球菌，何者錯誤？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-26",
+"source": "考古 W7",
+"num": 26,
+"stem": "Which of the followings about Pseudomonas aeruginosa is NOT correct？",
+"options": [
+"They are gram-negative rods with a single polar flagellum",
+"Many strains produce water soluble pigments",
+"Frequent contamination of ventilators, IV solutions and anesthesia equipment",
+"Sensitive to soaps, dyes, quaternary ammonium disinfectants, drugs and drying"
+],
+"answer": 3,
+"explain": "綠膿桿菌對清潔劑、四級銨、許多抗生素都**有抗性**，所以才會在醫院到處長。",
+"zh": "關於綠膿桿菌，何者錯誤？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-27",
+"source": "考古 W7",
+"num": 27,
+"stem": "Helicobacter pylori：",
+"options": [
+"Is the presumed cause of colon cancer",
+"Is the cause of most cases of acute food poisoning in the U.S.",
+"Is the cause of about 90% of peptic ulcers in the U.S.",
+"Is urease-negative"
+],
+"answer": 2,
+"explain": "*H. pylori* 造成多數消化性潰瘍（十二指腸潰瘍約 90%）。它和**胃**癌有關，urease(+)。",
+"zh": "關於 H. pylori，何者正確？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-28",
+"source": "考古 W7",
+"num": 28,
+"stem": "Which is the most common opportunity infection in HIV-infected individuals globally？",
+"options": [
+"Mycobacterium tuberculosis",
+"Haemophilus influenza",
+"Pseudomonas aeruginosa",
+"Acinetobacter baumannii"
+],
+"answer": 0,
+"explain": "全球 HIV 感染者最常見、最致命的伺機感染是結核。",
+"zh": "全球 HIV 感染者最常見的伺機感染是？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-29",
+"source": "考古 W7",
+"num": 29,
+"stem": "Each of the following statements concerning gonorrhea is correct EXCEPT：",
+"options": [
+"Infection in men is more frequently symptomatic than in women",
+"A presumptive diagnosis can be made by finding gram-negative kidney-bean-shaped diplococci within neutrophils in a urethral discharge",
+"The definitive diagnosis can be made by detecting at least a 4-fold rise in antibody titer to N. gonorrhoeae"
+],
+"answer": 2,
+"explain": "淋病靠塗片、培養、NAAT 確診，不看抗體上升。男性比較容易有症狀。",
+"zh": "關於淋病，何者錯誤？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-30",
+"source": "考古 W7",
+"num": 30,
+"stem": "Infection by which of the following does NOT typically cause life-threatening illness？",
+"options": [
+"Shigella",
+"Campylobacter jejuni",
+"Clostridium botulinum",
+"Salmonella"
+],
+"answer": 1,
+"explain": "*Campylobacter* 腸炎多半自己會好。",
+"zh": "何者通常不會致命？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-32",
+"source": "考古 W7",
+"num": 32,
+"stem": "Which is incorrect regarding colonizing with Helicobacter pylori？",
+"options": [
+"Colonization is likely to affect the level of acid secretion in the stomach",
+"The risk of gastric adenocarcinoma is increased in a person with a duodenal ulcer",
+"Helicobacter pylori persist for life of a person",
+"Helicobacter pylori can be detected by rapid conversion of ingest urea to CO2"
+],
+"answer": 1,
+"explain": "有十二指腸潰瘍的人胃酸多，胃癌風險反而**較低**。胃癌高風險是胃體發炎、胃酸變少的人。",
+"zh": "關於 H. pylori 定殖，何者錯誤？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "m7-33",
+"source": "考古 W7",
+"num": 33,
+"stem": "Which of the following statements is NOT accurate regarding the diagnosis of Helicobacter pylori infection？",
+"options": [
+"Breath tests and stool tests can aid in diagnosis",
+"Culture can be problematic and unreliable as a diagnostic tool",
+"Histology is the “gold standard” of diagnosis",
+"Serology should be a first-line diagnostic tool in low-prevalence areas Neisseria & (Campylobacter) & Helicobacter & Pseudomonas"
+],
+"answer": 3,
+"explain": "抗體在治好後還會存在，低盛行率地區容易偽陽性，所以血清不當第一線。首選是呼氣或糞便抗原。",
+"zh": "關於 H. pylori 的診斷，何者不正確？",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "mid-y-23",
+"source": "今年期中記題（114 級）",
+"num": 23,
+"stem": "關於奈瑟氏菌屬，下列敘述何者錯誤？",
+"options": [
+"淋病雙球菌與腦膜炎雙球菌現今皆有疫苗可預防。",
+"為革蘭氏陰性菌，且 catalase (+)。",
+"腦膜炎雙球菌具有厚的多醣莢膜。",
+"奈瑟氏菌屬具有 IgA protease。"
+],
+"answer": 0,
+"explain": "淋病目前**沒有**專用的核准疫苗，因為 pili 與 Opa 一直變。腦膜炎雙球菌才有疫苗。",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "mid-y-40",
+"source": "今年期中記題（114 級）",
+"num": 40,
+"stem": "幽門螺旋桿菌的細胞毒素基因會強烈誘導胃上皮細胞分泌何種發炎物質，進而趨化大量嗜中性球浸潤？",
+"options": [
+"IFN-γ",
+"TGF-β",
+"IL-8",
+"EPO"
+],
+"answer": 2,
+"explain": "CagA 經 T4SS 注入胃上皮，誘發 **IL-8**，吸引嗜中性球。",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "mid-y-41",
+"source": "今年期中記題（114 級）",
+"num": 41,
+"stem": "綠膿桿菌在CF患者肺部長期慢性感染時，會過量分泌何種物質形成厚黏液型態及生物膜？",
+"options": [
+"幾丁質",
+"褐藻速",
+"玻尿酸",
+"肝素"
+],
+"answer": 1,
+"explain": "Alginate（褐藻膠）讓菌落變黏稠（mucoid），形成 biofilm，抗生素與吞噬細胞都進不去。",
+"note": "選項「褐藻速」應為褐藻膠（alginate）。",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "mid-113-30",
+"source": "113 級期中記題",
+"num": 30,
+"stem": "綠膿桿菌（Pseudomonas aeruginosa）的 alginate 有什麼作用？",
+"options": [
+"生物膜間質（biofilm matrix）",
+"分解蛋白質",
+"形成超氧化體",
+"抑制蛋白質合成"
+],
+"answer": 0,
+"explain": "Alginate 是 biofilm 的基質。",
+"note": "記題寫 alginase，但 alginase 是分解 alginate 的酵素，題意應是 alginate。",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+},
+{
+"id": "mid-113-35",
+"source": "113 級期中記題",
+"num": 35,
+"stem": "關於h pylori 的敘述何者正確",
+"options": [
+"絕對厭氧",
+"常因攝食未煮熟的雞鴨豬牛而傳染",
+"會引發巴利氏症候群（Guillain-Barré syndrome，GBS）",
+"具有端從鞭毛所以有高移動性"
+],
+"answer": 3,
+"explain": "*H. pylori* 微需氧、一端多根鞭毛、人傳人。食物未熟與 GBS 是 *Campylobacter*。",
+"tags": [
+"奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌"
+]
+}
+]

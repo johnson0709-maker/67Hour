@@ -1,0 +1,675 @@
+[
+{
+"id": "m5a-1",
+"source": "考古 W5 葡萄球菌上",
+"num": 1,
+"stem": "關於 Staphylococcus aureus 的特徵，下列何者錯誤？",
+"options": [
+"Gram-Positive Cocci",
+"菌落會產生溶血",
+"Catalase-Positive",
+"the Fab Domain"
+],
+"answer": 3,
+"explain": "Fab domain 是抗體的構造。*S. aureus* 是 G(+) 球菌、β 溶血、catalase(+)、coagulase(+)。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5a-2",
+"source": "考古 W5 葡萄球菌上",
+"num": 2,
+"stem": "下列關於 Streptococcus pneumoniae 的敘述，何者錯誤？",
+"options": [
+"會產生 Capsule，且為重要致病因子",
+"又稱 Pneumococcus，是引發肺炎的致病菌，透過接觸醫療院所而感染到",
+"常被感染的高危險群為嬰幼兒及大於 60 歲長者",
+"是革蘭氏陽性球菌，常呈現雙球菌型態"
+],
+"answer": 1,
+"explain": "肺炎鏈球菌平常就住在鼻咽，多是**內源性**社區感染。院內常見的是 CoNS、腸球菌。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5a-3",
+"source": "考古 W5 葡萄球菌上",
+"num": 3,
+"stem": "下列有關 Staphylococcus aureus 毒素的敘述，何者錯誤？",
+"options": [
+"β-Toxin 會分解 Membrane 磷脂質構造而破壞細胞",
+"γ-Toxin 為 Cytotoxin，會在人體細胞膜形成孔洞而破壞細胞",
+"Enterotoxin 具熱不穩定性，主要會引起細菌性中毒",
+"TSST-1 是 Superantigen，嚴重的時候會引起系統性休克"
+],
+"answer": 2,
+"explain": "Staphylococcal enterotoxin **耐熱**，加熱食物也去不掉。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5a-4",
+"source": "考古 W5 葡萄球菌上",
+"num": 4,
+"stem": "下列有關 Scarlet fever 的敘述，何者錯誤？",
+"options": [
+"是 Group A Streptococci 引發咽喉炎之併發症",
+"臨床上可見病患口腔中產生 Strawberry Tongue",
+"臨床上可見病患皮膚上產生 Pastia’s Lines",
+"是由細菌感染之噬菌體溶解細菌後，釋放出 Pyrogenic Exotoxin 所造成"
+],
+"answer": 3,
+"explain": "猩紅熱毒素（SpeA）的基因由噬菌體帶進細菌，是**溶原性**狀態下由細菌表現，不是把細菌裂解後釋出。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5a-5",
+"source": "考古 W5 葡萄球菌上",
+"num": 5,
+"stem": "某產婦分娩時發生早期破水，且產程長達 30 小時，胎兒出生 1 周後發現罹患腦膜炎，腦脊髓液檢 體培養出觸媒（Catalase）陰性之革蘭氏陽性球菌，在血液瓊脂平板上菌落呈現β溶血，且 CAMP 試驗為陽性。此新生兒最可能感染哪一種病原菌？",
+"options": [
+"Staphylococcus aureus",
+"Streptococcus pyogenes",
+"Enterococcus faecalis",
+"Streptococcus agalactiae"
+],
+"answer": 3,
+"explain": "早期破水＋新生兒腦膜炎＋catalase(−)＋β 溶血＋CAMP(+) = *S. agalactiae*（GBS）。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5a-6",
+"source": "考古 W5 葡萄球菌上",
+"num": 6,
+"stem": "下列何者非葡萄球菌菌種（Staphylococcus Species）所造成的主要疾病？",
+"options": [
+"食物中毒（Food Poisoning）",
+"膿皰瘡（Impetigo）",
+"皮膚燙傷樣綜合症（Scalded Skin Syndrome）",
+"胃潰瘍（Gastric Ulcer）"
+],
+"answer": 3,
+"explain": "胃潰瘍主要是 *H. pylori*。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5a-7",
+"source": "考古 W5 葡萄球菌上",
+"num": 7,
+"stem": "糞腸球菌（Enterococcus faecalis）最有可能引發下列哪種疾病？",
+"options": [
+"肺炎（Pneumonia）",
+"腦膜炎（Meningitis）",
+"食物中毒（Food Poisoning）",
+"泌尿道感染（Urinary Tract Infection）"
+],
+"answer": 3,
+"explain": "腸球菌：泌尿道感染、心內膜炎、腹腔感染，多為院內感染。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5a-8",
+"source": "考古 W5 葡萄球菌上",
+"num": 8,
+"stem": "金黃色葡萄球菌（Staphylococcus aureus）最不可能產生下列何種酵素？",
+"options": [
+"玻尿酸酶（Hyaluronidase）",
+"纖溶酶（Fibrinolysin）",
+"凝固酶（Coagulase）",
+"C5a 蛋白酶（C5a Peptidase）"
+],
+"answer": 3,
+"explain": "C5a peptidase 是**化膿性鏈球菌**用來切掉 C5a、減少白血球聚集的。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5a-9",
+"source": "考古 W5 葡萄球菌上",
+"num": 9,
+"stem": "有關 A 型鏈球菌（Group A Streptococci）之溶血素 O（Streptolysin O）的敘述，下列何者錯誤？",
+"options": [
+"對氧氣敏感（Oxygen-Labile）",
+"其所引起的抗體（ASO）之效價，是診斷鏈球菌咽喉炎所引起的風濕熱（Rheumatic Fever）的 重要依據",
+"在此細菌所引起的膿皮症（Pyoderma）病患中容易測得高效價的抗體（ASO）",
+"與肺炎鏈球菌（S. pneumoniae）所產生之對氧氣敏感的毒素之抗原性有關"
+],
+"answer": 2,
+"explain": "皮膚的膽固醇會抑制 streptolysin O，所以**皮膚**感染的 ASO 不會高。皮膚感染改驗 anti-DNase B。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5a-10",
+"source": "考古 W5 葡萄球菌上",
+"num": 10,
+"stem": "下列哪一項是 Streptococcus pyogenes 的 Superantigen？",
+"options": [
+"M-Protein",
+"F-Protein",
+"Heat-Labile Toxin（SpeA）",
+"Streptolysin S"
+],
+"answer": 2,
+"explain": "SpeA（化膿性外毒素）是超級抗原，也造成猩紅熱與鏈球菌毒性休克。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5a-11",
+"source": "考古 W5 葡萄球菌上",
+"num": 11,
+"stem": "肺炎鏈球菌（Streptococcus pneumoniae）能對青黴素（Penicillin）產生抗性，主要是因下列何者？",
+"options": [
+"產生青黴素分解酶（Penicillinase）",
+"青黴素結合蛋白質（Penicillin-Binding Protein）改變",
+"阻擋青黴素進入菌體",
+"細胞壁結構改變 Staphylococcus, Streptococcus, & Enterococcus Part I 組長：甯泰翔 勘誤組員：全體組員 學藝：陳澤宇 授課老師：鍾筱菁"
+],
+"answer": 1,
+"explain": "肺炎鏈球菌靠改變 PBP。葡萄球菌才有 penicillinase；MRSA 則是 mecA 做出 PBP2a。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-1",
+"source": "考古 W5 葡萄球菌下",
+"num": 1,
+"stem": "A 10-year-old child develops glomerulonephritis a week after he was treated for a sore throat. What is the causal agent and this agent is identified by serotyping of the",
+"options": [
+"Streptococcus agalactiae／capsule",
+"Streptococcus pyogenes／M protein",
+"Streptococcus mutans／OM proteins",
+"Streptococcus epidermidis／pili",
+"Streptococcus aureus／teichoic acids"
+],
+"answer": 1,
+"explain": "喉嚨痛後腎絲球腎炎 = GAS，依 **M protein** 分型。",
+"zh": "10 歲兒童喉嚨痛治療後一週得腎絲球腎炎。病原和用來分型的抗原是？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-2",
+"source": "考古 W5 葡萄球菌下",
+"num": 2,
+"stem": "A 60-year-old woman is hospitalized following a stroke and develops a high-grade fever with chills. She is catheterized due to urine incontinence and receives cephalosporin for treatment of pneumonia. Blood cultures and Gram stain are performed by the laboratory. Organisms isolated are catalase-negative gram- positive cocci that are capable of growth in 6.5% sodium chloride and resistant to. Vancomycin. Which of the following is the most likely causal agent?",
+"options": [
+"Enterococcus faecium",
+"Staphylococcus aureus",
+"Staphylococcus epidermidis",
+"Streptococcus pyogenes",
+"Viridans streptococci"
+],
+"answer": 0,
+"explain": "catalase(−)、可長在 6.5% NaCl、vancomycin 抗藥 = VRE，最多是 *E. faecium*。",
+"zh": "60 歲中風女性裝導尿管後高燒，血液培養出 catalase(−) G(+) 球菌，可長在 6.5% NaCl、對 vancomycin 抗藥。最可能是？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-4",
+"source": "考古 W5 葡萄球菌下",
+"num": 4,
+"stem": "Bacteria can colonize at different sites of the human body. Which of the following pairs of a bacterium and its natural habitat is TRUE? ① Skin−Staphylococcus aureus ② Oropharynx− Streptococcus pyogenes ③ Large intestine−Enterococcus faecalis ④ Mouth− Viridans streptococci",
+"options": [
+"①②",
+"②③",
+"③④",
+"②③④",
+"①②③④"
+],
+"answer": 4,
+"explain": "皮膚／鼻腔：*S. aureus*；口咽：GAS；大腸：腸球菌；口腔：草綠色鏈球菌。全對。",
+"zh": "細菌與其自然棲地的配對，哪些正確？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-5",
+"source": "考古 W5 葡萄球菌下",
+"num": 5,
+"stem": "Staphylococcus food poisoning is caused by",
+"options": [
+"Ingestion of preformed exotoxin",
+"Colonization of a mucosal surface followed by the production of endotoxin.",
+"Colonization of a wound or abscess followed by local exotoxin production.",
+"All of the above"
+],
+"answer": 0,
+"explain": "吃進**已經做好的**毒素，所以幾小時就發作，也不發燒。",
+"zh": "葡萄球菌食物中毒的原因？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-6",
+"source": "考古 W5 葡萄球菌下",
+"num": 6,
+"stem": "Each of the following statements about the classification of Streptococci is correct except",
+"options": [
+"Pneumococci（Streptococcus pneumonia）and the Viridans streptococci can be differentiated by the bile solubility and their susceptibility to optochin",
+"Viridans streptococci are identified by Lancefield grouping, which is based on the C carbohydrate in the cell well",
+"Pneumococci and the Viridans streptococci are all alpha-hemolytic"
+],
+"answer": 1,
+"explain": "Lancefield 依細胞壁 C carbohydrate 分群，主要用在 **β 溶血**菌。草綠色鏈球菌多半分不出群。",
+"zh": "關於鏈球菌的分類，何者錯誤？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-7",
+"source": "考古 W5 葡萄球菌下",
+"num": 7,
+"stem": "The coagulase test can be used to differentiate",
+"options": [
+"Pneumococci (Streptococcus pneumonia)",
+"Staphylococcus aureus from Staphylococcus epidermidis",
+"Streptococcus pyogenes from Streptococcus viridans",
+"Streptococcus pyogenes from Staphylococcus epidermidis"
+],
+"answer": 1,
+"explain": "Coagulase：*S. aureus* (+)，*S. epidermidis* (−)。葡萄球菌和鏈球菌之間用 catalase 分。",
+"zh": "Coagulase 試驗可以區分什麼？",
+"rep": [
+"今年期中記題（114 級） 第 17 題"
+],
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-8",
+"source": "考古 W5 葡萄球菌下",
+"num": 8,
+"stem": "Viridans streptococci commonly cause",
+"options": [
+"Pneumonia",
+"Meningitis",
+"Subacute endocarditis",
+"Otitis media"
+],
+"answer": 2,
+"explain": "草綠色鏈球菌：亞急性心內膜炎（已有瓣膜病變者拔牙後）、蛀牙（*S. mutans*）。",
+"zh": "草綠色鏈球菌常造成？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-9",
+"source": "考古 W5 葡萄球菌下",
+"num": 9,
+"stem": "The symptoms in scarlet fever are due to",
+"options": [
+"Streptolysin",
+"Coagulase",
+"Pyrogenic toxin",
+"Alpha toxin"
+],
+"answer": 2,
+"explain": "Pyrogenic（erythrogenic）exotoxin 造成紅疹與草莓舌。",
+"zh": "猩紅熱的症狀由什麼造成？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-10",
+"source": "考古 W5 葡萄球菌下",
+"num": 10,
+"stem": "The most severe Streptococcal diseases are caused by",
+"options": [
+"Group A Streptococci",
+"Group B Streptococci",
+"Group C Streptococci",
+"Pneumococci"
+],
+"answer": 0,
+"explain": "GAS：壞死性筋膜炎、毒性休克、風濕熱、腎炎。",
+"zh": "最嚴重的鏈球菌疾病由誰引起？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-11",
+"source": "考古 W5 葡萄球菌下",
+"num": 11,
+"stem": "All of the following are clinical diseases of suppurative streptococcal infection except",
+"options": [
+"Pharyngitis",
+"Scarlet fever",
+"Necrotizing fasciitis",
+"Acute glomerulonephritis (AGN)"
+],
+"answer": 3,
+"explain": "AGN 與風濕熱是**非化膿性**後遺症，靠免疫反應造成，病灶裡沒有細菌。",
+"zh": "化膿性鏈球菌感染的臨床疾病，何者除外？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-12",
+"source": "考古 W5 葡萄球菌下",
+"num": 12,
+"stem": "A hospitalized elderly with an indwelling catheter develops an urinary tract infection (UTI). The laboratory test detects gram-positive bacteria. Which of the following is the most probable cause",
+"options": [
+"Staphylococcus aureus",
+"Streptococcus pyogenes",
+"Streptococcus agalactiae",
+"Staphylococcus epidermidis"
+],
+"answer": 3,
+"explain": "住院＋導管＋G(+) → CoNS（*S. epidermidis*），靠 biofilm 黏在塑膠上。",
+"note": "實際臨床上導尿管感染的 G(+) 菌以腸球菌最多，但選項沒有，所以選 D。",
+"zh": "住院老人留置導尿管後泌尿道感染，檢出 G(+) 菌，最可能是？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-13",
+"source": "考古 W5 葡萄球菌下",
+"num": 13,
+"stem": "Which of the following virulence factors is NOT produced by S. aureus?",
+"options": [
+"Exfoliative toxin",
+"IgA protease",
+"DNase",
+"Enterotoxin A"
+],
+"answer": 1,
+"explain": "IgA protease：*S. pneumoniae*、*Neisseria*、*H. influenzae*。*S. aureus* 沒有。",
+"zh": "何者不是 S. aureus 的毒力因子？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-14",
+"source": "考古 W5 葡萄球菌下",
+"num": 14,
+"stem": "Which of the following link between the disease and its infectious agent is WRONG?",
+"options": [
+"Toxic shock syndrome−S. aureus",
+"Bacterial pharyngitis−S. agalactiae",
+"Bacterial pneumonia−S. pneumoniae",
+"Subacute endocarditis−S. mitis"
+],
+"answer": 1,
+"explain": "細菌性咽炎是 *S. pyogenes*。*S. agalactiae* 是新生兒腦膜炎。",
+"zh": "疾病與病原的配對，何者錯誤？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-15",
+"source": "考古 W5 葡萄球菌下",
+"num": 15,
+"stem": "Streptococcus genus can be classified into several groups by Lancefield methods. Which bacterial structure is targeted in this methodology?",
+"options": [
+"Carbohydrate in cell wall",
+"Peptidoglycan in cell wall",
+"Phospholipid in cell wall",
+"Teichoic acids in cell wall"
+],
+"answer": 0,
+"explain": "Lancefield 看細胞壁的 C 醣類。",
+"zh": "Lancefield 分類依據哪個構造？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-16",
+"source": "考古 W5 葡萄球菌下",
+"num": 16,
+"stem": "Bacteria can colonize at different sites of the human body. Which of the following pairs of bacteria and its normal location is NOT correct?",
+"options": [
+"Nasal−S. aureus",
+"Oropharynx−S. pyogenes",
+"Skin−E. faecalis",
+"Throat−S. pneumonia"
+],
+"answer": 2,
+"explain": "*E. faecalis* 住在大腸，不在皮膚。",
+"zh": "細菌與正常位置的配對，何者錯誤？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-17",
+"source": "考古 W5 葡萄球菌下",
+"num": 17,
+"stem": "What is the antigen used to develop vaccines to prevent the presence of bacterial pneumonia in elder people or infants?",
+"options": [
+"Capsule",
+"M-protein",
+"Toxins",
+"Pili"
+],
+"answer": 0,
+"explain": "肺炎鏈球菌疫苗用**莢膜**多醣。嬰兒要用結合型（PCV），因為嬰兒對純多醣反應差。",
+"zh": "預防老人與嬰兒細菌性肺炎的疫苗抗原是？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-18",
+"source": "考古 W5 葡萄球菌下",
+"num": 18,
+"stem": "A 10-year-old child develops pneumonia. The organisms isolated from the sputum are gram-positive cocci that are alpha hemolytic on blood agar and sensitive to optochin. What is the causal agent and which structure of the causal agent provides protection against phagocytosis?",
+"options": [
+"Catalase",
+"Capsule",
+"Coagulase",
+"M protein",
+"Teichoic acid"
+],
+"answer": 1,
+"explain": "α 溶血＋optochin 敏感 = 肺炎鏈球菌，抗吞噬靠莢膜。",
+"zh": "10 歲兒童肺炎，痰中為 α 溶血、optochin 敏感的 G(+) 球菌。它靠什麼抗吞噬？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "m5b-19",
+"source": "考古 W5 葡萄球菌下",
+"num": 19,
+"stem": "Which of the following pairs between a disease and its infectious agent is FALSE? ① Toxic shock syndrome−Streptococcus saprophyticus ② Neonatal meningitis−Streptococcus agalactiae ③ Bacterial pharyngitis−Streptococcus aureus ④ Subacute endocarditis−Streptococcus mitis ⑤ Necrotizing fasciitis−Streptococcus pyogenes",
+"options": [
+"①③",
+"②③④",
+"①④⑤",
+"①③④",
+"①②⑤"
+],
+"answer": 0,
+"explain": "① 毒性休克是 *S. aureus*；③ 細菌性咽炎是 *S. pyogenes*。這兩個錯。",
+"zh": "疾病與病原的配對，哪些錯誤？",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "mid-y-17",
+"source": "今年期中記題（114 級）",
+"num": 17,
+"stem": "臨床及實驗室如何區分金黃色葡萄球菌（Staphylococcus aureus）及表皮葡萄球菌（Staphylococcus epidermidis）？",
+"options": [
+"Catalase 試驗",
+"Coagulase 試驗",
+"Optochin 感受性試驗",
+"Bacitracin 感受性試驗"
+],
+"answer": 1,
+"explain": "Coagulase：*S. aureus* 陽性。Catalase 兩個都陽性，分不出來。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "mid-y-18",
+"source": "今年期中記題（114 級）",
+"num": 18,
+"stem": "下列關於金黃色葡萄球菌毒力因子的敘述，何者錯誤？",
+"options": [
+"Protein A：可結合 IgG Fc。",
+"Coagulase：可將纖維蛋白原轉為纖維蛋白，包覆菌體。",
+"Panton–Valentine leukocidin：可在宿主細胞膜上打洞（pore），破壞白血球，與社區型 MRSA（CA-MRSA）造成的壞死性肺炎相關。",
+"燙傷樣皮膚症候群（SSSS）：新生兒皮膚剝落，水泡液可培養出大量金黃色葡萄球菌。"
+],
+"answer": 3,
+"explain": "SSSS 是毒素（exfoliative toxin）經血流到皮膚，**水泡液是無菌的**。大皰性膿痂疹的水泡才養得出菌。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "mid-y-20",
+"source": "今年期中記題（114 級）",
+"num": 20,
+"stem": "化膿性鏈球菌感染引起腎臟發炎，下列敘述何者正確？",
+"options": [
+"抗原抗體複合物沉積在腎臟，補體引起發炎。",
+"細菌經血流直接入侵腎臟。",
+"溶血素 O 直接溶解腎臟細胞。",
+"細菌引起膿瘍。"
+],
+"answer": 0,
+"explain": "鏈球菌後腎炎是免疫複合物沉積（第三型過敏），腎臟裡沒有活菌。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "mid-y-21",
+"source": "今年期中記題（114 級）",
+"num": 21,
+"stem": "下列關於肺炎鏈球菌（Streptococcus pneumoniae）的敘述，何者錯誤？",
+"options": [
+"為革蘭氏陽性菌（Gram-positive），通常呈成對球菌排列。",
+"在血液瓊脂培養基（blood agar）上呈現 β 型完全溶血（β-hemolysis）。",
+"對 Optochin 具有感受性。",
+"可被膽汁溶解（Bile soluble）。"
+],
+"answer": 1,
+"explain": "肺炎鏈球菌是 **α** 溶血（綠色）。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "mid-y-22",
+"source": "今年期中記題（114 級）",
+"num": 22,
+"stem": "下列關於腸球菌（Enterococcus spp.）的敘述，何者正確？",
+"options": [
+"所有腸球菌對 Vancomycin 一律具有抗藥性。",
+"可在 6.5% NaCl 及含膽汁（bile）的環境中生長。",
+"屬於 A 群鏈球菌（Group A Streptococcus），可引起風濕熱（rheumatic fever）。",
+"主要引起肺部感染（pulmonary infections）。"
+],
+"answer": 1,
+"explain": "腸球菌可長在 6.5% NaCl 與膽汁。只有部分菌株抗 vancomycin；它屬於 D 群抗原；多是泌尿道感染與心內膜炎。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "mid-113-19",
+"source": "113 級期中記題",
+"num": 19,
+"stem": "在Staphylococcus aureus中，可以用免疫球蛋白的 Fc結合，逃脫宿主吞噬，是何者構造？",
+"options": [
+"M protein",
+"Protein A",
+"lipopolysaccharide",
+"Coagulase"
+],
+"answer": 1,
+"explain": "Protein A 抓住 IgG 的 **Fc**，把抗體裝反，吞噬細胞就認不到。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "mid-113-20",
+"source": "113 級期中記題",
+"num": 20,
+"stem": "鏈球菌引起的急性風濕熱與下列何者機制有關？",
+"options": [
+"細菌入侵中樞神經",
+"細菌入侵心肌細胞",
+"毒素引起局部發炎",
+"自體免疫反應"
+],
+"answer": 3,
+"explain": "M protein 像心肌的 myosin → 分子擬態 → 自體免疫（第二型過敏）。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "mid-113-21",
+"source": "113 級期中記題",
+"num": 21,
+"stem": "關於S.pneumoniae 之敘述 下列何者錯誤",
+"options": [
+"引發肺炎(pneumonia)，且不存在正常人的咽喉",
+"抵抗吞噬的莢膜是重要的致病因子",
+"在血液培養中呈現半溶血",
+"是臨床上細菌性肺炎的致病菌"
+],
+"answer": 0,
+"explain": "許多健康人的鼻咽就有肺炎鏈球菌。",
+"note": "選項 C「半溶血」指 α 溶血，正確。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+},
+{
+"id": "mid-113-22",
+"source": "113 級期中記題",
+"num": 22,
+"stem": "腸球菌streptococcus 在院內感染常見，跟其何種特性有關？",
+"options": [
+"對抗生素具多重抗藥性",
+"高度移動性，能在細胞間移動",
+"會產生毒素，造成嚴重的全身發炎反應",
+"利用莢膜形成生物膜，抵抗宿主免疫系統"
+],
+"answer": 0,
+"explain": "多重抗藥（VRE）是它在醫院流行的原因。",
+"tags": [
+"葡萄球菌、鏈球菌、腸球菌"
+]
+}
+]

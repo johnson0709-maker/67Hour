@@ -1,0 +1,311 @@
+[
+{
+"id": "m4b-14",
+"source": "考古 W4 下",
+"num": 14,
+"stem": "過量 IgM 的免疫徵狀（hyper-IgM）是由於下列何種分子缺乏所造成？ Excess IgM immune symptom is due to a lack of these molecules caused by what?",
+"options": [
+"CD40L",
+"CD28",
+"CTLA-4",
+"FasL"
+],
+"answer": 0,
+"explain": "CD40L 缺損 → 不能刺激 B 細胞的 CD40 → 不能類別轉換 → 只剩 IgM。",
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "m4b-15",
+"source": "考古 W4 下",
+"num": 15,
+"stem": "下列關於 X-linked hyper-IgM syndrome 的敘述，何者錯誤？ Which of the following X-linked hyper-IgM syndrome is wrong?",
+"options": [
+"抗體無法有正常的 isotype switching → cannot have an isotype switching",
+"CD4+ T 細胞數目下降許多 CD4+ T declines",
+"因 CD40 ligand 缺陷而造成此疾病 CD40 ligand due to defects caused by this disease",
+"病人易有自體免疫反應發生 autoimmune response occurs"
+],
+"answer": 1,
+"explain": "CD4 T 細胞的**數目正常**，是表面缺 CD40L 所以功能不良。",
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "mid-y-52",
+"source": "今年期中記題（114 級）",
+"num": 52,
+"stem": "關於第一型干擾素的敘述，何者不正確？",
+"options": [
+"第一型干擾素可使周圍細胞進入抗病毒狀態",
+"第一型干擾素參與直接殺死病毒",
+"第一型干擾素是先天性免疫反應的重要組成之一",
+"第一型干擾素可以抑制病毒繁殖"
+],
+"answer": 1,
+"explain": "第一型干擾素不直接殺病毒，而是讓鄰近細胞進入抗病毒狀態（PKR、RNase L）。",
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "mid-y-68",
+"source": "今年期中記題（114 級）",
+"num": 68,
+"stem": "位於腸道底層免疫組織中的M細胞主要免疫功能為？",
+"options": [
+"直接殺菌",
+"製造抗體",
+"捕捉及轉運腸道中的抗原至下層淋巴組織",
+"保護周邊的腸道表皮組織"
+],
+"answer": 2,
+"explain": "M 細胞把腸腔抗原搬到下面的 Peyer's patch。*Salmonella*、*Shigella* 也利用它進來。",
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "mid-y-86",
+"source": "今年期中記題（114 級）",
+"num": 86,
+"stem": "下列關於抗菌胜肽（AMPs, antimicrobial peptides）的敘述，何者正確？",
+"options": [
+"僅存在於革蘭氏陰性菌（GNB）中",
+"主要作用於真核細胞膜",
+"具有殺菌與免疫調節的功能",
+"可由腸上皮細胞分泌"
+],
+"answer": [
+2,
+3
+],
+"explain": "AMP 帶正電，破壞帶負電的**微生物**膜，也能調節免疫；腸道的 Paneth 細胞會分泌 defensin。C、D 都正確。",
+"any": 1,
+"note": "記題的 C、D 都是正確敘述，兩個都算對。",
+"rep": [
+"113 級期中記題 第 77 題"
+],
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "mid-y-87",
+"source": "今年期中記題（114 級）",
+"num": 87,
+"stem": "下列有關模式辨識受體(PRR, Pattern Recognition Receptor)的敘述何者正確？",
+"options": [
+"只辨識細菌的特異抗原",
+"僅位於細胞外側",
+"可辨識PAMPs(Pathogen-Associated Molecular Patterns)和DAMPs(Damage-Associated Molecular Patterns)",
+"僅存在於B細胞"
+],
+"answer": 2,
+"explain": "PRR 認共同特徵：外來的 PAMP 與自體受損的 DAMP。細胞膜、內體、細胞質都有。",
+"rep": [
+"113 級期中記題 第 78 題"
+],
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "mid-y-91",
+"source": "今年期中記題（114 級）",
+"num": 91,
+"stem": "關於人體對病毒感染的免疫反應，下列敘述何者正確？",
+"options": [
+"第一型干擾素（type I interferons）可抑制病毒複製",
+"B 淋巴球可直接殺死受感染的細胞",
+"CD8⁺ T 淋巴球可藉由分泌 IgG 抗體，抑制病毒複製",
+"自然殺手細胞（NK cells）僅參與對細菌感染的免疫反應"
+],
+"answer": 0,
+"explain": "第一型干擾素抑制病毒複製。直接殺感染細胞的是 CD8 T 與 NK；做抗體的是 B 細胞。",
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "mid-y-92",
+"source": "今年期中記題（114 級）",
+"num": 92,
+"stem": "某病人因 RAG1/2 基因完全失功能而罹患嚴重複合型免疫缺乏症（SCID）。關於其淋巴球發育異常及致病機轉，下列敘述何者正確？",
+"options": [
+"成熟 T 淋巴球及 B 淋巴球數量正常，但缺乏 NK 細胞。",
+"B 淋巴球可正常發育成熟，僅抗體類別轉換（class-switch recombination）受到影響。",
+"V(D)J 重組受阻，使成熟 T 淋巴球及 B 淋巴球缺乏，但 NK 細胞仍可發育。",
+"主要缺陷為胸腺基質發育不全，導致 T 淋巴球缺乏。"
+],
+"answer": 2,
+"explain": "沒有 RAG 就無法重組 TCR、BCR → T−B−**NK+**。",
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "mid-113-79",
+"source": "113 級期中記題",
+"num": 79,
+"stem": "關於發炎小體（inflammasome）的敘述，下列何者正確？",
+"options": [
+"可由NLRP3或AIM2誘導形成",
+"主要活化caspase-3",
+"存在於樹突細胞中",
+"不參與IL-1β與IL-18的產生"
+],
+"answer": 0,
+"explain": "NLRP3、AIM2 等組成 inflammasome → 活化 caspase-**1** → 成熟的 IL-1β、IL-18 → 焦亡。",
+"note": "C「存在於樹突細胞中」單獨看也沒錯，但 A 最能定義它。",
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "mid-113-83",
+"source": "113 級期中記題",
+"num": 83,
+"stem": "有關Immunodeficiency的敘述，下列何者正確?",
+"options": [
+"這是由於基因突變造成的",
+"Bubble kid 就是由於此造成的",
+"基因遺傳的突變能透過基因治療改善"
+],
+"answer": 1,
+"explain": "泡泡男孩就是 SCID。免疫缺陷也可能是**後天**的（HIV、化療），所以 A 不完整；基因治療只適用部分疾病。",
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "mid-113-84",
+"source": "113 級期中記題",
+"num": 84,
+"stem": "下列有關ADA的敘述，何者錯誤?",
+"options": [
+"這是體染色體遺傳",
+"這是 X 染色體遺傳",
+"基因治療有效"
+],
+"answer": 1,
+"explain": "ADA 缺乏是**體染色體**隱性。X 染色體的是 IL2RG。",
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "mid-113-85",
+"source": "113 級期中記題",
+"num": 85,
+"stem": "下列有關X-linked hyper IgM的敘述，何者正確?",
+"options": [
+"基因治療能有效改善",
+"造成患者體內 IgA、IgG 濃度極高",
+"患者體內 IgM 的類型不轉換"
+],
+"answer": 2,
+"explain": "CD40L 缺損 → 不能類別轉換 → IgM 高、IgG 與 IgA 低。",
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "mn13",
+"source": "依今年共筆出的新題",
+"stem": "2 個月大男嬰反覆嚴重感染，周邊血幾乎沒有 T 細胞與 NK 細胞，但有 B 細胞。最可能的缺陷為何？",
+"options": [
+"FOXN1",
+"IL2RG",
+"BTK",
+"RAG1"
+],
+"answer": 1,
+"explain": "T−B+NK− 是 XSCID。Common γ chain 壞掉，IL-7（T）與 IL-15（NK）的訊號都傳不進去。",
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "mn14",
+"source": "依今年共筆出的新題",
+"stem": "病人反覆受 Neisseria meningitidis 感染，應優先檢查下列何者？",
+"options": [
+"NADPH oxidase",
+"CD40L",
+"CD18",
+"C5–C9"
+],
+"answer": 3,
+"explain": "Neisseria 的細胞壁薄，主要靠 MAC 打洞清除，所以末端補體缺乏者特別容易反覆感染。",
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "mn15",
+"source": "依今年共筆出的新題",
+"stem": "慢性肉芽腫病 (CGD) 的病人為什麼容易受 catalase(+) 細菌感染？",
+"options": [
+"抗體無法類別轉換",
+"嗜中性球數目不足",
+"嗜中性球無法離開血管",
+"NADPH oxidase 缺陷，又無法借用細菌產生的 H₂O₂"
+],
+"answer": 3,
+"explain": "病人自己做不出 ROS，原本可借細菌的 H₂O₂ 來殺菌，但 catalase(+) 菌把它分解掉了。",
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "mn16",
+"source": "依今年共筆出的新題",
+"stem": "LAD-1 病人的感染部位通常有什麼特徵？",
+"options": [
+"幾乎沒有膿",
+"大量嗜酸性球",
+"乾酪樣壞死",
+"大量膿液"
+],
+"answer": 0,
+"explain": "CD18 缺陷使白血球黏不住血管壁、出不去，血中嗜中性球反而很高，傷口卻沒有膿。",
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "mn17",
+"source": "依今年共筆出的新題",
+"stem": "Inflammasome 活化 caspase-1 之後，直接造成下列哪一項結果？",
+"options": [
+"抗體類別轉換",
+"IFN-α 分泌增加，細胞進入抗病毒狀態",
+"Caspase-3 活化，細胞安靜地凋亡",
+"IL-1β 與 IL-18 成熟，細胞發生 pyroptosis"
+],
+"answer": 3,
+"explain": "Caspase-1 切開 pro-IL-1β、pro-IL-18 與 gasdermin D，後者在膜上打洞造成焦亡。",
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+},
+{
+"id": "mn18",
+"source": "依今年共筆出的新題",
+"stem": "下列免疫缺陷與特徵性感染的配對，何者錯誤？",
+"options": [
+"Th17／IL-17 路徑：皮膚黏膜念珠菌",
+"IL-12／IFN-γ 路徑：分枝桿菌",
+"XLA：以病毒性腦炎和肺囊蟲為主，不易有細菌感染",
+"C3 缺乏：化膿性細菌"
+],
+"answer": 2,
+"explain": "XLA 沒有抗體，主要反覆受莢膜化膿菌感染，也容易受腸病毒感染。肺囊蟲是 T 細胞缺陷的典型。",
+"tags": [
+"抗感染免疫與免疫缺陷"
+]
+}
+]

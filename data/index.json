@@ -8,6 +8,92 @@
    "term": "2-1",
    "chapters": [
     {
+     "id": "bact",
+     "title": "細菌構造、代謝、遺傳與滅菌",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "path",
+     "title": "細菌致病機制",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "inna",
+     "title": "先天免疫與補體",
+     "ready": true,
+     "exam": "期中",
+     "flow": true
+    },
+    {
+     "id": "antb",
+     "title": "抗體與 B 細胞發育",
+     "ready": true,
+     "exam": "期中",
+     "flow": true
+    },
+    {
+     "id": "tdev",
+     "title": "MHC 與 T 細胞發育",
+     "ready": true,
+     "exam": "期中",
+     "flow": true
+    },
+    {
+     "id": "tact",
+     "title": "T 細胞活化與細胞合作",
+     "ready": true,
+     "exam": "期中",
+     "flow": true
+    },
+    {
+     "id": "infe",
+     "title": "抗感染免疫與免疫缺陷",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "gpos",
+     "title": "葡萄球菌、鏈球菌、腸球菌",
+     "ready": true,
+     "exam": "期中",
+     "flow": true
+    },
+    {
+     "id": "bacl",
+     "title": "芽孢桿菌、白喉桿菌、李斯特菌",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "ente",
+     "title": "腸內菌科與弧菌",
+     "ready": true,
+     "exam": "期中",
+     "flow": true
+    },
+    {
+     "id": "neis",
+     "title": "奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌",
+     "ready": true,
+     "exam": "期中",
+     "flow": true
+    },
+    {
+     "id": "fung",
+     "title": "真菌與抗真菌藥",
+     "ready": true,
+     "exam": "期中"
+    },
+    {
+     "id": "viro",
+     "title": "病毒總論與抗病毒藥",
+     "ready": true,
+     "exam": "期中",
+     "flow": true
+    },
+    {
      "id": "herp",
      "title": "疱疹、痘、腺與其他 DNA 病毒",
      "ready": true,
@@ -205,13 +291,23 @@
     },
     {
      "title": "重複出現的考古",
-     "note": "單元考古、108、114 期末都看得到的原題",
+     "note": "歷屆不只出現一次的題目",
      "key": "rep"
     },
     {
      "title": "114 期末",
      "note": "去年的記題，答案為推論",
      "key": "f114"
+    },
+    {
+     "title": "今年期中記題",
+     "note": "114 級，記得內容的題目",
+     "key": "y114"
+    },
+    {
+     "title": "113 級期中記題",
+     "note": "和今年重複的已併入上一組",
+     "key": "y113"
     }
    ]
   },
@@ -970,6 +1066,118 @@
      "n": 7,
      "tags": [
       "螺旋體、黴漿菌、披衣菌、立克次體"
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "micro-immuno",
+   "title": "微免期中（依今年題號比例）",
+   "part": "期中",
+   "minutes": 80,
+   "sections": [
+    {
+     "title": "細菌構造、代謝、遺傳與滅菌",
+     "points": 13,
+     "n": 13,
+     "chapters": [
+      "bact"
+     ]
+    },
+    {
+     "title": "細菌致病機制",
+     "points": 3,
+     "n": 3,
+     "chapters": [
+      "path"
+     ]
+    },
+    {
+     "title": "葡萄球菌、鏈球菌、腸球菌",
+     "points": 7,
+     "n": 7,
+     "chapters": [
+      "gpos"
+     ]
+    },
+    {
+     "title": "芽孢桿菌、白喉桿菌、李斯特菌",
+     "points": 6,
+     "n": 6,
+     "chapters": [
+      "bacl"
+     ]
+    },
+    {
+     "title": "腸內菌科與弧菌",
+     "points": 8,
+     "n": 8,
+     "chapters": [
+      "ente"
+     ]
+    },
+    {
+     "title": "奈瑟氏菌、彎曲桿菌、幽門桿菌、綠膿桿菌",
+     "points": 7,
+     "n": 7,
+     "chapters": [
+      "neis"
+     ]
+    },
+    {
+     "title": "真菌與抗真菌藥",
+     "points": 9,
+     "n": 9,
+     "chapters": [
+      "fung"
+     ]
+    },
+    {
+     "title": "先天免疫與補體",
+     "points": 8,
+     "n": 8,
+     "chapters": [
+      "inna"
+     ]
+    },
+    {
+     "title": "抗體與 B 細胞發育",
+     "points": 7,
+     "n": 7,
+     "chapters": [
+      "antb"
+     ]
+    },
+    {
+     "title": "MHC 與 T 細胞發育",
+     "points": 9,
+     "n": 9,
+     "chapters": [
+      "tdev"
+     ]
+    },
+    {
+     "title": "T 細胞活化與細胞合作",
+     "points": 7,
+     "n": 7,
+     "chapters": [
+      "tact"
+     ]
+    },
+    {
+     "title": "抗感染免疫與免疫缺陷",
+     "points": 9,
+     "n": 9,
+     "chapters": [
+      "infe"
+     ]
+    },
+    {
+     "title": "病毒總論與抗病毒藥",
+     "points": 7,
+     "n": 7,
+     "chapters": [
+      "viro"
      ]
     }
    ]

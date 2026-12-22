@@ -1,0 +1,57 @@
+> **依據：** 考古 W5（授課老師鍾筱菁）與近兩年期中記題。今年這個單元的共筆沒有找到，內容依考古與教科書整理。
+
+## 一頁重點
+
+【必背】==Catalase==：葡萄球菌 (+)，鏈球菌與腸球菌 (−)。==Coagulase==：只有 ==S. aureus== (+)。
+
+【必背】==Protein A== 抓 IgG 的 ==Fc==。==M protein== 是 GAS 抗吞噬與分型的依據。
+
+【必背】SSSS：毒素經血流造成，水泡液==無菌==。TSST-1 是==超級抗原==。
+
+【必背】葡萄球菌食物中毒：吃到==已做好、耐熱==的腸毒素，==1–6 小時==嘔吐。
+
+【必背】MRSA：==mecA → PBP2a==。CA-MRSA 常帶==PVL==，造成壞死性肺炎與皮膚膿瘍。
+
+【必背】GAS 後遺症：==風濕熱==只在==咽炎==後，是==分子擬態==；==腎絲球腎炎==咽炎或皮膚感染後都會，是==免疫複合物==。
+
+【必背】GBS：==新生兒腦膜炎==、==CAMP(+)==、可水解 hippurate。
+
+【必背】肺炎鏈球菌：==α 溶血、optochin 敏感、膽汁可溶、莢膜==。草綠色鏈球菌：α 溶血但 ==optochin 抗性==。
+
+【必背】腸球菌：長在==6.5% NaCl 與膽汁==，==VRE==，造成泌尿道感染與心內膜炎。
+
+【易錯陷阱】==ASO== 在皮膚感染==不會升高==，要驗 ==anti-DNase B==。
+
+【易錯陷阱】猩紅熱毒素基因由==噬菌體（溶原性）==帶來。
+
+## G(+) 球菌鑑定
+
+| 菌 | Catalase | 溶血 | 關鍵試驗 |
+|---|---|---|---|
+| S. aureus | + | β | Coagulase(+) |
+| S. epidermidis | + | 無 | Coagulase(−)、novobiocin 敏感 |
+| S. saprophyticus | + | 無 | Novobiocin 抗性 |
+| S. pyogenes (A) | − | β | Bacitracin 敏感、PYR(+) |
+| S. agalactiae (B) | − | β | CAMP(+)、bacitracin 抗性 |
+| S. pneumoniae | − | α | Optochin 敏感、膽汁可溶 |
+| 草綠色鏈球菌 | − | α | Optochin 抗性、膽汁不溶 |
+| E. faecalis | − | 無或不定 | 6.5% NaCl、bile esculin(+) |
+
+## S. aureus 毒力因子
+
+| 因子 | 作用 | 疾病 |
+|---|---|---|
+| Protein A | 抓 IgG Fc | 躲吞噬 |
+| Coagulase | 纖維蛋白原變纖維蛋白 | 膿瘍 |
+| Alpha toxin、PVL | 打洞 | 組織壞死 |
+| Exfoliative toxin | 切 desmoglein-1 | SSSS、大皰性膿痂疹 |
+| Enterotoxin | 耐熱超級抗原 | 食物中毒 |
+| TSST-1 | 超級抗原 | 毒性休克 |
+
+## 誰住哪、誰致什麼病
+
+- **S. epidermidis**：皮膚；人工裝置、導管感染，靠 biofilm。
+- **S. saprophyticus**：年輕女性泌尿道感染。
+- **草綠色鏈球菌**：口腔；*S. mutans* 蛀牙，*S. mitis* 等造成亞急性心內膜炎。
+- **肺炎鏈球菌**：鼻咽；肺炎、腦膜炎、中耳炎，抗藥靠**改變 PBP**。
+- **GAS**：咽喉；咽炎、猩紅熱、丹毒、壞死性筋膜炎。

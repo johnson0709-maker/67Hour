@@ -1,0 +1,55 @@
+> **依據：** 今年共筆 W5-1（授課老師林秋烽）、W18-2（授課老師賴傳穎）與考古 W4 下。共筆 W18-2 未審稿。
+
+## 一頁重點
+
+【必背】PRR 認==PAMP（病原）與 DAMP（自體受損）==。細胞膜、內體、細胞質都有。
+
+【必背】Inflammasome（NLRP3、AIM2）→ ==caspase-1== → 成熟的==IL-1β、IL-18== → ==pyroptosis（焦亡）==。
+
+【必背】第一型干擾素（==IFN-α、β==）：抑制病毒複製、讓鄰居進入==抗病毒狀態==，==不直接殺病毒==。IFN-γ 是==第二型==，活化巨噬細胞。
+
+【必背】NETs：嗜中性球把==DNA 與顆粒蛋白==撒出去網住細菌，仍屬先天免疫。細菌可用==DNase==逃脫。
+
+【必背】SCID 表型：==XSCID (IL2RG) = T−B+NK−==；==RAG = T−B−NK+==；==FOXN1 = T−B+NK+==。
+
+【必背】XLA：==BTK== 缺陷 → 沒有成熟 B 細胞。X-linked hyper-IgM：==CD40L== 缺陷 → 不能類別轉換，==IgM 正常或高、IgG 與 IgA 低==。
+
+【必背】CGD：==NADPH oxidase== 缺陷 → 吞得下、殺不死，反覆==catalase(+)== 菌感染。最常見==gp91==，其次==p47==。
+
+【必背】LAD-1：==CD18（β2 integrin）==缺陷 → 白血球出不了血管 → ==沒有膿==。
+
+【必懂】補體缺陷：==C1、C2、C4 → 免疫複合物病（像 SLE）==；==C3 → 化膿菌==；==C5–C9 → Neisseria==。
+
+【易錯陷阱】ADA 缺乏是==體染色體隱性==，不是 X 染色體。Hyper-IgM 的 CD4 T ==數目正常==。
+
+## 看感染猜缺什麼
+
+| 感染 | 先懷疑 |
+|---|---|
+| 莢膜菌、化膿菌反覆感染 | 抗體、C3、吞噬細胞 |
+| 反覆 Neisseria | C5–C9 |
+| 分枝桿菌 | IL-12／IFN-γ 路徑 |
+| 慢性皮膚黏膜念珠菌 | Th17／IL-17 |
+| 伺機性病毒與真菌 | T 細胞、SCID |
+| 嚴重 EBV | XLP（SAP） |
+| catalase(+) 菌、肉芽腫 | CGD |
+
+## 免疫缺陷總表
+
+| 疾病 | 缺陷 | 遺傳 | 特徵 |
+|---|---|---|---|
+| XSCID | IL2RG（common γ chain） | X 隱性 | T−B+NK− |
+| ADA-SCID | 嘌呤代謝物堆積 | 體隱性 | T、B 都少 |
+| RAG 缺陷 | V(D)J 重組 | 體隱性 | T−B−NK+ |
+| XLA | BTK | X 隱性 | 沒有 B 細胞、沒有抗體 |
+| Hyper-IgM | CD40L | X 隱性 | 只有 IgM |
+| Selective IgA deficiency | IgA | 不一定 | 多數沒症狀 |
+| CGD | NADPH oxidase | X 隱性最多 | 肉芽腫 |
+| LAD-1 | CD18 | 體隱性 | 無膿、臍帶晚脫落 |
+| Job syndrome | STAT3 | 體顯性 | 高 IgE、Th17 少 |
+
+【必懂】治療三層：缺產物就==補 (Ig replacement)==，缺細胞就==重建 (HSCT)==，缺基因就==修 (gene therapy)==。
+
+## 抗菌胜肽
+
+【必背】AMP（defensin、cathelicidin）==帶正電==，破壞帶負電的微生物膜，也能調節免疫。腸道由==Paneth 細胞==分泌。M 細胞負責把抗原==搬進== Peyer's patch。

@@ -1,0 +1,262 @@
+[
+{
+"id": "mid-y-94",
+"source": "今年期中記題（114 級）",
+"num": 94,
+"stem": "病毒在感染宿主細胞後，致釋放新病毒顆粒的正確順序?",
+"options": [
+"Biosynthesis → Uncoating → Attachment → Release",
+"Uncoating → Biosynthesis → Attachment → Release",
+"Uncoating → Attachment → Biosynthesis → Release",
+"Attachment → Uncoating → Biosynthesis → Release"
+],
+"answer": 3,
+"explain": "附著 → 進入 → 脫殼 → 生合成 → 組裝 → 釋放。",
+"rep": [
+"113 級期中記題 第 86 題"
+],
+"tags": [
+"病毒總論與抗病毒藥"
+]
+},
+{
+"id": "mid-y-95",
+"source": "今年期中記題（114 級）",
+"num": 95,
+"stem": "下列敘述何者錯誤?",
+"options": [
+"病毒的核心核酸只能為 DNA或RNA其中一種",
+"反轉錄病毒具有反轉錄酶",
+"RNA 病毒的RNA合成位置在細胞核內",
+"mRNA 是病毒生成的重要物質,但並非抗病毒藥物的作用目標"
+],
+"answer": 2,
+"explain": "多數 RNA 病毒在**細胞質**複製，例外是流感病毒與反轉錄病毒。",
+"note": "選項 D 也有瑕疵：影響病毒 mRNA 的藥物存在（如 ribavirin）。最明確的錯誤是 C。",
+"rep": [
+"113 級期中記題 第 87 題"
+],
+"tags": [
+"病毒總論與抗病毒藥"
+]
+},
+{
+"id": "mid-y-96",
+"source": "今年期中記題（114 級）",
+"num": 96,
+"stem": "1ml 菌液 檢測出250病毒斑塊，請問感染力要如何表示？",
+"options": [
+"250CFU",
+"250FMN",
+"250PFU",
+"250TCID50"
+],
+"answer": 2,
+"explain": "溶菌斑（plaque）的單位是 PFU。CFU 是菌落。",
+"rep": [
+"113 級期中記題 第 88 題"
+],
+"tags": [
+"病毒總論與抗病毒藥"
+]
+},
+{
+"id": "mid-y-97",
+"source": "今年期中記題（114 級）",
+"num": 97,
+"stem": "小明去年感染水痘，完全痊癒了，後來又復發，這是怎麼回事？",
+"options": [
+"病毒其實一直再一點一點的累積",
+"病毒進入潛伏期，遇到特定因子才又復發",
+"病毒一定完全清除了，所以應該是再次感染",
+"病毒的基因體已完全消失"
+],
+"answer": 1,
+"explain": "潛伏感染：基因體留在細胞裡，遇到壓力或免疫下降再活化。",
+"note": "記題寫「牛痘」，但會潛伏再發的是水痘帶狀疱疹病毒，所以改成水痘。原題只記到三個選項，第四個是補的。",
+"tags": [
+"病毒總論與抗病毒藥"
+]
+},
+{
+"id": "mid-113-89",
+"source": "113 級期中記題",
+"num": 89,
+"stem": "Which of the following statements about latent and persistent viral infections is incorrect?",
+"options": [
+"Latent viral infections: There are no symptoms during the latency.",
+"Persistent viral infections: Virus continuously released.",
+"Hepatits B Virus is the latent viral infection.",
+"Varicellovirus (Herpesvirus) is the latent viral infection."
+],
+"answer": 2,
+"explain": "HBV 是**持續性**感染，會一直產生病毒。潛伏感染的代表是疱疹病毒。",
+"zh": "關於潛伏感染與持續性感染，何者錯誤？",
+"tags": [
+"病毒總論與抗病毒藥"
+]
+},
+{
+"id": "mid-113-90",
+"source": "113 級期中記題",
+"num": 90,
+"stem": "下列關於抗病毒藥物Acyclovir何者錯誤？",
+"options": [
+"化學結構中沒有3’-hydroxyl group，造成病毒DNA無法延長。",
+"需要透過病毒thymidine kinase磷酸化後才有藥理活性。",
+"是一種核苷酸類似物。",
+"因為對宿主毒性大，因此沒有預防性治療的用途。"
+],
+"answer": 3,
+"explain": "Acyclovir 只在有病毒 TK 的細胞活化，毒性低，可以長期預防復發。",
+"note": "選項 C 嚴格說是「核苷」類似物，不是「核苷酸」。最明顯的錯誤是 D。",
+"tags": [
+"病毒總論與抗病毒藥"
+]
+},
+{
+"id": "mid-113-91",
+"source": "113 級期中記題",
+"num": 91,
+"stem": "下列關於新冠肺炎的藥物，何者正確？",
+"options": [
+"Remdesivir是一種RNA-dependent-RNA polymerase抑制劑。",
+"Paxlovid 是一種核苷酸類似物。",
+"Molnupiravir 直接切割病毒蛋白質。",
+"經過EUA核准的藥物不需提供安全性資料即可上架。"
+],
+"answer": 0,
+"explain": "Remdesivir 抑制 RdRp。Paxlovid 是 protease 抑制劑；molnupiravir 讓病毒 RNA 突變過多。",
+"tags": [
+"病毒總論與抗病毒藥"
+]
+},
+{
+"id": "mn01",
+"source": "依今年共筆出的新題",
+"stem": "下列哪一項是病毒獨有、可用來和立克次體與披衣菌區分的特性？",
+"options": [
+"會造成人類疾病",
+"只含一種核酸且沒有核糖體",
+"可通過細菌濾器",
+"必須寄生在活細胞內"
+],
+"answer": 1,
+"explain": "立克次體與披衣菌也是絕對寄生，但它們同時有 DNA 與 RNA、有核糖體、會二分裂。",
+"tags": [
+"病毒總論與抗病毒藥"
+]
+},
+{
+"id": "mn02",
+"source": "依今年共筆出的新題",
+"stem": "下列哪一種 DNA 病毒的複製主要在細胞質進行？",
+"options": [
+"痘病毒",
+"腺病毒",
+"人類乳突病毒",
+"單純疱疹病毒"
+],
+"answer": 0,
+"explain": "痘病毒自帶 RNA polymerase，所以不必進細胞核。",
+"tags": [
+"病毒總論與抗病毒藥"
+]
+},
+{
+"id": "mn03",
+"source": "依今年共筆出的新題",
+"stem": "為什麼負股 RNA 病毒的病毒顆粒必須自帶 RNA-dependent RNA polymerase？",
+"options": [
+"宿主細胞沒有能以 RNA 為模板合成 RNA 的酵素",
+"它要把 RNA 轉成 DNA",
+"它要切開宿主的 mRNA",
+"它的 RNA 太長，核糖體讀不完"
+],
+"answer": 0,
+"explain": "(−)RNA 不能直接轉譯，要先轉成 (+)RNA。人體細胞沒有這種酵素，所以病毒得自己帶。",
+"tags": [
+"病毒總論與抗病毒藥"
+]
+},
+{
+"id": "mn04",
+"source": "依今年共筆出的新題",
+"stem": "下列關於溶原性週期 (lysogenic cycle) 的敘述，何者正確？",
+"options": [
+"被感染的細菌不會獲得新特性",
+"噬菌體 DNA 嵌入細菌染色體，稱為 prophage",
+"宿主細菌會立即裂解",
+"噬菌體 DNA 永遠無法再切離"
+],
+"answer": 1,
+"explain": "Prophage 可在適當條件下切離、進入溶解週期。細菌也可能因此得到毒素基因，例如白喉毒素。",
+"tags": [
+"病毒總論與抗病毒藥"
+]
+},
+{
+"id": "mn05",
+"source": "依今年共筆出的新題",
+"stem": "病人的 HSV 對 acyclovir 產生抗藥性，最常見的原因為何？",
+"options": [
+"病毒套膜改變",
+"病毒 thymidine kinase 突變或缺失",
+"宿主激酶突變",
+"病毒 protease 突變"
+],
+"answer": 1,
+"explain": "沒有病毒 TK 就無法完成第一次磷酸化，藥物不會活化。這時改用不需磷酸化的 foscarnet。",
+"tags": [
+"病毒總論與抗病毒藥"
+]
+},
+{
+"id": "mn06",
+"source": "依今年共筆出的新題",
+"stem": "Amantadine 抑制 A 型流感病毒的哪一步？",
+"options": [
+"RNA 合成",
+"脫殼",
+"釋放",
+"附著"
+],
+"answer": 1,
+"explain": "它擋住 M2 氫離子通道，內部無法酸化，病毒就脫不了殼。B 型流感沒有相同的 M2，所以無效。",
+"tags": [
+"病毒總論與抗病毒藥"
+]
+},
+{
+"id": "mn07",
+"source": "依今年共筆出的新題",
+"stem": "下列何者最能說明 provirus 與 prophage 的差別？",
+"options": [
+"Provirus 不會隨宿主細胞複製",
+"Prophage 存在於人類細胞",
+"Provirus 嵌入後通常不會切離宿主染色體",
+"Provirus 是 RNA，prophage 是 DNA"
+],
+"answer": 2,
+"explain": "兩者都是嵌入宿主的 DNA。Prophage 能切出來走溶解週期，provirus 則一直留著，這也是 HIV 治不斷根的原因。",
+"tags": [
+"病毒總論與抗病毒藥"
+]
+},
+{
+"id": "mn08",
+"source": "依今年共筆出的新題",
+"stem": "酒精乾洗手對下列哪一類病毒效果較差？",
+"options": [
+"有套膜的疱疹病毒",
+"無套膜的腸病毒",
+"有套膜的流感病毒",
+"有套膜的冠狀病毒"
+],
+"answer": 1,
+"explain": "酒精破壞的是脂質套膜。無套膜病毒（腸病毒、諾羅病毒）要用肥皂洗手或含氯漂白水。",
+"tags": [
+"病毒總論與抗病毒藥"
+]
+}
+]

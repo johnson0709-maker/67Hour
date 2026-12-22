@@ -1,0 +1,59 @@
+> **依據：** 今年共筆 W8-2（授課老師吳珊瑩）與近兩年期中記題。沒有單獨的歷屆單元考古，題目以記題與依共筆出的新題為主。
+
+## 一頁重點
+
+【必背】病毒只有==一種核酸==（DNA 或 RNA），沒有核糖體、不行二分裂、==絕對寄生==。
+
+【必背】複製順序：==附著 → 進入 → 脫殼 → 生合成 → 組裝 → 釋放==。
+
+【必背】DNA 病毒多在==細胞核==複製，例外==痘病毒==。RNA 病毒多在==細胞質==，例外==流感與反轉錄病毒==。
+
+【必懂】==(+)RNA== 可直接當 mRNA，==(−)RNA== 必須自帶==RdRp==。
+
+【必背】有套膜的多用==出芽==離開，怕酒精與清潔劑；無套膜的多把細胞==撐破==，較耐環境。
+
+【必背】人類沒有==無套膜＋螺旋==的病毒。
+
+【必背】計數單位：==PFU==（溶菌斑）。CFU 是菌落；TCID₅₀ 是讓一半培養孔感染的量。
+
+【必背】==潛伏感染==：基因體在、病毒顆粒不在（HSV、VZV）。==持續感染==：一直產生病毒（HBV、HIV）。
+
+【必背】Acyclovir：靠==病毒 thymidine kinase== 活化，缺==3'-OH==造成鏈終止，==清不掉潛伏病毒==。抗藥來自==TK 突變==。
+
+【易錯陷阱】有絕對寄生性的不只病毒，==立克次體與披衣菌==也是。
+
+【易錯陷阱】Prophage 可以==切出來==走溶解週期；provirus ==不會切出來==。
+
+## 噬菌體兩種週期
+
+| 項目 | 溶解性 lytic | 溶原性 lysogenic |
+|---|---|---|
+| 宿主 | 裂解死亡 | 活著 |
+| 病毒 DNA | 大量複製 | 嵌入成 prophage |
+| 轉導 | Generalized | Specialized |
+| 醫學重要性 | 噬菌體療法 | 帶毒素基因（白喉、猩紅熱、肉毒、霍亂、Shiga-like） |
+
+## 抗病毒藥在哪一步
+
+| 步驟 | 藥 | 對付 |
+|---|---|---|
+| 融合 | Docosanol | HSV |
+| 脫殼 | Amantadine（擋 M2） | 流感 A |
+| DNA polymerase | Acyclovir、ganciclovir、foscarnet | 疱疹、CMV |
+| 反轉錄 | AZT、lamivudine | HIV、HBV |
+| RNA polymerase | Remdesivir、sofosbuvir、ribavirin | SARS-CoV-2、HCV、RSV |
+| 蛋白酶 | -navir、nirmatrelvir | HIV、SARS-CoV-2 |
+| 釋放 | Oseltamivir、zanamivir（擋 NA） | 流感 A、B |
+| 刺激免疫 | Imiquimod（TLR7）、interferon | HPV 濕疣、慢性肝炎 |
+
+【必懂】克流感要在發病==48 小時內==吃，因為它只擋新病毒釋放，不會殺掉已感染的細胞。
+
+【必懂】Ganciclovir 對付==CMV==：CMV 沒有 TK，靠自己的==UL97 激酶==活化。==Foscarnet== 不需要磷酸化，用在抗藥株。
+
+## 新冠三種口服或注射藥
+
+| 藥 | 機制 |
+|---|---|
+| Remdesivir | 抑制 RdRp |
+| Paxlovid | Nirmatrelvir 擋蛋白酶，ritonavir 讓它不被代謝太快 |
+| Molnupiravir | 讓病毒 RNA 突變過多而失效 |

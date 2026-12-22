@@ -1,0 +1,57 @@
+> **依據：** 去年共筆 W6-1 與考古 W6、W7（授課老師鍾筱菁）、近兩年期中記題。
+
+## 一頁重點
+
+【必背】腸內菌科：==G(−) 桿菌、oxidase(−)、發酵葡萄糖、還原硝酸鹽、不產孢==。
+
+【必背】抗原：==O = LPS==、==H = 鞭毛==、==K = 莢膜==。
+
+【必背】發酵乳糖（MacConkey 粉紅）：==E. coli、Klebsiella、Enterobacter==。不發酵：==Salmonella、Shigella、Proteus、Yersinia==。
+
+【必背】==EHEC O157:H7==：Shiga-like toxin → 血便、==HUS==，沒什麼發燒，==不建議用抗生素==。
+
+【必背】ETEC：旅行者腹瀉，==LT → cAMP==、==ST → cGMP==。
+
+【必背】Shigella：==10–100 隻就發病==、==不動==、人傳人、裡急後重。Salmonella：要==10⁵ 以上==、會動、有 H₂S。
+
+【必背】S. Typhi：==只感染人==、菌藏==膽囊==、帶菌者是感染源、Widal test。
+
+【必背】霍亂毒素：活化==Gs → adenylate cyclase → cAMP== → 米湯樣糞便。
+
+【必背】V. parahaemolyticus：==海鮮食物中毒、Kanagawa hemolysin（耐熱）==。V. vulnificus：==肝病、血鐵沉積者==死亡率高，傷口或生蠔都會。
+
+【必背】鼠疫 ==Y. pestis==：==鼠蚤==傳；腺鼠疫、肺鼠疫。
+
+【易錯陷阱】HUS 是==EHEC==，泌尿道感染才是==UPEC==（P fimbriae、hemolysin）。
+
+## 致病性大腸桿菌
+
+| 型 | 機制 | 糞便 | 記憶點 |
+|---|---|---|---|
+| ETEC | LT、ST 腸毒素 | 水瀉 | 旅行者腹瀉 |
+| EPEC | Bundle-forming pili、A/E 病灶 | 水瀉 | 嬰兒 |
+| EHEC (STEC) | Shiga-like toxin、A/E 病灶 | 血便 | HUS、漢堡肉 |
+| EIEC | 侵入黏膜 | 血便、發燒 | 像 Shigella |
+| EAEC | 磚牆狀黏附 | 持續水瀉 | 兒童慢性腹瀉 |
+| UPEC | P fimbriae、hemolysin | — | 泌尿道感染 |
+
+## Salmonella 與 Shigella
+
+| 項目 | Salmonella | Shigella |
+|---|---|---|
+| 運動 | 會 | 不會 |
+| H₂S | 多為 + | − |
+| 感染量 | 高（10⁵） | 低（10–100） |
+| 宿主 | 動物與人（Typhi 只有人） | 只有人 |
+| 位置 | 吞噬泡內 | 跑到細胞質 |
+| 進血流 | 會 | 很少 |
+| 入口 | M 細胞 | M 細胞 |
+
+## 傷寒的時間軸
+
+- **第 1 週**：血液培養陽性率最高，階梯式發燒。
+- **第 2 週**：玫瑰疹、肝脾腫大。
+- **第 3 週**：糞便培養陽性、可能腸穿孔。
+- **之後**：少數人菌留在膽囊，變成長期帶菌者。
+
+【臨床連結】其他：==Proteus== 會 swarming、有 urease → 鹼性尿、==鳥糞石==。==Klebsiella== 厚莢膜，台灣常見==化膿性肝膿瘍==，糖尿病人要小心。

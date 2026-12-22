@@ -1,0 +1,969 @@
+[
+{
+"id": "m2-1",
+"source": "考古 W2",
+"num": 1,
+"stem": "Which one of the following is not true about the classical pathway of complement activation?",
+"options": [
+"C2 is involved in the classical pathway.",
+"Cleaved C2a fragments act to increase inflammation.",
+"The C1 protein complex is initiated by antigen-antibody complexes.",
+"The membrane attack complex (MAC) consists of the components C5b, 6, 7, 8, and a variable number of C9 molecules."
+],
+"answer": 1,
+"explain": "C2a 是酵素部分，和 C4b 組成 C3 convertase。引起發炎的是 **C3a、C5a**。",
+"zh": "關於古典路徑，何者錯誤？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-2",
+"source": "考古 W2",
+"num": 2,
+"stem": "Which one of the following is not true?",
+"options": [
+"C3bBb and C4b2a are the C3 convertases.",
+"The alternative pathway is activated by the cleavage of C4 to C4b.",
+"The lectin pathway for complement action is initiated by mannose on the pathogens.",
+"C1 is a molecular complex consisting of C1q and two molecules each of C1r and C1s."
+],
+"answer": 1,
+"explain": "替代路徑不用 C4、C2，從 C3b（或自發水解的 C3）開始。",
+"zh": "何者錯誤？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-3",
+"source": "考古 W2",
+"num": 3,
+"stem": "Macrophages could internalize pathogens using the lipopolysaccharide (LPS) receptor (CD14) and?",
+"options": [
+"TLR-2",
+"TLR-4",
+"TLR-5",
+"TLR-9"
+],
+"answer": 1,
+"explain": "LPS → LBP → CD14 → **TLR4**。",
+"zh": "巨噬細胞用 CD14 和哪個受體一起辨識 LPS？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-4",
+"source": "考古 W2",
+"num": 4,
+"stem": "Which one of the following is true about cell-mediated cytotoxicity?",
+"options": [
+"Cytotoxic T cells and natural killer (NK) cells recognize their targets in the same way.",
+"NK cells recognize cells which fail to express MHC class II molecules.",
+"The CD94/NKG2A is an inhibitory receptor which blocks NK cell-mediated cytotoxicity.",
+"It is now known that the ligand for KIR2D is the HLA-E molecule."
+],
+"answer": 2,
+"explain": "CD94/NKG2A 認 HLA-E，帶 ITIM，抑制 NK。Tc 認 MHC I＋胜肽；NK 找的是 **MHC class I** 消失的細胞；KIR2D 認 HLA-C。",
+"zh": "關於細胞毒殺作用，何者正確？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-5",
+"source": "考古 W2",
+"num": 5,
+"stem": "Which one of the following is involved in cell migration?",
+"options": [
+"Fc receptor",
+"TCR",
+"Integrin",
+"C1 complex"
+],
+"answer": 2,
+"explain": "白血球移行三步：selectin 滾動 → chemokine 觸發 → integrin 牢牢黏住。",
+"zh": "何者參與細胞移行？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-6",
+"source": "考古 W2",
+"num": 6,
+"stem": "Which one of the following is not the function of complement system?",
+"options": [
+"Lysis",
+"Chemotaxis",
+"Neutralization",
+"Opsonization"
+],
+"answer": 2,
+"explain": "補體三功能：溶解、趨化、調理。中和（neutralization）是抗體的工作。",
+"zh": "何者不是補體的功能？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-7",
+"source": "考古 W2",
+"num": 7,
+"stem": "Which one of the following is not true about the classical pathway of complement activation?",
+"options": [
+"Factor B is not involved in the classical pathway.",
+"Cleaved fragments of some of the proteins act to increase inflammation.",
+"The C1 protein complex is initiated by antigen-antibody complexes.",
+"C3 is the first protein activated in the classical pathway."
+],
+"answer": 3,
+"explain": "古典路徑先活化的是 **C1**。",
+"zh": "關於古典路徑，何者錯誤？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-8",
+"source": "考古 W2",
+"num": 8,
+"stem": "The lectin pathway for complement action is initiated by.",
+"options": [
+"Gram-negative cell walls",
+"Lectins of the parasite",
+"Mannose on the parasite",
+"Mannose on the host membranes"
+],
+"answer": 2,
+"explain": "MBL 抓病原表面的 mannose。宿主細胞的醣末端多被 sialic acid 蓋住，所以不會被認到。",
+"zh": "凝集素路徑由什麼啟動？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-9",
+"source": "考古 W2",
+"num": 9,
+"stem": "Which one of the following is the C3 convertase?",
+"options": [
+"C3a",
+"C3b",
+"Bb",
+"C3bBb"
+],
+"answer": 3,
+"explain": "C3 convertase 有兩種：C3bBb（替代）、C4b2a（古典與凝集素）。",
+"zh": "何者是 C3 convertase？",
+"rep": [
+"考古 W2 第 14 題",
+"考古 W2 第 16 題"
+],
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-10",
+"source": "考古 W2",
+"num": 10,
+"stem": "Which one of the following does not belong to the opsonic receptors that express on phagocytes?",
+"options": [
+"KIR-2D",
+"Mannose receptor",
+"Fc receptor",
+"Complement receptor (CR)"
+],
+"answer": 0,
+"explain": "KIR2D 在 NK 細胞上，辨識 HLA-C。吞噬細胞的調理受體是 mannose receptor、FcR、CR、CD14/TLR4。",
+"zh": "何者不是吞噬細胞的調理受體？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-11",
+"source": "考古 W2",
+"num": 11,
+"stem": "Which one of the following belongs to the inhibitory receptors that express on NK cells?",
+"options": [
+"CD2",
+"HLA-E",
+"CD94/NKG2A",
+"CD94/NKG2C"
+],
+"answer": 2,
+"explain": "CD94/NKG2**A** 抑制，NKG2**C** 沒有 ITIM 所以不抑制。HLA-E 是配體，不是受體。",
+"zh": "何者是 NK 的抑制型受體？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-12",
+"source": "考古 W2",
+"num": 12,
+"stem": "In the complement activation pathway, C3 convertase can dissociate C3 to form large amounts of C3a and C3b. Which of the following is a function of C3b?",
+"options": [
+"Macrophage and neutrophil cause local inflammations, which attracts macrophages and neutrophils.",
+"C3b will be present on the surfaces of pathogens, making it easier for phagocytes to swallow.",
+"Directly attacking the bacteria’s cell membrane.",
+"Dissociate C4 into C4a and C4b."
+],
+"answer": 1,
+"explain": "C3b 貼在病原上當「標籤」，讓吞噬細胞好抓（調理）。C3a 趨化；打洞的是 MAC。",
+"zh": "C3b 的功能是？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-13",
+"source": "考古 W2",
+"num": 13,
+"stem": "In the complement system, when the lectin pathway is infected with bacteria, the mannose in the carbohydrates and proteins that are located on the cell membrane will be activated. Which of the following has a similar molecular function with the complement system?",
+"options": [
+"C1q",
+"C2a",
+"C3b",
+"C4a"
+],
+"answer": 0,
+"explain": "MBL 構造像 C1q，都是「先認到、再活化後面的蛋白酶」：C1q 配 C1r/C1s，MBL 配 MASP。",
+"zh": "凝集素路徑中的 MBL，和哪個分子功能相似？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-15",
+"source": "考古 W2",
+"num": 15,
+"stem": "Complement is secreted by the liver cells and then released into the blood, which contains C1 to C9 nine small molecules. When it is activated, which molecules can create holes in the bacterial surface to induce disintegration?",
+"options": [
+"C3",
+"C3a, C5a",
+"C4b2a",
+"C5b-9"
+],
+"answer": 3,
+"explain": "C5b 接 C6、C7、C8，再召來多個 C9 圍成洞。",
+"zh": "哪一組補體會在細菌表面打洞？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-17",
+"source": "考古 W2",
+"num": 17,
+"stem": "Which of the following is false about the MBL in the lectin pathway?",
+"options": [
+"Can bond with the glycoproteins or carbohydrates located on the surface of bacteria.",
+"An acute phase protein produced during a fever.",
+"Function is similar to that of the C1q in the complement system.",
+"Has similar mechanism of actions in the agglutination and alternative pathways."
+],
+"answer": 3,
+"explain": "凝集素路徑和**古典路徑**像（都經過 C4、C2），和替代路徑不像。",
+"zh": "關於 MBL，何者錯誤？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-18",
+"source": "考古 W2",
+"num": 18,
+"stem": "There are three pathways for complements. The start processes for all three is different, but they all be by way of a common complement component, which will then turn the subsequent reaction of the same series. The common component of the complement is.",
+"options": [
+"C1",
+"C3",
+"C5",
+"C9"
+],
+"answer": 1,
+"explain": "三條路徑都會切 C3。",
+"zh": "三條補體路徑共同經過哪個成分？",
+"rep": [
+"考古 W4 下 第 25 題"
+],
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-19",
+"source": "考古 W2",
+"num": 19,
+"stem": "In both the classical pathway and lectin pathway, which of the following acts as the C3 convertase?",
+"options": [
+"C5b-9",
+"C3bBb",
+"C4b2a",
+"C1qr2s2"
+],
+"answer": 2,
+"explain": "古典與凝集素共用 C4b2a。",
+"zh": "古典與凝集素路徑的 C3 convertase 是？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-20",
+"source": "考古 W2",
+"num": 20,
+"stem": "Which of the following toll-like receptors (TLRs) located on the cell membrane can receive a stimulation from a lipopolysaccharide (LPS)?",
+"options": [
+"TLR-3",
+"TLR-4",
+"TLR-5",
+"TLR-7"
+],
+"answer": 1,
+"explain": "TLR4 認 LPS。TLR3：dsRNA；TLR5：鞭毛蛋白；TLR7：ssRNA；TLR9：CpG DNA。",
+"zh": "細胞膜上哪一個 TLR 認 LPS？",
+"rep": [
+"考古 W2 第 38 題"
+],
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-21",
+"source": "考古 W2",
+"num": 21,
+"stem": "The body’s innate immune response via Toll-like receptor 4 will recognize what part of the bacteria?",
+"options": [
+"Endotoxin",
+"Ribosome",
+"Capsule",
+"Inclusion Body"
+],
+"answer": 0,
+"explain": "LPS 就是內毒素（endotoxin）。",
+"zh": "TLR4 辨識細菌的哪一部分？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-22",
+"source": "考古 W2",
+"num": 22,
+"stem": "Toll-like receptors (TLRs) execute signal transduction, of the following that kind can exist within the soma (endosome), and be able to recognize double-stranded RNA viruses (dsRNA)?",
+"options": [
+"TLR-3",
+"TLR-4",
+"TLR-5",
+"TLR-7"
+],
+"answer": 0,
+"explain": "TLR3 在 endosome（內體），認病毒的雙股 RNA。TLR7、8 認單股 RNA。",
+"zh": "在內體中辨識 dsRNA 的 TLR？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-23",
+"source": "考古 W2",
+"num": 23,
+"stem": "Which of the following is true about lipopolysaccharides?",
+"options": [
+"一般都是革蘭氏陽性（Gram positive）細菌的結構",
+"和宿主巨噬細胞表面的 CD16 分子結合",
+"也會刺激宿主細胞表面的 Toll-like receptor 4（TLR4）分子",
+"主要刺激宿主的 T 細胞分泌 TNF-α 與 IL-1"
+],
+"answer": 2,
+"explain": "LPS 屬於 G(−)，和巨噬細胞的 **CD14** 結合後交給 TLR4，刺激**巨噬細胞**分泌 TNF-α、IL-1。",
+"zh": "關於 LPS，何者正確？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-24",
+"source": "考古 W2",
+"num": 24,
+"stem": "Which of the following aren’t opsonins?",
+"options": [
+"Antibody",
+"Complement C3b",
+"Interleukin-1",
+"C-reactive protein"
+],
+"answer": 2,
+"explain": "IL-1 是發炎激素。調理素有抗體 IgG、C3b／C4b、CRP。",
+"zh": "何者不是調理素？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-25",
+"source": "考古 W2",
+"num": 25,
+"stem": "Which of the following is false about NK cells?",
+"options": [
+"發源於共同淋巴先驅細胞（common lymphoid progenitor cell）",
+"具有毒殺顆粒（cytotoxic granules），釋放其中之物質以執行毒殺作用",
+"能毒殺不表現或低度表現第一型 MHC（MHC class I）分子之異常細胞",
+"其作用屬於適應性免疫力（adaptive immunity）"
+],
+"answer": 3,
+"explain": "NK 屬於先天免疫，不需要事先致敏。",
+"zh": "關於 NK 細胞，何者錯誤？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-26",
+"source": "考古 W2",
+"num": 26,
+"stem": "Which of the following is false about CTLs and NK cells?",
+"options": [
+"二者皆具有抗原特異性",
+"二者皆表現 Fas L",
+"The activity of the second choice is associated with MHC class I",
+"不表現 MHC class I 分子的腫瘤細胞，可以逃過 CTL 的辨認，但無法逃過 NK cell 的追蹤"
+],
+"answer": 0,
+"explain": "CTL 有抗原專一性，NK 沒有。",
+"zh": "關於 CTL 與 NK，何者錯誤？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-27",
+"source": "考古 W2",
+"num": 27,
+"stem": "Some viruses infect host cells via viral protein that can reduce the manufacture of the MHC class I cells and the degree of expression. In order to avoid poisoning of CD8 T cells, when this occurs, which of the following can the cells play in event of a major toxic infection?",
+"options": [
+"CD4 T-cells（CD4 T 細胞）",
+"B-cells（B 細胞）",
+"NK cells（NK 細胞）",
+"stem cells（幹細胞）"
+],
+"answer": 2,
+"explain": "病毒把 MHC I 藏起來就躲過 CTL，但 NK 專找 MHC I 消失的細胞（missing self）。",
+"zh": "病毒讓細胞的 MHC I 下降以躲避 CD8 T 細胞，這時由誰負責清除？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-28",
+"source": "考古 W2",
+"num": 28,
+"stem": "Which of the following mature blood cells aren’t MHC class I?",
+"options": [
+"B cells",
+"Red blood cells",
+"T-cells",
+"Macrophages"
+],
+"answer": 1,
+"explain": "MHC I 在所有**有核**細胞。成熟紅血球沒有核。",
+"zh": "何種成熟血球不表現 MHC I？",
+"rep": [
+"考古 W3 第 10 題"
+],
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-29",
+"source": "考古 W2",
+"num": 29,
+"stem": "How do tumors evade the immune response?",
+"options": [
+"By secreting inflammatory cytokines, such as IF-6, TNF-α.",
+"By lowering the MHC class I secretion.",
+"By increasing humoral immunity.",
+"By increasing cell-mediated immunity.",
+"By lowering the lymphocyte number."
+],
+"answer": 1,
+"explain": "降低 MHC I，CTL 就看不到腫瘤抗原。",
+"zh": "腫瘤如何躲避免疫？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-30",
+"source": "考古 W2",
+"num": 30,
+"stem": "下列何種物質具有調理作用（opsonization），可增強 macrophage、neutrophils 的吞噬作用?",
+"options": [
+"Complement",
+"IL-1",
+"TNF-α",
+"Interferon"
+],
+"answer": 0,
+"explain": "補體的 C3b 是調理素。IL-1、TNF-α、interferon 是細胞激素。",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-31",
+"source": "考古 W2",
+"num": 31,
+"stem": "吞噬細胞在進行吞噬作用時會用到調理接受體（opsonic receptors），請選出屬於調理接受體的?",
+"options": [
+"CD94",
+"mannose receptor",
+"Selectin",
+"以上皆是"
+],
+"answer": 1,
+"explain": "Mannose receptor 直接抓病原表面的甘露糖。CD94 在 NK 上；selectin 是黏附分子。",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-32",
+"source": "考古 W2",
+"num": 32,
+"stem": "在活化補體系統的三個路徑中，哪個路徑是不一定需要有抗體或抗體抗原複合體（Ag-Ab complex Dependent）存在才能進行的？",
+"options": [
+"lectin pathway",
+"alternative pathway",
+"classical pathway",
+"以上皆需要"
+],
+"answer": [
+0,
+1
+],
+"explain": "替代路徑不需要抗體，凝集素路徑靠 MBL 認糖，也不需要抗體。",
+"any": 1,
+"note": "原答案只給 B。依機制 A 也成立，兩個都算對。考試若單選，選 B。",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-33",
+"source": "考古 W2",
+"num": 33,
+"stem": "先天性免疫系統不包括何種？",
+"options": [
+"吞噬細胞",
+"補體",
+"T 細胞",
+"NK 細胞"
+],
+"answer": 2,
+"explain": "T 細胞屬於後天免疫。",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-35",
+"source": "考古 W2",
+"num": 35,
+"stem": "下列何者為補體（complement）的三種活化路徑之最初會合點？",
+"options": [
+"C1qC1rC1s complex",
+"C4b",
+"C3 convertase",
+"C5 convertase"
+],
+"answer": 2,
+"explain": "三條路徑最先會合在 C3 convertase，第二個會合點才是 C5 convertase。",
+"note": "李岳倫老師今年投影片的題目，今年期中也考。",
+"rep": [
+"今年期中記題（114 級） 第 74 題",
+"113 級期中記題 第 65 題"
+],
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-36",
+"source": "考古 W2",
+"num": 36,
+"stem": "當補體系統啟動階梯式的活化過程中會形成 membrane attack complex（MAC），請問 MAC 是由那 些補體所組成的呢？",
+"options": [
+"C3a, C6, C7, C8, C9",
+"C3b, C6, C7, C8, C9",
+"C5a, C6, C7, C8, C9",
+"C5b, C6, C7, C8, C9"
+],
+"answer": 3,
+"explain": "MAC = C5b、C6、C7、C8、C9。陷阱是 C5a。",
+"note": "今年投影片題目。",
+"rep": [
+"113 級期中記題 第 67 題"
+],
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-37",
+"source": "考古 W2",
+"num": 37,
+"stem": "下列有關補體系統的凝集路徑（lectin pathway）中的關鍵分子 mannose-binding lectin（MBL）的描 述何者錯誤？",
+"options": [
+"可和細菌表面的醣蛋白上的 mannose 結合",
+"可與 MASP-1、MASP-2 以及 MASP-3 結合",
+"其功能在補體系統中和 C1q 分子相似",
+"其所參與的凝集路徑和替代路徑（alternative pathway）的作用機制較相似，與經典型路徑 (classical pathway)較不同"
+],
+"answer": 3,
+"explain": "凝集素路徑和古典路徑較像。",
+"note": "今年投影片題目。",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-39",
+"source": "考古 W2",
+"num": 39,
+"stem": "下列哪個是屬於 NK（natural killer）細胞上的抑制性接受體（inhibitory receptor）？",
+"options": [
+"CD14",
+"KIR-3D (short)",
+"CD94/NKG2A",
+"HLA-E"
+],
+"answer": 2,
+"explain": "KIR 要看尾巴：**long** 抑制、**short** 不抑制。CD14 在單核球上；HLA-E 是配體。",
+"rep": [
+"113 級期中記題 第 69 題"
+],
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-40",
+"source": "考古 W2",
+"num": 40,
+"stem": "對於先天性淋巴細胞（innate lymphoid cell）特性的敘述下列何者錯誤？",
+"options": [
+"先天性淋巴細胞表面不表現接受專一性抗原反應的反應接受器，因此其活化機制並非由辨識特 定的抗原而誘發",
+"自然殺手細胞（natural killer cell）屬於先天性淋巴細胞的成員",
+"ILC1 可分泌 IFN-γ 來對抗病毒或胞外細菌",
+"ILC2 可分泌 IL-4、IL-5、IL-13，可參與氣喘疾病的產生"
+],
+"answer": 2,
+"explain": "ILC1 對抗病毒與**胞內**細菌；ILC2 對抗寄生蟲、參與氣喘；ILC3 對抗**胞外**細菌。",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-41",
+"source": "考古 W2",
+"num": 41,
+"stem": "Which one of the following statements is true?",
+"options": [
+"The selectin consists of two not-covalently bound polypeptides (α and β).",
+"TH2 cells and eosinophils express CCR5 which allows them to respond to eotaxin.",
+"The CD94-NKG2A is an inhibitory receptor which blocks NK cell-mediated cytotoxicity.",
+"It is now known that the ligand for KIR2D is the HLA-E molecule."
+],
+"answer": 2,
+"explain": "兩條鏈（α、β）組成的是 integrin，selectin 是單鏈。Eotaxin 的受體是 CCR3。KIR2D 認 HLA-C。",
+"zh": "何者正確？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-42",
+"source": "考古 W2",
+"num": 42,
+"stem": "Which one of the following statements is not true?",
+"options": [
+"The classical complement activation pathway that acts as a positive feedback loop when C3 is split in the presence of an activator surface.",
+"The membrane attack complex (MAC) consists of the complements C5b, 6, 7, 8 and a variable number of C9 molecules.",
+"The lectin pathway for complement action is initiated by mannose on the pathogens.",
+"C4b2a is the classical pathway C3 convertase."
+],
+"answer": 0,
+"explain": "正回饋放大是**替代路徑**的特色：C3b 做出 C3bBb，C3bBb 又切更多 C3b。",
+"zh": "何者錯誤？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-43",
+"source": "考古 W2",
+"num": 43,
+"stem": "Which one of the following is not true about the alternative pathway of complement activation?",
+"options": [
+"Factor D is involved in the alternative pathway.",
+"The C3bBb complex is the C3 convertase of the alternative pathway.",
+"The alternative pathway is not linked to the classical pathway.",
+"C3 is the first protein activated in the alternative pathway."
+],
+"answer": 2,
+"explain": "替代路徑會放大其他兩條做出的 C3b，彼此相連。",
+"zh": "關於替代路徑，何者錯誤？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-44",
+"source": "考古 W2",
+"num": 44,
+"stem": "Which of the following does not belong to the opsonic receptors that express on phagocytes?",
+"options": [
+"TLR",
+"mannose receptor",
+"Fc receptor",
+"MHC class II"
+],
+"answer": 3,
+"explain": "MHC II 是呈現抗原用的。",
+"zh": "何者不屬於吞噬細胞的調理受體？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-47",
+"source": "考古 W2",
+"num": 47,
+"stem": "Which one of the following statements is not true?",
+"options": [
+"Leukocyte migration to inflammation is controlled by both leukocytes and endothelium.",
+"CR3 is an important selectin expressed on monocytes.",
+"Different chemokines cause different types of leukocytes to accumulate.",
+"In the first step of leukocyte adhesion, selectins bind to carbohydrates to slow the circulating Leukocytes."
+],
+"answer": 1,
+"explain": "CR3 是補體受體，也是 **integrin**，不是 selectin。",
+"zh": "何者錯誤？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-48",
+"source": "考古 W2",
+"num": 48,
+"stem": "Which one of the following statements is true?",
+"options": [
+"The selectin consists of two not-covalently bound polypeptides (α and β).",
+"Th2 cells and eosinophils express CCR5 which allows them to respond to eotaxin.",
+"The CD94-KIR-2D is an inhibitory receptor which blocks NK cell-mediated cytotoxicity.",
+"It is now known that the ligand for KIR-3D is the HLA-C molecule."
+],
+"answer": 3,
+"explain": "依講義，KIR 認 HLA-C、CD94/NKG2A 認 HLA-E。其他選項：兩條鏈的是 integrin；eotaxin 受體是 CCR3；CD94 配的是 NKG2A。",
+"note": "講義把 KIR2D、KIR3D 都配 HLA-C。較新的資料是 KIR2D 認 HLA-C，KIR3D 主要認 HLA-A、HLA-B。考試照講義選。",
+"zh": "何者正確？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-49",
+"source": "考古 W2",
+"num": 49,
+"stem": "Which one of the following statements is not correct?",
+"options": [
+"The alternative complement activation pathway that acts as a positive feedback loop when C3 is split in the presence of an activator surface.",
+"The membrane attack complex (MAC)consists of the components C5a, 6, 7, 8, and a variable number of C9 molecules.",
+"The lectin pathway for complement action is initiated by mannose on the pathogens.",
+"C4b2a is the classical pathway C3 Convertase."
+],
+"answer": 1,
+"explain": "MAC 用 C5**b**，不是 C5a。",
+"zh": "何者錯誤？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-50",
+"source": "考古 W2",
+"num": 50,
+"stem": "Which one of the following is not true about the alternative pathway of complement activation?",
+"options": [
+"Factor D is involved in the alternative pathway.",
+"The C3bBb complex is the C3 convertase of the alternative pathway.",
+"The alternative pathway is linked to the classical pathway.",
+"C4 is the first protein activated in the alternative pathway."
+],
+"answer": 3,
+"explain": "C4 只出現在古典與凝集素路徑。",
+"zh": "關於替代路徑，何者錯誤？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-51",
+"source": "考古 W2",
+"num": 51,
+"stem": "Which one of the following does not belong to the opsonic receptors that express on phagocytes?",
+"options": [
+"CD15 and toll-like receptor (TLR)",
+"Mannose receptor",
+"Fc receptor",
+"Complement receptor"
+],
+"answer": 0,
+"explain": "應該是 CD**14** 和 TLR4，不是 CD15。",
+"zh": "何者不屬於調理受體？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-53",
+"source": "考古 W2",
+"num": 53,
+"stem": "以下哪個不是 innate immunity 的成員？",
+"options": [
+"B cell",
+"Dendritic cell",
+"Macrophage",
+"NK cell"
+],
+"answer": 0,
+"explain": "B 細胞屬於後天免疫。",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-54",
+"source": "考古 W2",
+"num": 54,
+"stem": "先天免疫反應產生時，會造成白血球趨化作用的受體為下列何者？",
+"options": [
+"T cell receptor",
+"B cell receptor",
+"chemokine receptor",
+"Fc receptor"
+],
+"answer": 2,
+"explain": "趨化激素受體（chemokine receptor）負責「往濃度高的地方走」。",
+"rep": [
+"113 級期中記題 第 62 題"
+],
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m2-55",
+"source": "考古 W2",
+"num": 55,
+"stem": "經過調理作用（opsonization）後，吞噬細胞用來結合病原體的調理素（opsonin）是哪個受器？",
+"options": [
+"toll-like receptor",
+"complement receptor",
+"chemokine receptor",
+"lectin-like receptor Chapter 2,3：Innate Immunity 組長： 甯泰翔 勘誤組員：所有人 學藝：陳澤宇 授課老師：李岳倫 115. Sep. 19"
+],
+"answer": 1,
+"explain": "補體 C3b 是調理素，由 complement receptor（CR）抓住。",
+"rep": [
+"今年期中記題（114 級） 第 72 題"
+],
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m4b-24",
+"source": "考古 W4 下",
+"num": 24,
+"stem": "Activation of C3a results in all the following except.",
+"options": [
+"increase blood vessel permeability",
+"attraction of phagocytes",
+"acute inflammation",
+"fever",
+"None of the above"
+],
+"answer": 3,
+"explain": "C3a 是 anaphylatoxin（過敏毒素）：血管通透性增加、吸引白血球、急性發炎。發燒來自 IL-1、IL-6、TNF-α。",
+"zh": "C3a 的作用，何者除外？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "m4b-28",
+"source": "考古 W4 下",
+"num": 28,
+"stem": "The membrane attack stage of the complement cascade involves.",
+"options": [
+"initiation of the cascade",
+"production of inflammatory cytokines",
+"a ring-shaped protein digests holes in bacteria cell membrane and virus envelopes",
+"cleaving of C3 to yield C3a and C3b",
+"C1q binds to surface receptors on a membrane"
+],
+"answer": 2,
+"explain": "膜攻擊階段：C5b-9 圍成環狀孔洞。",
+"zh": "補體的膜攻擊階段是指？",
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "mid-y-71",
+"source": "今年期中記題（114 級）",
+"num": 71,
+"stem": "白血球為黏附於血管內皮上的三步驟（three-step model of leukocyte adhesion）所使用 到的包括有：(a)chemokine",
+"options": [
+"c，b，a",
+"b，c，a",
+"c，a，b",
+"a，c，b"
+],
+"answer": 2,
+"explain": "Selectin 滾動 → chemokine 觸發 → integrin 黏牢。",
+"note": "李岳倫老師今年投影片的題目，今年期中也考。",
+"rep": [
+"考古 W2 第 34 題"
+],
+"tags": [
+"先天免疫與補體"
+]
+},
+{
+"id": "mid-113-66",
+"source": "113 級期中記題",
+"num": 66,
+"stem": "一名60歲的男性患者，有黃疸而看診。其有30年的飲酒習慣，血液中B型肝炎抗體呈現陽性，且血中AST ALT上升，補體濃度下降。請問關於補體的敘述下列何者正確？",
+"options": [
+"補體能抑制吞噬作用",
+"補體與發炎反應無關",
+"補體能溶解細胞膜",
+"補體能啟動IgE抗體"
+],
+"answer": 2,
+"explain": "MAC 打洞。補體**促進**吞噬與發炎；啟動古典路徑的是 IgG 與 IgM，不是 IgE。",
+"tags": [
+"先天免疫與補體"
+]
+}
+]

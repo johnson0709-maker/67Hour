@@ -1,0 +1,1112 @@
+[
+{
+"id": "m1-1",
+"source": "考古 W1",
+"num": 1,
+"stem": "Which of the following is true for the contribution of Robert Koch?",
+"options": [
+"Discover a new type of living organisms.",
+"Establish the method of food preservation.",
+"Prove microorganisms causing diseases.",
+"Classify microorganisms by simple staining."
+],
+"answer": 2,
+"explain": "Koch 用炭疽桿菌證明「特定微生物造成特定疾病」。食品保存（巴斯德消毒法）是 Pasteur，簡單染色與發現微生物是 van Leeuwenhoek 等人的工作。",
+"zh": "關於 Robert Koch 的貢獻，何者正確？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-2",
+"source": "考古 W1",
+"num": 2,
+"stem": "Which of the following description of microbiota in the human body is FALSE?",
+"options": [
+"Microbes vary in species at different sites in the same individual.",
+"The compositions of microbes at the same site among individuals are variable.",
+"Some chronic diseases may cause by dysbiosis of gut microbiology.",
+"In microbiomes associated with human, the taxonomic diversity is great, also the functional properties are diversity.",
+"Microbiota not only occupy spaces to prevent possible pathogens invasion but also produce some metabolites with its host."
+],
+"answer": 3,
+"explain": "微生物相的**菌種**差異很大，但**功能**相近，稱為 functional redundancy（功能重複）。",
+"zh": "關於人體微生物相，何者錯誤？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-3",
+"source": "考古 W1",
+"num": 3,
+"stem": "An increase in antibiotic resistance has been observed in Klebsiella pseudomonas, and E. coli strains isolated from patients in medical centers. Direct transfer of a plasmid between two bacteria is defined as which of the following and which of structure forms during process?",
+"options": [
+"Competence/fimbriae",
+"Conjugation/sex pili",
+"Recombination/slime layer",
+"Transduction/nanotube",
+"Transformation/special transport channel"
+],
+"answer": 1,
+"explain": "兩隻細菌直接接觸、經 sex pilus（性線毛）傳質體 = conjugation（接合），是抗藥性擴散的主因。Transduction 靠噬菌體；transformation 是撿環境中的裸 DNA。",
+"zh": "兩隻細菌直接傳遞質體稱為什麼？過程中形成什麼構造？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-4",
+"source": "考古 W1",
+"num": 4,
+"stem": "Which of the following pairs between a bacterial structure and its functions is FALSE?",
+"options": [
+"Cell membrane－Nutrient or waste transport",
+"Flagella－Movement",
+"Fimbriae－Adhesion to host cells",
+"Inclusion body－Protein synthesis",
+"Cell wall－Maintain bacterial shape"
+],
+"answer": 3,
+"explain": "Inclusion body（包涵體）是儲存營養的小倉庫。合成蛋白質的是核糖體。",
+"zh": "細菌構造與功能的配對，何者錯誤？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-6",
+"source": "考古 W1",
+"num": 6,
+"stem": "Which theory can prove the relationship between microorganisms and diseases?",
+"options": [
+"Germ theory",
+"Spontaneous generation theory",
+"Koch’s postulate",
+"Semmelweis theory"
+],
+"answer": 2,
+"explain": "Koch's postulates（柯霍準則）是用來「證明因果」的步驟。Germ theory 只是主張，不是檢驗方法。",
+"zh": "哪個理論可以證明微生物與疾病的關係？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-7",
+"source": "考古 W1",
+"num": 7,
+"stem": "Which of the following structures is present in prokaryotic cells? a. 70S Ribosomes b. Nuclear membrane c. Cell wall d. Diploid chromosomes e. Plasmids f. Mitochondria",
+"options": [
+"a＋b＋d",
+"a＋c＋e",
+"a＋d＋f",
+"b＋d＋f"
+],
+"answer": 1,
+"explain": "原核生物有 70S 核糖體、細胞壁、質體。沒有核膜與粒線體，染色體是單套。",
+"zh": "原核細胞有哪些構造？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-8",
+"source": "考古 W1",
+"num": 8,
+"stem": "Which of the following structures mainly functions on adhesion to host cells?",
+"options": [
+"Flagella",
+"Fimbriae",
+"Capsule",
+"Peptidoglycan"
+],
+"answer": 1,
+"explain": "Fimbriae（纖毛）負責黏附，例如 *E. coli* 黏住腸道上皮的 D-mannose。鞭毛是移動，莢膜是抗吞噬。",
+"zh": "主要負責黏附宿主細胞的構造是？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-9",
+"source": "考古 W1",
+"num": 9,
+"stem": "The major mechanism and location to produce ATP during glucose metabolism in bacteria are",
+"options": [
+"oxidative phosphorylation, nucleoid",
+"substrate level phosphorylation, cytoplasm",
+"Phosphorylation",
+"oxidative phosphorylation, cell membrane"
+],
+"answer": 3,
+"explain": "細菌沒有粒線體，電子傳遞鏈在**細胞膜**上，氧化磷酸化是最主要的 ATP 來源。",
+"zh": "細菌代謝葡萄糖時，產生 ATP 的主要機制和位置？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-10",
+"source": "考古 W1",
+"num": 10,
+"stem": "The coding region of a gene is 102 nucleotides long, including both start and stop codons. Which of the following is the most likely effect of a single nucleotide deletion at position 76 in the coding codon?",
+"options": [
+"No effect on the polypeptide",
+"Only active site affected",
+"Changes in only the first 25 amino acids",
+"Changes in only the last 8 amino acids"
+],
+"answer": 3,
+"explain": "102 個核苷酸 = 34 個密碼子。第 76 個落在第 26 個密碼子，前 25 個胺基酸不變，之後讀碼框全部移位，影響最後 8 個。",
+"zh": "102 個核苷酸的編碼區（含起始與終止碼），第 76 位缺失一個核苷酸，最可能的結果是？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-11",
+"source": "考古 W1",
+"num": 11,
+"stem": "The primary use of Koch’s postulate is to?",
+"options": [
+"Clearly identify and characterize a particular microorganism.",
+"Isolate microorganisms from diseased animals.",
+"Develop vaccines for specific diseases.",
+"Demonstrate that a disease is caused by a microorganism."
+],
+"answer": 3,
+"explain": "目的就是證明「這個病由這個微生物引起」。",
+"zh": "Koch’s postulates 的主要用途？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-16",
+"source": "考古 W1",
+"num": 16,
+"stem": "Of the below, which exists within gram negative bacteria, and not in gram positive bacteria?",
+"options": [
+"Peptidoglycan",
+"lipid A",
+"Capsule",
+"Flagella"
+],
+"answer": 1,
+"explain": "Lipid A 屬於 LPS，只有 G(−) 有外膜與 LPS。",
+"zh": "何者存在於 G(−) 菌而 G(+) 菌沒有？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-20",
+"source": "考古 W1",
+"num": 20,
+"stem": "Which of the following must be in direct contact with a virus for infection?",
+"options": [
+"Transformation",
+"Transduction",
+"Transposition",
+"Conjugation"
+],
+"answer": 1,
+"explain": "Transduction（傳導）由噬菌體把前一個宿主的 DNA 帶到下一個。",
+"zh": "哪一種基因轉移必須有病毒參與？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-21",
+"source": "考古 W1",
+"num": 21,
+"stem": "Which of the following structures do all bacteria have?",
+"options": [
+"Capsule",
+"Flagella",
+"Plasmid",
+"Cell membrane"
+],
+"answer": 3,
+"explain": "細胞膜、DNA、核糖體是每隻細菌都有的。莢膜、鞭毛、質體都可有可無。",
+"zh": "所有細菌都有的構造？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-22",
+"source": "考古 W1",
+"num": 22,
+"stem": "Lysozymes can break down which of the following structures?",
+"options": [
+"Peptidoglycan",
+"Nucleic acid",
+"Lipopolysaccharide",
+"Lipoprotein"
+],
+"answer": 0,
+"explain": "Lysozyme（溶菌酶）切斷 NAG 與 NAM 之間的 β-1,4 鍵，也就是 peptidoglycan（肽聚糖）的骨架。",
+"zh": "溶菌酶可以分解什麼？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-23",
+"source": "考古 W1",
+"num": 23,
+"stem": "Which of the following is the most commonly used method for the definitive identification of the bacteria?",
+"options": [
+"Morphological characteristics",
+"Biochemical typing",
+"Serological typing",
+"Phage typing",
+"Antibiogram patterns"
+],
+"answer": 1,
+"explain": "實驗室最常用生化反應來鑑定到「種」。血清型、噬菌體型、抗生素圖譜用來再往下分到「亞種」。最精準的則是分析核酸。",
+"zh": "最常用來確認菌種的方法？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-24",
+"source": "考古 W1",
+"num": 24,
+"stem": "The most precise method for classifying bacteria is by analysis of",
+"options": [
+"Genetic material",
+"Whole-cell proteins",
+"Whole-cell sugar",
+"Whole-cell lipid",
+"Enzyme typing"
+],
+"answer": 0,
+"explain": "全基因體定序或 16S rRNA 直接看遺傳物質，最精確。注意和上一題「最常用」不同。",
+"zh": "最精確的細菌分類方法是分析什麼？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-25",
+"source": "考古 W1",
+"num": 25,
+"stem": "Most bacterial species are approximately in diameter and are therefore visible using the light microscope.",
+"options": [
+"10 μm",
+"100 μm",
+"1 μm",
+"1000 μm"
+],
+"answer": 2,
+"explain": "細菌約 1 μm，真核細胞約 10–100 μm，病毒約 20–300 nm。",
+"zh": "多數細菌的直徑約多少？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-26",
+"source": "考古 W1",
+"num": 26,
+"stem": "Which of the following is unique to gram-positive bacteria？",
+"options": [
+"Lipoteichoic acid",
+"Capsule",
+"Flagellum",
+"Porins"
+],
+"answer": 0,
+"explain": "Lipoteichoic acid（脂磷壁酸）只有 G(+) 有。Porin（孔蛋白）只在 G(−) 外膜。",
+"zh": "何者是 G(+) 菌獨有？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-27",
+"source": "考古 W1",
+"num": 27,
+"stem": "The peptide cross-link in bacterial cell wall is formed between the free amine of the diamino amino acid in the third position of the peptide and the",
+"options": [
+"L-lysine",
+"L-alanine",
+"D-glutamate",
+"D-alanine",
+"Glucosamine"
+],
+"answer": 3,
+"explain": "第 3 位的雙胺基酸（G(+) 多為 L-lysine，G(−) 為 DAP）和另一條的第 4 位 **D-alanine** 相連。Penicillin 就是模仿 D-Ala-D-Ala。",
+"zh": "肽聚糖的交聯，由第三位的雙胺基酸和什麼相連？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-28",
+"source": "考古 W1",
+"num": 28,
+"stem": "The structural sections of LPS are not included",
+"options": [
+"Lipid A",
+"Corepolysaccharide",
+"O-antigen",
+"Murein"
+],
+"answer": 3,
+"explain": "LPS = Lipid A ＋ core polysaccharide ＋ O antigen。Murein 是肽聚糖的別名。",
+"zh": "LPS 的構造不包括？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-29",
+"source": "考古 W1",
+"num": 29,
+"stem": "Which of the following in bacterial structure is not proteinaceous？",
+"options": [
+"Flagellum",
+"Pilus",
+"Capsule",
+"Porin"
+],
+"answer": 2,
+"explain": "多數莢膜是多醣。例外要記：*B. anthracis* 的莢膜是 poly-D-glutamic acid。",
+"zh": "何者不是蛋白質構成？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-30",
+"source": "考古 W1",
+"num": 30,
+"stem": "The mechanism of peptidoglycans synthesis can be divided into four steps. What is the fourth step？",
+"options": [
+"Precursor assembly",
+"Bactoprenol attachment",
+"Transpeptidation",
+"Translocation"
+],
+"answer": 2,
+"explain": "順序：胞內做前驅物 → 接上 bactoprenol → 翻到膜外 → **transpeptidation**（轉肽作用）交聯。最後一步就是 penicillin 的作用點。",
+"zh": "肽聚糖合成分四步，第四步是？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-31",
+"source": "考古 W1",
+"num": 31,
+"stem": "於 1928 年發現Penicillin 的英國科學家是",
+"options": [
+"Paul Ehrlich",
+"Robert Koch",
+"Louis Pasteur",
+"John Enders",
+"Alexander Fleming"
+],
+"answer": 4,
+"explain": "Fleming 1928 年發現 penicillin。Ehrlich 是化學療法；Koch 是細菌致病論。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-32",
+"source": "考古 W1",
+"num": 32,
+"stem": "The most important component in maintaining bacterial cell wall is",
+"options": [
+"Peptidoglycan",
+"cell outer membrane",
+"periplasmic space",
+"teichoic acid",
+"Fimbriae"
+],
+"answer": 0,
+"explain": "維持形狀與抵抗滲透壓靠肽聚糖。其他構造不是每隻菌都有。",
+"zh": "維持細菌細胞壁最重要的成分？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-33",
+"source": "考古 W1",
+"num": 33,
+"stem": "Regarding gram negative bacterial structure, which of the following descriptions is incorrect",
+"options": [
+"Periplasmic space contains many proteases, lipases, and other hydrolytic enzymes",
+"Periplasmic space beta-lactamase is an antibiotic digesting enzyme",
+"Having a cell membrane equals having greater resistance to antibiotics than gram positive",
+"Porin-like polysaccharides found in the inner membrane regulate trafficking of small particles"
+],
+"answer": 3,
+"explain": "Porin 是**蛋白質**，位於**外膜**。選項兩處都寫錯。",
+"zh": "關於 G(−) 菌的構造，何者錯誤？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-34",
+"source": "考古 W1",
+"num": 34,
+"stem": "Which of the following description of microbiota in human body is TRUE？",
+"options": [
+"Microbial species conserve at different sites in the same individual.",
+"The compositions of microbes at the same site among individuals are similar.",
+"Some chronic metabolic disorders may cause by dysbiosis of gut microbiome.",
+"In microbiomes associated with human, the taxonomic diversity is great but their functional properties are conserved.",
+"Microbiota only plays the role to occupy the surface space for prevention of pathogen invasion but not interacts with its host."
+],
+"answer": [
+2,
+3
+],
+"explain": "菌相失衡與肥胖、糖尿病有關；菌種多樣但功能相近。C、D 都正確。",
+"any": 1,
+"zh": "關於人體微生物相，何者正確？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-35",
+"source": "考古 W1",
+"num": 35,
+"stem": "The coding region of a gene is 363 nucleotides in length, including both start and stop codons. Which of the following would be the most likely effect of three nucleotides deletion at position 121-123 in the coding region？",
+"options": [
+"No effect on the polypeptide",
+"Only active site affected",
+"Changes in only the first 40 amino acids",
+"No polypeptide synthesis from amino acid position 41",
+"No change in protein sequences except missing one amino acid at position 41"
+],
+"answer": 4,
+"explain": "缺 3 個核苷酸，讀碼框不變，只少掉第 41 個胺基酸（121–123 正好是第 41 個密碼子）。",
+"zh": "363 個核苷酸的編碼區，缺失第 121–123 位，最可能的結果是？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-36",
+"source": "考古 W1",
+"num": 36,
+"stem": "Which of the following statement is false?",
+"options": [
+"Lysozyme is an enzyme in human tears and mucus",
+"The cytoplasmic membrane of most prokaryotes is surrounded by rigid peptidoglycans layers",
+"Mycoplasmas have no cell wall at all",
+"Teichoic acids are organic-soluble polymers of polyol phosphates, which have a fatty acid and are anchored in the cytoplasmic membrane."
+],
+"answer": 3,
+"explain": "Teichoic acid（磷壁酸）是**水溶性**的多元醇磷酸聚合物，多數接在肽聚糖上。接在細胞膜上的是 lipoteichoic acid。",
+"zh": "何者錯誤？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-37",
+"source": "考古 W1",
+"num": 37,
+"stem": "Which one of the followings statements about CO2 Supercritical Fluids is correct?",
+"options": [
+"Only use in food sterilization.",
+"Extraction of cell membrane lipids.",
+"The pressure at least more than 34 atm and 45℃.",
+"The pressure at least more than 54 atm and 45℃.",
+"The pressure at least more than 74 atm and 45℃."
+],
+"answer": 4,
+"explain": "題目問的是滅菌操作條件：壓力高於 74 atm、45°C。CO₂ 的臨界點是 31.1°C、73.8 atm。",
+"zh": "關於超臨界 CO₂ 滅菌，何者正確？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-38",
+"source": "考古 W1",
+"num": 38,
+"stem": "The alpaca in the pasture was unfortunately infected with Bacillus anthracis and died, but its fur is not discarded. How should it be processed into leather clothing without causing diseases to the processor? There are many methods except:",
+"options": [
+"Gama-radiation",
+"UV light",
+"ETO",
+"Glutaraldehyde",
+"Plasma gas"
+],
+"answer": 1,
+"explain": "UV 穿透力差，殺不完毛皮裡的炭疽孢子。Gamma 射線、環氧乙烷、戊二醛、電漿都能殺孢子。",
+"zh": "羊駝感染炭疽桿菌死亡，毛皮要做成皮衣，哪一種處理方法不適合？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-39",
+"source": "考古 W1",
+"num": 39,
+"stem": "Which of the following descriptions of microbiota in human body is true?",
+"options": [
+"Composition of microbial species is identical at different sites in the same individual.",
+"Dysbiosis of gut microbiome is only associated with intestinal diseases.",
+"The compositions of microbes the same site among individuals are identical.",
+"In microbiomes associated with human, the taxonomic diversity is great, but their function properties are similar."
+],
+"answer": 3,
+"explain": "菌種多樣性高，功能相近。菌相失衡不只影響腸道，也與代謝、免疫、癌症有關。",
+"zh": "關於人體微生物相，何者正確？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-40",
+"source": "考古 W1",
+"num": 40,
+"stem": "Which of the following pairs is matched correctly?",
+"options": [
+"Ehrlich－aseptic surgery",
+"Flemming－vaccination",
+"Pasteur－prove of germ theory",
+"Jenner－chemotherapy",
+"Koch－discovery of Penicillin"
+],
+"answer": 2,
+"explain": "Pasteur 證明 germ theory（細菌致病論）。Ehrlich：化學療法；Fleming：penicillin；Jenner：牛痘疫苗；Koch：柯霍準則；Lister：無菌手術。",
+"zh": "人物與貢獻的配對，何者正確？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-41",
+"source": "考古 W1",
+"num": 41,
+"stem": "Which of the following structures is ONLY found in bacteria?",
+"options": [
+"Phospholipid",
+"Lysosome",
+"Nucleoid",
+"Ribosome",
+"None of the above"
+],
+"answer": 2,
+"explain": "Nucleoid（類核）是細菌放 DNA 的區域，沒有核膜。磷脂和核糖體真核也有，lysosome 只有真核有。",
+"zh": "何者只存在於細菌？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-42",
+"source": "考古 W1",
+"num": 42,
+"stem": "Which of the following is true about Gram negative cell wall?",
+"options": [
+"It contains lipopolysaccharide in the outer membrane.",
+"It is not porous and permeable.",
+"The composition of cell wall is only peptidoglycan and teichoic acid.",
+"It keeps bacteria survive only in an isotonic environment.",
+"None of the above."
+],
+"answer": 0,
+"explain": "G(−) 外膜的外層就是 LPS。磷壁酸是 G(+) 的；外膜有 porin，所以有孔。",
+"zh": "關於 G(−) 細胞壁，何者正確？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-43",
+"source": "考古 W1",
+"num": 43,
+"stem": "Which of the following is not a chemical component of a bacterial cell wall?",
+"options": [
+"Cellulose",
+"Peptidoglycan",
+"Teichoic acid",
+"Peptide chains",
+"N-acetylmuramic acid"
+],
+"answer": 0,
+"explain": "Cellulose（纖維素）是植物的細胞壁。",
+"zh": "何者不是細菌細胞壁的成分？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-44",
+"source": "考古 W1",
+"num": 44,
+"stem": "Which function of bacteria organelle is false?",
+"options": [
+"Plasmid－extrachromosomal and gene exchange",
+"Fimbriae－mobility",
+"Cell wall－maintain shaped",
+"Cell membrane－Nutrient exchange",
+"Inclusion－nutrient storage"
+],
+"answer": 1,
+"explain": "Fimbriae 負責黏附，移動靠 flagella。",
+"zh": "細菌構造的功能，何者錯誤？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-45",
+"source": "考古 W1",
+"num": 45,
+"stem": "Which of the following statements is true about endospores?",
+"options": [
+"Endospores are for reproduction.",
+"Endospores are easily stained in Gram stain.",
+"Endospores help cells survive environment change.",
+"Endospores contain high metabolic activity."
+],
+"answer": 2,
+"explain": "Endospore（內孢子）是休眠構造，不是繁殖。外殼厚，Gram 染色染不進去；代謝幾乎停止。",
+"zh": "關於內孢子，何者正確？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-46",
+"source": "考古 W1",
+"num": 46,
+"stem": "During which growth phase will Gram positive bacteria be most susceptible to penicillin?",
+"options": [
+"Lag phase",
+"Log phase",
+"Death phase",
+"Stationary phase",
+"Equally the same"
+],
+"answer": 1,
+"explain": "Penicillin 擋的是「新」細胞壁合成，所以對分裂最旺盛的 log phase（對數期）最有效。",
+"zh": "G(+) 菌在哪個生長期對 penicillin 最敏感？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-47",
+"source": "考古 W1",
+"num": 47,
+"stem": "關於DNA複製下列選項何者不正確？",
+"options": [
+"DNA polymerase只參與一個方向的複製",
+"Leading strand複製具連續性",
+"Lagging strand的複製首先從RNA primer開始",
+"Helicase and gyrase將DNA螺旋結構拆開",
+"一股DNA複製方向只會向單一方向進行"
+],
+"answer": 0,
+"explain": "題意是 DNA 複製叉往**兩個方向**進行，polymerase 兩邊都參與。每一條新股本身都只能由 5' 往 3' 合成。",
+"note": "選項 A、E 的寫法接近，原答案為 A。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-48",
+"source": "考古 W1",
+"num": 48,
+"stem": "Synthesis of repressive genes is stopped by:",
+"options": [
+"Allosteric transit",
+"End-production bind to promoter",
+"Corepressor-repressor bind to operator",
+"Substrate bind to repressor",
+"Corepressor bind to operator"
+],
+"answer": 2,
+"explain": "可抑制型 operon（如 trp）：產物當 corepressor（輔抑制物）接上 repressor，複合體再坐上 **operator** 關掉轉錄。",
+"zh": "可抑制型基因如何停止表現？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-49",
+"source": "考古 W1",
+"num": 49,
+"stem": "Which of the following is true in bacterial gene expression?",
+"options": [
+"mRNA and protein synthesis occur simultaneously.",
+"mRNA needs to modify and translocate before protein synthesis.",
+"The definition of operon is that genes arrange one-by one and transcript individually.",
+"Most of metabolic genes in bacteria are regulated and express when the condition is correct."
+],
+"answer": 0,
+"explain": "細菌沒有核膜，mRNA 還在合成時核糖體就接上去，轉錄與轉譯同時進行。Operon 是多個基因**一起**轉錄。",
+"zh": "關於細菌基因表現，何者正確？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-50",
+"source": "考古 W1",
+"num": 50,
+"stem": "Genetic changes in bacteria can be brought about by:",
+"options": [
+"Mutation",
+"Conjugation",
+"Transformation",
+"Transduction",
+"All of the above"
+],
+"answer": 4,
+"explain": "突變是內部改變；接合、轉形、傳導是三種水平基因轉移。",
+"zh": "細菌的遺傳改變可由什麼造成？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "m1-51",
+"source": "考古 W1",
+"num": 51,
+"stem": "Which one of the followings is biguanide?",
+"options": [
+"Hexachlorophene",
+"Chlorhexidine",
+"Phenol",
+"Triclosan",
+"All of the above Bacterial Structure, Classification, Genetics and Metabolism 微免考古小隊：郭柏辰、陳竑宇、鄭凱元、林錦基、姚信安 學藝：陳澤宇"
+],
+"answer": 1,
+"explain": "Chlorhexidine（氯己定）是 biguanide，常用於手術前刷手和皮膚消毒。老師說醫院一定常聽到。",
+"zh": "何者是 biguanide 類消毒劑？",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-y-1",
+"source": "今年期中記題（114 級）",
+"num": 1,
+"stem": "有關人類正常菌相的敘述，何者錯誤？",
+"options": [
+"腸道菌相可藉由競爭養分與附生位置，抑制病原菌定殖",
+"長期使用廣效型抗生素可能破壞腸道菌相，導致困難縮狀桿菌（Clostridium difficile）過度增殖",
+"部分菌叢可合成維生素K等營養素，供宿主利用",
+"正常菌叢在任何情況皆不會引起人類疾病"
+],
+"answer": 3,
+"explain": "正常菌叢換了位置或宿主免疫下降就會致病，例如腸道 *E. coli* 跑到尿道。「任何情況皆不會」太絕對。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-y-2",
+"source": "今年期中記題（114 級）",
+"num": 2,
+"stem": "下列關於細菌結構的敘述，何者最適當？",
+"options": [
+"細菌核糖體為80S，與真核生物相同",
+"細菌染色體DNA由細胞核核膜包覆",
+"革蘭氏陰性菌外膜主要成分為LPS",
+"磷壁酸（Teichoic acid）為革蘭氏陰性菌細胞壁特有的成分"
+],
+"answer": 2,
+"explain": "細菌核糖體是 70S，沒有核膜；磷壁酸是 G(+) 特有。LPS 位在 G(−) 外膜的外層。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-y-3",
+"source": "今年期中記題（114 級）",
+"num": 3,
+"stem": "以下關於革蘭氏染色法原理的敘述何者正確？",
+"options": [
+"細菌外膜吸附住染劑留下顏色",
+"胜肽聚糖留下結晶紫-碘複合物，無法被酒精沖去",
+"活細菌將染劑吸收進胞內留下顏色",
+"加熱促使細胞釋出能受染色分子結合的蛋白"
+],
+"answer": 1,
+"explain": "厚肽聚糖被酒精脫水後孔洞變小，結晶紫–碘複合物留在裡面，所以 G(+) 呈紫色。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-y-4",
+"source": "今年期中記題（114 級）",
+"num": 4,
+"stem": "以下關於細菌結構與致病機轉何者正確？",
+"options": [
+"性纖毛Sex Pili的主要功能是Conjugation",
+"莢膜Capsule的組成成份是Peptidoglycan",
+"鞭毛flagella的主要功能是黏附到宿主細胞上",
+"O抗原是LPS中主要的致毒成份"
+],
+"answer": 0,
+"explain": "性線毛負責接合。莢膜多是多醣；鞭毛是移動；LPS 的毒性在 **Lipid A**，不是 O 抗原。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-y-6",
+"source": "今年期中記題（114 級）",
+"num": 6,
+"stem": "關於內生性孢子(Endospores)的敘述何者正確",
+"options": [
+"為真菌的營養細胞所產",
+"需耗費大量能量生成",
+"70%的酒精可將其消滅",
+"其組成為dipicolinic acid，Resistant to heat, dehydration"
+],
+"answer": 3,
+"explain": "內孢子含 dipicolinic acid（吡啶二羧酸）與鈣，耐熱、耐乾、耐化學物。70% 酒精殺不死孢子。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-y-7",
+"source": "今年期中記題（114 級）",
+"num": 7,
+"stem": "關於細菌跟氧氣的關係何者最適當？",
+"options": [
+"絕對嗜氧菌可以在無氧環境下行發酵作用",
+"絕對厭氧菌沒有SOD和Catalase 所以氧氣對他有絕對毒性",
+"兼性厭氧菌在有氧環境的生長較無氧快速",
+"耐氧厭氧菌在有氧環境下會改行有氧呼吸"
+],
+"answer": [
+1,
+2
+],
+"explain": "絕對厭氧菌缺 SOD 與 catalase，氧自由基會殺死它。兼性厭氧菌有氧時 ATP 多，長得較快。",
+"any": 1,
+"note": "記題的 B、C 依原理都成立，原卷用字可能不同，兩個都算對。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-y-8",
+"source": "今年期中記題（114 級）",
+"num": 8,
+"stem": "關於細菌的代謝何者最不適當?",
+"options": [
+"糖解作用在細胞質",
+"發酵作用的最終電子接受者是有機分子",
+"有氧呼吸的最終電子接受者是氧分子",
+"細菌的有氧呼吸發生在粒線體"
+],
+"answer": 3,
+"explain": "細菌沒有粒線體，有氧呼吸在**細胞膜**。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-y-9",
+"source": "今年期中記題（114 級）",
+"num": 9,
+"stem": "下列關於細菌質體（plasmid）的敘述，何者錯誤？",
+"options": [
+"常帶有抗藥性與毒力因子基因",
+"常有pilus基因，可作為水平基因轉移",
+"是染色體以外的DNA，兩者需要同時複製",
+"不同質體的大小、結構、拷貝數有很大差異"
+],
+"answer": 2,
+"explain": "質體**自己獨立複製**，不必和染色體同步，所以一隻菌裡可以有很多份。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-y-10",
+"source": "今年期中記題（114 級）",
+"num": 10,
+"stem": "下列關於原核生物基因結構與表現的敘述，何者正確？",
+"options": [
+"原核生物基因最終產物均為蛋白質",
+"原核生物轉錄轉譯可以同時進行",
+"原核生物coding gene普遍含有intron，形成mRNA後需經過剪接（RNA splicing）才能合成蛋白質",
+"原核生物coding gene先經過轉譯（translation）形成mRNA，再經過轉錄（transcrption）形成蛋白質"
+],
+"answer": 1,
+"explain": "沒有核膜，轉錄轉譯同時進行。細菌編碼基因通常沒有 intron；有些基因的最終產物是 RNA（rRNA、tRNA）。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-y-11",
+"source": "今年期中記題（114 級）",
+"num": 11,
+"stem": "下列何者為藉由噬菌體將一細菌的DNA傳遞至另一個細菌的方式？",
+"options": [
+"接合 Conjugation",
+"轉型 Transformation",
+"傳導 Transduction",
+"轉位 Transposition"
+],
+"answer": 2,
+"explain": "傳導靠噬菌體。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-y-12",
+"source": "今年期中記題（114 級）",
+"num": 12,
+"stem": "高壓滅菌釜的常規操作條件為何？",
+"options": [
+"160°C，2 小時",
+"100°C，30 分鐘",
+"63°C，30 分鐘",
+"121°C，15~20 分鐘，15 psi"
+],
+"answer": 3,
+"explain": "121°C、15 psi、15–20 分。160°C 兩小時是乾熱；63°C 30 分是巴斯德消毒。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-y-13",
+"source": "今年期中記題（114 級）",
+"num": 13,
+"stem": "下列何種化學消毒劑可以殺死細菌內孢子，常用於內視鏡等不耐熱器械的高級消毒？",
+"options": [
+"70% 酒精",
+"四級銨化合物",
+"戊二醛",
+"肥皂"
+],
+"answer": 2,
+"explain": "Glutaraldehyde（戊二醛）是高層次消毒劑，能殺孢子，用在內視鏡。酒精、四級銨都殺不死孢子。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-113-3",
+"source": "113 級期中記題",
+"num": 3,
+"stem": "下列敘述何者最適當？",
+"options": [
+"所有細菌皆有鞭毛flagellum",
+"細菌皆具有粒線體，為產生ATP的重要胞器",
+"胜肽聚糖peptidoglycan只有革蘭氏陰性菌具有",
+"僅革蘭氏陰性菌具有periplasmic space"
+],
+"answer": 3,
+"explain": "Periplasmic space（周質空間）是 G(−) 內外膜之間的空間。不是每隻菌都有鞭毛；細菌沒有粒線體；G(+) 和 G(−) 都有肽聚糖，差在厚薄。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-113-4",
+"source": "113 級期中記題",
+"num": 4,
+"stem": "關於革蘭氏染色法何者正確？",
+"options": [
+"染劑染色細胞外膜",
+"細胞壁嵌入第一個染劑",
+"細胞質吸入染劑而染色",
+"加熱固定時蛋白染色"
+],
+"answer": 2,
+"explain": "結晶紫會穿過細胞壁進到細胞質，G(+) 因為壁厚留得住。它染的不是外膜；加熱固定只是把菌黏在玻片上。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-113-11",
+"source": "113 級期中記題",
+"num": 11,
+"stem": "高壓蒸氣滅菌法的滅菌原理為何？",
+"options": [
+"低溫長時",
+"水蒸汽高溫",
+"乾燥高溫",
+"非游離輻射"
+],
+"answer": 1,
+"explain": "**濕熱**：高壓讓水蒸汽超過 100°C，使蛋白質變性，比乾熱有效率。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-113-12",
+"source": "113 級期中記題",
+"num": 12,
+"stem": "對於熱敏感的醫療器材，最適合的滅菌方法為何？",
+"options": [
+"乾熱滅菌",
+"紫外線滅菌",
+"高壓蒸氣滅菌",
+"Ethylene Oxide"
+],
+"answer": 3,
+"explain": "環氧乙烷（ETO）低溫、穿透力好，適合塑膠與精密器材。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-113-13",
+"source": "113 級期中記題",
+"num": 13,
+"stem": "下列哪種是醫院手術房常用於清潔手部或消毒病人皮膚的化學品",
+"options": [
+"稀釋漂白水",
+"高濃度雙氧水",
+"環己定",
+"加馬射線直接照射"
+],
+"answer": 2,
+"explain": "Chlorhexidine 刺激小、有殘留效果。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+},
+{
+"id": "mid-113-15",
+"source": "113 級期中記題",
+"num": 15,
+"stem": "溶菌酶(Lysozyme)是透過什麼方式協助消滅細菌？",
+"options": [
+"破壞細胞膜完整性",
+"抑制電子傳遞鏈",
+"降解細胞壁中的peptidoglycan",
+"切割pili，讓細菌無法黏附"
+],
+"answer": 2,
+"explain": "切 NAG–NAM 的 β-1,4 鍵。",
+"tags": [
+"細菌構造、代謝、遺傳與滅菌"
+]
+}
+]

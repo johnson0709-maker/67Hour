@@ -1,0 +1,190 @@
+[
+{
+"id": "m1-13",
+"source": "考古 W1",
+"num": 13,
+"stem": "How do pili or fimbriae on the surface of bacterial cells usually affect the virulence mechanism of the host?",
+"options": [
+"Attaches to a specific cell surface",
+"Strengthens the cell’s mobile force",
+"Resists phagocytosis",
+"Enhances the role of endotoxins"
+],
+"answer": 0,
+"explain": "Pili 與 fimbriae 靠上面的 adhesin（黏附素）抓住特定受體，這是感染的第一步。抗吞噬是莢膜的工作。",
+"zh": "細菌的 pili／fimbriae 通常如何影響致病力？",
+"tags": [
+"細菌致病機制"
+]
+},
+{
+"id": "m7-31",
+"source": "考古 W7",
+"num": 31,
+"stem": "Three organisms, Streptococcus pneumonia, Neisseria meningitides, and Haemophilus influenza cause the vast majority of cases of bacterial meningitis. What is the MOST important pathogenic component they share？",
+"options": [
+"Protein A",
+"Capsule",
+"Endotoxin",
+"Beta-lactamase"
+],
+"answer": 1,
+"explain": "三大腦膜炎菌都有**莢膜**，所以疫苗也都用莢膜。",
+"zh": "肺炎鏈球菌、腦膜炎雙球菌、流感嗜血桿菌最重要的共同致病成分？",
+"tags": [
+"細菌致病機制"
+]
+},
+{
+"id": "mid-y-14",
+"source": "今年期中記題（114 級）",
+"num": 14,
+"stem": "關於 A-B toxin，下列敘述何者錯誤？",
+"options": [
+"有兩個區域，A 區具有酵素活性。",
+"有兩個區域，B 區可以和宿主細胞結合。",
+"G+ 和 G− 都可以製造。",
+"只會在腸道組織造成損害。"
+],
+"answer": 3,
+"explain": "A = active（酵素），B = binding（結合）。白喉毒素傷心臟與神經，肉毒毒素傷神經，不限腸道。",
+"tags": [
+"細菌致病機制"
+]
+},
+{
+"id": "mid-y-15",
+"source": "今年期中記題（114 級）",
+"num": 15,
+"stem": "細菌逃避宿主免疫反應的機制，不包含下列何者？",
+"options": [
+"產生莢膜，阻礙調理作用。",
+"分泌殺白血球素，破壞吞噬細胞。",
+"以蛋白質 A 結合 IgG 的 Fc 部分。",
+"產生 β-lactamase。"
+],
+"answer": 3,
+"explain": "β-lactamase 是對付**抗生素**的，不是對付免疫。",
+"tags": [
+"細菌致病機制"
+]
+},
+{
+"id": "mid-y-16",
+"source": "今年期中記題（114 級）",
+"num": 16,
+"stem": "某些細菌產生的物質，可非專一性地大量活化 T 細胞，導致全身性過度免疫反應，此物質稱為何？",
+"options": [
+"超級抗原",
+"內毒素",
+"A-B 毒素",
+"細胞毒素"
+],
+"answer": 0,
+"explain": "超級抗原把 MHC II 和 TCR Vβ 直接夾在一起，一次活化 5–20% 的 T 細胞。",
+"rep": [
+"113 級期中記題 第 16 題"
+],
+"tags": [
+"細菌致病機制"
+]
+},
+{
+"id": "mid-113-5",
+"source": "113 級期中記題",
+"num": 5,
+"stem": "下列有關細菌的構造何者敘述錯誤？",
+"options": [
+"革蘭氏陽性菌含有一層厚厚的肽聚糖(peptidoglycan）",
+"莢膜（capsule）可以協助細菌抵抗吞噬作用",
+"纖毛（fimbriae)可以幫助細菌移動",
+"生物膜（biofilm）使細菌更容易附著在表面上"
+],
+"answer": 2,
+"explain": "纖毛是黏附用的，移動靠鞭毛。",
+"tags": [
+"細菌致病機制"
+]
+},
+{
+"id": "mid-113-14",
+"source": "113 級期中記題",
+"num": 14,
+"stem": "細菌逃脫宿主免疫反應的機制不包含下列何者",
+"options": [
+"分泌蛋白質酶降解宿主核糖體",
+"抑制lysosome 內酵素反應",
+"逃脫lysosome並在宿主細胞質進行複製",
+"抑制phagolysosome結合"
+],
+"answer": 0,
+"explain": "細菌不會分泌蛋白酶去分解宿主核糖體。抑制溶酶體、逃到細胞質（*Listeria*）、阻止融合（結核菌）都是真的。",
+"tags": [
+"細菌致病機制"
+]
+},
+{
+"id": "mn09",
+"source": "依今年共筆出的新題",
+"stem": "細菌要同時開始大量製造毒力因子，常靠下列哪一種機制得知菌數夠多了？",
+"options": [
+"Endospore formation",
+"Transformation",
+"Quorum sensing",
+"Phase variation"
+],
+"answer": 2,
+"explain": "細菌會分泌訊號分子，濃度夠高就代表菌數夠多，一起開啟基因。",
+"tags": [
+"細菌致病機制"
+]
+},
+{
+"id": "mn10",
+"source": "依今年共筆出的新題",
+"stem": "Salmonella 入侵腸道 M 細胞的方式屬於下列何者？",
+"options": [
+"Zipper mechanism，靠多個黏附素拉近細胞膜",
+"靠 actin tail 推進細胞",
+"靠莢膜與細胞膜融合",
+"Trigger mechanism，靠 T3SS 注射 effector 改變細胞骨架"
+],
+"answer": 3,
+"explain": "Trigger 是主動注射蛋白，讓細胞膜起皺把菌包進去。Actin tail 是進到細胞後才用來移動。",
+"tags": [
+"細菌致病機制"
+]
+},
+{
+"id": "mn11",
+"source": "依今年共筆出的新題",
+"stem": "下列有關內毒素的敘述，何者正確？",
+"options": [
+"可以做成類毒素疫苗",
+"作用部位是 Lipid A，經 CD14 與 TLR4 引起發炎",
+"只由革蘭氏陽性菌產生",
+"成分是蛋白質"
+],
+"answer": 1,
+"explain": "內毒素是 LPS，耐熱、不能做類毒素。可用鱟試劑 (LAL) 檢測。",
+"tags": [
+"細菌致病機制"
+]
+},
+{
+"id": "mn12",
+"source": "依今年共筆出的新題",
+"stem": "下列毒素與作用的配對，何者錯誤？",
+"options": [
+"炭疽 edema toxin：本身具 adenylate cyclase 活性",
+"Exotoxin A：ADP 核糖化 EF-2",
+"Shiga toxin：破壞 28S rRNA",
+"霍亂毒素：抑制 Gi"
+],
+"answer": 3,
+"explain": "霍亂毒素是讓 **Gs** 持續活化。抑制 Gi 的是百日咳毒素，兩者都使 cAMP 上升。",
+"tags": [
+"細菌致病機制"
+]
+}
+]

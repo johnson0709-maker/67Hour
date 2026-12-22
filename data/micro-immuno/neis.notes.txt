@@ -1,0 +1,54 @@
+> **依據：** 今年共筆 W7-2 與考古 W7（授課老師鍾筱菁）。Neisseria 部分依考古與教科書整理。
+
+## 一頁重點
+
+【必背】Neisseria：==G(−) 雙球菌、oxidase(+)、只感染人、IgA1 protease、LOS==。
+
+【必背】腦膜炎雙球菌：==有厚莢膜、有疫苗==、發酵 maltose。淋病雙球菌：==沒有莢膜、沒有專用疫苗==、靠 pili。
+
+【必背】==Antigenic variation== = 基因重組換樣子；==Phase variation== = slipped-strand mispairing 開或關。
+
+【必背】淋病併發症：==PID、不孕==、新生兒眼炎、關節炎。診斷用==NAAT==，不看抗體。
+
+【必背】Campylobacter jejuni：==微需氧、42°C、未熟雞肉==，併發==Guillain-Barré==。
+
+【必背】H. pylori：==urease(+)==、一端多根鞭毛、==VacA 空泡==、==CagA 經 T4SS → IL-8==。檢查用==urea breath test==。
+
+【必背】綠膿桿菌：==需氧、oxidase(+)、不發酵乳糖、藍綠色 pyocyanin==。==Exotoxin A 抑制 EF-2==。CF 病人靠==alginate== 做 biofilm。
+
+【易錯陷阱】抑制蛋白質合成的是==Exotoxin A==，不是 Exoenzyme S（T3SS，破壞細胞骨架）。
+
+【易錯陷阱】十二指腸潰瘍者胃癌風險==較低==。GBS 是==Campylobacter==，不是 H. pylori。
+
+## 兩隻 Neisseria
+
+| 項目 | N. gonorrhoeae | N. meningitidis |
+|---|---|---|
+| 莢膜 | 無 | 有 |
+| 糖 | Glucose | Glucose＋Maltose |
+| 位置 | 泌尿生殖道 | 鼻咽 |
+| 傳染 | 性接觸、產道 | 飛沫 |
+| 疾病 | 尿道炎、PID | 腦膜炎、紫斑、腎上腺出血 |
+| 疫苗 | 沒有專用疫苗 | 莢膜（A、C、W、Y），B 型用蛋白質 |
+| 高危險 | 性活躍者 | C5–C9 缺乏、宿舍 |
+
+## 三隻彎彎的菌
+
+| 項目 | Campylobacter | Helicobacter | Vibrio |
+|---|---|---|---|
+| 氧氣 | 微需氧 | 微需氧 | 兼性厭氧 |
+| 宿主 | 雞、牛 | 人 | 海水、人 |
+| 關鍵 | 42°C 生長 | Urease 很強 | 鹼性、鹽 |
+| 疾病 | 血便 | 胃炎、潰瘍、胃癌、MALT 淋巴瘤 | 水瀉 |
+| 後遺症 | GBS、反應性關節炎 | 胃癌 | 脫水 |
+
+## 綠膿桿菌的感染場景
+
+- **燒燙傷**：綠色膿、葡萄味。
+- **CF 病人**：黏液型菌株慢性肺炎。
+- **住院插管**：呼吸器肺炎、導尿管感染。
+- **隱形眼鏡**：角膜炎。
+- **糖尿病人**：惡性外耳炎。
+- **熱水池**：毛囊炎。
+
+【必懂】它很難殺，因為==外膜 porin 少、有排藥幫浦、有 β-lactamase、又會做 biofilm==。

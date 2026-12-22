@@ -1,0 +1,51 @@
+> **依據：** 今年共筆 W2-2（授課老師李岳倫）、今年投影片的 5 題練習與考古 W2。投影片的「白血球三步驟」今年期中也考了，記題內容相同。
+
+## 一頁重點
+
+【必背】白血球移行：==Selectin（滾動）→ Chemokine（觸發）→ Integrin（黏牢）==。
+
+【必背】補體三條路最先會合在==C3 convertase==。古典與凝集素用==C4b2a==，替代用==C3bBb==。
+
+【必背】補體功能：==C3b、C4b 調理==、==C3a、C5a 趨化與發炎==、==C5b-9 (MAC) 溶解==。中和是==抗體==的事。
+
+【必背】MAC 的組成：==C5b、C6、C7、C8、C9==。
+
+【必背】啟動者：古典==抗原抗體複合物（IgM、IgG）==；凝集素==MBL 認 mannose==；替代==C3 自發水解，不用抗體==。
+
+【必背】==TLR4 認 LPS==、==TLR3 認 dsRNA==、==TLR5 認鞭毛==、==TLR7／8 認 ssRNA==、==TLR9 認 CpG DNA==。
+
+【必懂】NK 認的是「==MHC I 不見了==」(missing self)；CTL 認的是「MHC I 上有外來胜肽」。
+
+【必背】NK 抑制型：==CD94/NKG2A（認 HLA-E）==、==KIR 長尾（有 ITIM）==。非抑制：==NKG2C、KIR 短尾==。
+
+【必背】ILC1 → ==IFN-γ，對付胞內菌==；ILC2 → ==IL-5、IL-13，寄生蟲與氣喘==；ILC3 → ==IL-17、IL-22，胞外菌==。
+
+【易錯陷阱】C5==a== 是趨化，C5==b== 才組成 MAC。
+
+【易錯陷阱】MBL 像==C1q==，所以凝集素路徑像==古典==，不像替代。
+
+## 三條補體路徑
+
+| 項目 | 古典 | 凝集素 | 替代 |
+|---|---|---|---|
+| 啟動 | IgM、IgG 複合物 | MBL、ficolin 認糖 | C3 自發水解、病原表面 |
+| 第一個成分 | C1 | MBL＋MASP | C3 |
+| 用到 C4、C2 | 有 | 有 | 沒有 |
+| 特有因子 | C1q、r、s | MASP | Factor B、D |
+| C3 convertase | C4b2a | C4b2a | C3bBb |
+| C5 convertase | C4b2a3b | C4b2a3b | C3bBb3b |
+
+【必懂】替代路徑的 C3bBb 會再切更多 C3，形成==正回饋放大==。不管哪一條先開始，最後都靠它放大。
+
+## 吞噬細胞的調理受體
+
+- **Mannose receptor**：直接抓病原的甘露糖。
+- **Fc receptor**：抓 IgG 的尾巴。
+- **Complement receptor**：抓 C3b。CR3、CR4 同時也是 integrin。
+- **CD14／TLR4**：LPS → LBP → CD14 → TLR4。
+
+## 殺細胞的三種方式
+
+1. **FasL–Fas**：接上就啟動 caspase。
+2. **TNF、lymphotoxin**：分泌出去。
+3. **Perforin＋granzyme**：打洞後送進酵素。

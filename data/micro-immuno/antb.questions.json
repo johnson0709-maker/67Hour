@@ -1,0 +1,835 @@
+[
+{
+"id": "m2-45",
+"source": "考古 W2",
+"num": 45,
+"stem": "下列何種細胞的抗原接受器（antigen receptor）會進行體細胞高度突變（somatic hypermutation）？",
+"options": [
+"T 細胞",
+"B 細胞",
+"巨噬細胞",
+"自然殺手細胞"
+],
+"answer": 1,
+"explain": "只有 B 細胞會做 somatic hypermutation（體細胞超突變）。TCR 一旦定型就不再改。",
+"note": "今年投影片題目。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m2-52",
+"source": "考古 W2",
+"num": 52,
+"stem": "Which one of the following is not true about antibodies?",
+"options": [
+"The hinge region of antibody is rich in proline residues and gives IgG, IgD, and IgA segmental flexibility.",
+"The κ and λ light-chain families contain V, J, and C gene segments.",
+"A nor mal antibody molecule contains only one light-chain type, either κ or λ, never both.",
+"T-cell epitopes may be composed of sequential or nonsequential amino acids"
+],
+"answer": 3,
+"explain": "T 細胞認的是切好的一段**連續**胜肽。不連續的構形表位只有 B 細胞認得。",
+"zh": "關於抗體，何者錯誤？",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-1",
+"source": "考古 W3",
+"num": 1,
+"stem": "Which one of the following is not true about antibodies?",
+"options": [
+"Antibodies are highly specific for the three-dimensional conformation of the epitope.",
+"There are five classes of antibodies-IgG, IgA, IgM, IgD and IgE.",
+"Circulating antibodies recognize antigen in serum and tissue fluids.",
+"Antibodies have a basic unit of two light chains and two heavy chains in a light-heavy-light-heavy arrangement."
+],
+"answer": 3,
+"explain": "排列是 light–**heavy–heavy**–light：兩條重鏈在中間。",
+"zh": "關於抗體，何者錯誤？",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-2",
+"source": "考古 W3",
+"num": 2,
+"stem": "Antibody heavy and light chains undergo structural modification called following antigen stimulation which fine-tunes their affinity.",
+"options": [
+"somatic point mutation",
+"recombination of V-J and V-D-J gene segments",
+"gene conversion",
+"N-nucleotide addition"
+],
+"answer": 0,
+"explain": "「抗原刺激之後」才發生、用來調高親和力的，只有 somatic point mutation（體細胞點突變）。其他都在骨髓、見到抗原之前。",
+"zh": "抗原刺激後，抗體經由什麼修飾來提高親和力？",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-3",
+"source": "考古 W3",
+"num": 3,
+"stem": "Which statement is incorrect about antibody?",
+"options": [
+"There are two domains in the light chain and four or five in the heavy chain, depending on their class.",
+"Hypervariable regions form the antigen-binding sites.",
+"Antibody light chains are encoded by V, D and J gene segments.",
+"In humans, IgG molecules of all subclasses cross the placenta and confer a high degree of passive immunity to the newborn."
+],
+"answer": 2,
+"explain": "輕鏈只有 V、J，沒有 **D**。",
+"zh": "關於抗體，何者錯誤？",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-4",
+"source": "考古 W3",
+"num": 4,
+"stem": "Which of the following immunoglobulin usually has polymeric form?",
+"options": [
+"IgM",
+"IgD",
+"IgG",
+"IgE"
+],
+"answer": 0,
+"explain": "IgM 是五聚體；分泌型 IgA 是雙聚體。IgD、IgG、IgE 都是單體。",
+"zh": "何種抗體通常是多聚體？",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-5",
+"source": "考古 W3",
+"num": 5,
+"stem": "Which of the following antibodies is commonly associated with allergic diseases such as asthma and hay fever?",
+"options": [
+"IgM",
+"IgA",
+"IgG",
+"IgE"
+],
+"answer": 3,
+"explain": "過敏與寄生蟲看 IgE。",
+"zh": "哪種抗體和氣喘、花粉熱等過敏有關？",
+"rep": [
+"考古 W3 第 11 題"
+],
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-6",
+"source": "考古 W3",
+"num": 6,
+"stem": "Which statement is incorrect about antibody?",
+"options": [
+"Heavy chains and light chains are linked together by disulfide bonds.",
+"The class and subclass of an antibody are determined by its light chain type.",
+"There are four human IgG subclasses (IgG1, IgG2, IgG3 and IgG4).",
+"IgM does not have a hinge region."
+],
+"answer": 1,
+"explain": "Class 與 subclass 由**重鏈**決定。",
+"zh": "關於抗體，何者錯誤？",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-7",
+"source": "考古 W3",
+"num": 7,
+"stem": "The antibodies found in mucous, saliva, and tears are.",
+"options": [
+"IgM",
+"IgA",
+"IgG",
+"IgE"
+],
+"answer": 1,
+"explain": "黏膜分泌物靠 IgA。",
+"zh": "黏液、唾液、眼淚中的抗體是？",
+"rep": [
+"考古 W4 下 第 20 題"
+],
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-8",
+"source": "考古 W3",
+"num": 8,
+"stem": "Which one of the following antibodies is the predominant antibody in primary immune response?",
+"options": [
+"IgM",
+"IgA",
+"IgG",
+"IgE"
+],
+"answer": 0,
+"explain": "初次反應以 IgM 為主，再次反應以 IgG 為主。",
+"zh": "初級免疫反應的主要抗體？",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-9",
+"source": "考古 W3",
+"num": 9,
+"stem": "對於 B、T 細胞的抗原受體（Antigen Receptor），下列那一種敘述正確？",
+"options": [
+"抗原受體的基因在胚原型（Germline）時，蛋白質可被表現",
+"遭遇抗原刺激前，抗原受體已呈現於細胞膜上",
+"抗原受體接受刺激後，本身單獨即可傳遞訊息使細胞活化",
+"細胞活化後，其抗原受體皆可被分泌到細胞外"
+],
+"answer": 1,
+"explain": "受體在遇到抗原之前就已經重組好、放在膜上。它的胞內尾巴很短，要靠 CD3 或 Igα/Igβ 才能傳訊；TCR 不會分泌出去。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-12",
+"source": "考古 W3",
+"num": 12,
+"stem": "下列何種抗體可有效抑制流行性感冒病毒入侵我們的呼吸道？",
+"options": [
+"IgG",
+"IgM",
+"IgA",
+"IgE"
+],
+"answer": 2,
+"explain": "呼吸道黏膜的防線是 IgA。",
+"rep": [
+"考古 W4 下 第 34 題"
+],
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-13",
+"source": "考古 W3",
+"num": 13,
+"stem": "被寄生蟲感染後，下列何種抗體會異常增加？",
+"options": [
+"IgA",
+"IgM",
+"IgG",
+"IgE"
+],
+"answer": 3,
+"explain": "寄生蟲感染 → Th2 → IL-4 → IgE 上升。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-14",
+"source": "考古 W3",
+"num": 14,
+"stem": "在 B 細胞發育及分化過程當中，會遵循 allelic exclusion 的法則來表現抗體，其抗體的基因表現順 序為？",
+"options": [
+"μ → λ → κ",
+"λ → κ → μ",
+"κ → μ → λ",
+"μ → κ → λ"
+],
+"answer": 3,
+"explain": "重鏈 μ 先，再試 κ，κ 失敗才試 λ。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-15",
+"source": "考古 W3",
+"num": 15,
+"stem": "下列哪兩種抗體需要 J chain 來形成多元體的構造？",
+"options": [
+"IgM, IgD",
+"IgM, IgG",
+"IgM, IgE",
+"IgM, IgA"
+],
+"answer": 3,
+"explain": "IgM 五聚體、IgA 雙聚體都要 J chain 串起來。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-16",
+"source": "考古 W3",
+"num": 16,
+"stem": "造成抗體多變性（Ab Diversity）的機制不包括下列哪項？",
+"options": [
+"Junctional diversity",
+"Multiple germ line V genes",
+"Gene cross over",
+"Assorted heavy and light chain"
+],
+"answer": 2,
+"explain": "Gene **crossover** 是減數分裂的現象。雞用的 gene **conversion** 才算抗體多樣性機制，兩個字別看錯。",
+"note": "今年投影片有同一題。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-17",
+"source": "考古 W3",
+"num": 17,
+"stem": "在抗體結構上的 V region 是負責與抗原結合的地方，而 V region 在構造上又可細分為幾個區域，請 問這些區域中的哪一部分胺基酸序列變異性（variability）最大？",
+"options": [
+"CDR1",
+"CDR2",
+"FR1",
+"CDR3"
+],
+"answer": 3,
+"explain": "CDR3 落在 V-(D)-J 接合處，又有 N、P 核苷酸，變異最大。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-18",
+"source": "考古 W3",
+"num": 18,
+"stem": "請問 B 細胞利用 Somatic Point Mutation 機制來製造抗體的多變性，是發生在 B 細胞發育過程中的 那一段時期？",
+"options": [
+"在 mature B cell 變為 activated B cell",
+"在 immature B cell 變為 mature B cell 過程",
+"在 pre-B cell 變為 Immature B cell 過程",
+"在 pro-B cell 變為 pre-B cell 過程中"
+],
+"answer": 0,
+"explain": "超突變只發生在成熟 B 細胞被抗原活化之後，地點是生發中心。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-19",
+"source": "考古 W3",
+"num": 19,
+"stem": "下列兩種敘述正確情形為何？ (1) T 細胞受器（TCR）α 及 β chain 之變異性，都可因 Junctional Diversity 而增加 (2) 此變異性增加是發生於第二高度變異區（The Secondary Hypervariable Region）",
+"options": [
+"1、2 都正確",
+"1、2 都錯誤",
+"1 錯誤，2 正確",
+"1 正確，2 錯誤"
+],
+"answer": 3,
+"explain": "接合多樣性落在**第三**高度變異區（CDR3），所以第二句錯。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-20",
+"source": "考古 W3",
+"num": 20,
+"stem": "B 型淋巴球抗體基因進行可變區（Variable Region）重組（Recombination），此過程發生於下列哪些 器官？",
+"options": [
+"胸腺",
+"骨髓",
+"脾臟",
+"腸道淋巴組織"
+],
+"answer": 1,
+"explain": "B 細胞的 V(D)J 重組在骨髓，T 細胞在胸腺。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-21",
+"source": "考古 W3",
+"num": 21,
+"stem": "在 B 型淋巴球發育分化過程當中，若有一 B 細胞表現抗體時，其 rearrangement of light chain κ gene 已表現成功，此時 B 細胞接下來會開始進行下列哪件事？",
+"options": [
+"誘發 heavy chain μ gene rearrangement",
+"誘發 light chain λ gene rearrangement",
+"抑制 light chain λ gene rearrangement",
+"以上皆會同時發生"
+],
+"answer": 2,
+"explain": "κ 成功後就關掉 λ，一隻 B 細胞只做一種輕鏈。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-22",
+"source": "考古 W3",
+"num": 22,
+"stem": "哪種抗體可以作為啟動補體典型途徑（Classical Pathway of Complement）的活化者？",
+"options": [
+"IgA",
+"IgD",
+"IgG",
+"IgE"
+],
+"answer": 2,
+"explain": "能活化古典路徑的只有 IgM 和 IgG。IgG 內的強弱是 IgG3 > IgG1 > IgG2，IgG4 不活化。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-23",
+"source": "考古 W3",
+"num": 23,
+"stem": "下列哪種抗體可透過母體胎盤進入嬰兒體內？",
+"options": [
+"IgA",
+"IgM",
+"IgG",
+"IgE"
+],
+"answer": 2,
+"explain": "只有 IgG 能過胎盤，靠 FcRn 運送。",
+"rep": [
+"考古 W4 下 第 29 題"
+],
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-24",
+"source": "考古 W3",
+"num": 24,
+"stem": "Epithelial cell 上的何種接收器可與 IgA 結合，並貢獻出 secretory component 的部分而黏附在 IgA 上？",
+"options": [
+"Poly Ig receptor",
+"Fc receptor",
+"Complement receptor",
+"Mannose receptor"
+],
+"answer": 0,
+"explain": "上皮的 poly-Ig receptor 把 IgA 送到腔面，切斷後留在 IgA 上的那段就是 secretory component（分泌片段）。它是**上皮細胞**做的，J chain 才是漿細胞做的。",
+"rep": [
+"113 級期中記題 第 71 題"
+],
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-25",
+"source": "考古 W3",
+"num": 25,
+"stem": "對於魚類、海鮮或是其他食物過敏者，在吃下這類食物後，會很快的出現全身性紅斑、甚至氣管收 縮現象，這是由於下列何種抗體所引起？",
+"options": [
+"IgA",
+"IgD",
+"IgE",
+"IgG"
+],
+"answer": 2,
+"explain": "食物過敏是 IgE 媒介的第一型過敏。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-26",
+"source": "考古 W3",
+"num": 26,
+"stem": "當病人住院後，有不明原因所引起之嘔吐，腹部疼痛，且以血清學檢查下列何種抗體效價增加四倍 以上時，可歸類為院內感染腸胃炎？",
+"options": [
+"IgA",
+"IgE",
+"IgG",
+"IgM"
+],
+"answer": 2,
+"explain": "成對血清中 IgG 上升 4 倍以上，代表「最近」感染。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-27",
+"source": "考古 W3",
+"num": 27,
+"stem": "有關不同類型（Isotype）免疫球蛋白在人體內分布的情形，下列敘述何者正確？",
+"options": [
+"血清中含量最高的是 IgA",
+"腸胃道黏膜中含量最高的為 IgE",
+"體組織液中有高含量的 IgG",
+"IgM 可以穿過胎盤，保護胎兒"
+],
+"answer": 2,
+"explain": "IgG 是血清與組織液中最多的抗體。IgM 太大，出不了血管也過不了胎盤。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-28",
+"source": "考古 W3",
+"num": 28,
+"stem": "下列哪一種免疫球蛋白受器常表現在肥大細胞（Mast Cell）表面上引發過敏反應？",
+"options": [
+"FcαRI",
+"FcεRI",
+"FcγRI",
+"FcγRIII"
+],
+"answer": 1,
+"explain": "FcεRI 是 IgE 的高親和力受體，在肥大細胞與嗜鹼性球上。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-29",
+"source": "考古 W3",
+"num": 29,
+"stem": "出生於溫哥華之加拿大籍華裔青年大衛，今年暑假第一次回臺灣探望高齡祖父母，搭機前接受過 2 次 B 型肝炎疫苗注射，他血清中對 B 型肝炎表面抗原的抗體最有可能的情形為何？",
+"options": [
+"第一次疫苗接種後第 5 天出現極高量 IgM",
+"第一次疫苗接種後第 5 天出現極高量 IgG",
+"第二次疫苗接種後第 5 天出現極高量 IgM",
+"第二次疫苗接種後第 5 天出現極高量 IgG"
+],
+"answer": 3,
+"explain": "第二劑時已有記憶 B 細胞，幾天內就有大量 IgG。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m3-30",
+"source": "考古 W3",
+"num": 30,
+"stem": "下列哪 2 種免疫球蛋白（Immunoglobulin），可以提供新生兒對抗病原菌保護力？",
+"options": [
+"IgA 與 IgD",
+"IgD 與 IgE",
+"IgE 與 IgG",
+"IgG 與 IgA"
+],
+"answer": 3,
+"explain": "IgG 經胎盤，IgA 經母乳。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m4b-12",
+"source": "考古 W4 下",
+"num": 12,
+"stem": "在沒有 T 細胞幫助下刺激產生的抗體，主要是下列哪種類型？ When there are no T cells helping production of antibodies, what type will it be?",
+"options": [
+"IgM",
+"IgG",
+"IgA",
+"IgE"
+],
+"answer": 0,
+"explain": "沒有 T 細胞幫忙就很難做類別轉換，所以多是 IgM。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m4b-19",
+"source": "考古 W4 下",
+"num": 19,
+"stem": "The specificity of an antibody is due to.",
+"options": [
+"the constant portions of the H and L chains",
+"its valence",
+"the H chains",
+"the L chains",
+"the variable portions of the H and L chains"
+],
+"answer": 4,
+"explain": "專一性由重鏈與輕鏈的**可變區**一起決定。",
+"zh": "抗體的專一性由什麼決定？",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m4b-21",
+"source": "考古 W4 下",
+"num": 21,
+"stem": "The additions to IgG, the antibodies that can fix complement are",
+"options": [
+"IgG",
+"IgM",
+"IgA"
+],
+"answer": 1,
+"explain": "IgG 與 IgM 能固定補體，題目已說除了 IgG，所以是 IgM。",
+"zh": "除了 IgG，還有哪種抗體能固定補體？",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m4b-22",
+"source": "考古 W4 下",
+"num": 22,
+"stem": "The presence of which of the following indicates a current infection rather than a pervious infection or vaccination?",
+"options": [
+"IgG",
+"IgM",
+"IgA",
+"IgD",
+"IgE"
+],
+"answer": 1,
+"explain": "IgM 出現早、消失快，代表**現在**感染。IgG 可能是舊感染或疫苗。",
+"zh": "哪一種抗體代表目前正在感染？",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m4b-23",
+"source": "考古 W4 下",
+"num": 23,
+"stem": "Antigen-antibody binding may result in all the following except.",
+"options": [
+"IL-2 production",
+"opsonization of antigen",
+"complement activation",
+"agglutination of antigen",
+"neutralization of the antigen"
+],
+"answer": 0,
+"explain": "IL-2 由活化的 T 細胞分泌。抗體結合抗原後可中和、調理、凝集、活化補體。",
+"zh": "抗原抗體結合的結果，何者除外？",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m4b-26",
+"source": "考古 W4 下",
+"num": 26,
+"stem": "All the following are true of IgG except.",
+"options": [
+"It confers congenital immunity",
+"It is the important factor of the secondary antibody response",
+"It is the major circulating antibody",
+"It is critically important in allergic reaction"
+],
+"answer": 3,
+"explain": "過敏反應靠 IgE。",
+"zh": "關於 IgG，何者除外？",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m4b-30",
+"source": "考古 W4 下",
+"num": 30,
+"stem": "All the following are characteristics of IgM except.",
+"options": [
+"It has 10 antigen binding site",
+"It contains a central J chain",
+"It is the first class synthesized by a plasma cell",
+"It can fix complement",
+"It is a dimer"
+],
+"answer": 4,
+"explain": "IgM 是**五聚體**，10 個結合位，含 J chain，是最早做出的抗體。",
+"zh": "關於 IgM，何者除外？",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m4b-31",
+"source": "考古 W4 下",
+"num": 31,
+"stem": "Which immunoglobulin classes can fix complement?",
+"options": [
+"IgM only",
+"IgG only",
+"IgD only",
+"IgE and IgA",
+"IgM and IgG"
+],
+"answer": 4,
+"explain": "IgM 與 IgG。",
+"zh": "哪些抗體能活化補體？",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "m4b-32",
+"source": "考古 W4 下",
+"num": 32,
+"stem": "The immunoglobulin class that has an Fc region that binds to receptors on basophils and mast cell is.",
+"options": [
+"IgA",
+"IgD",
+"IgE",
+"IgG",
+"IgM"
+],
+"answer": 2,
+"explain": "IgE 的 Fc 接上 FcεRI。",
+"zh": "Fc 會接在嗜鹼性球與肥大細胞上的是？",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "mid-y-53",
+"source": "今年期中記題（114 級）",
+"num": 53,
+"stem": "可作為可活化 B 淋巴細胞的抗原，其特性不包括下列哪一項？",
+"options": [
+"抗原上的epitope 多為親水性性質",
+"需有MHC 分子參與和抗原以及B 細胞上的受體相結合",
+"抗原上作為B 細胞認知的peptides，其序列可為具不連續性的氨基酸序列",
+"抗原可以是 protein、polysaccharide 或lipid"
+],
+"answer": 1,
+"explain": "BCR 直接結合完整抗原，不需要 MHC。需要 MHC 的是 TCR。",
+"rep": [
+"113 級期中記題 第 70 題"
+],
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "mid-y-56",
+"source": "今年期中記題（114 級）",
+"num": 56,
+"stem": "下列有關 T 細胞受體（T-cell receptor, TCR）與 B 細胞受體（B-cell receptor, BCR）的敘述，何者錯誤？",
+"options": [
+"TCR 由 α 鏈與 β 鏈（α and β chains）組成；BCR 則由兩條重鏈（heavy chains）與兩條輕鏈（light chains）組成，兩者皆具有可變區（variable region, V region）與恆定區（constant region, C region）。",
+"TCR 位於細胞膜上，具有一個抗原結合位；BCR 則可存在於細胞膜上或以分泌型抗體形式存在，具有兩個抗原結合位。",
+"BCR 就是膜上的抗體（membrane-bound antibody），因此其功能與分泌型抗體（secreted antibody）完全相同，皆可透過 Fab 區（Fab region）結合抗原，並透過 Fc 區（Fc region）執行免疫效應功能（effector functions）。",
+"TCR 必須辨識由主要組織相容性複合體（major histocompatibility complex, MHC）所呈現的抗原胜肽（antigenic peptide）。"
+],
+"answer": 2,
+"explain": "兩者抗原專一性相同，但功能不同：膜上的 BCR 負責**傳訊號**，分泌型抗體才用 Fc 去中和、調理、活化補體。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "mid-y-62",
+"source": "今年期中記題（114 級）",
+"num": 62,
+"stem": "2018 年諾貝爾生理醫學獎得主本庶佑（Tasuku Honjo）發現了 AID（activation-induced cytidine deaminase）。下列有關 AID 的敘述何者錯誤？",
+"options": [
+"Class switch recombination 起因為 AID 將 cytosine 轉變成 uridine，之後在 DNA 修復過程中產生 DNA 雙股斷裂，最後造成 DNA 重組",
+"Class switch recombination 由特定的 DNA 序列 recombination signal sequence（RSS）所主導，使抗體重鏈的 constant region 從 IgM 轉換成其他類型",
+"B 細胞所產生的抗體轉換為 IgE 時，也是由 AID 分子調控",
+"活化的 B 細胞在 germinal center 中，somatic hypermutation 改變的是 variable region；class switch 則改變重鏈 constant region（如 Cμ → Cα），variable region 不變"
+],
+"answer": 1,
+"explain": "RSS 是 **V(D)J 重組**用的，由 RAG 辨識。類別轉換靠 switch region 與 AID。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "mid-113-53",
+"source": "113 級期中記題",
+"num": 53,
+"stem": "有關於AID得敘述何者正確",
+"options": [
+"活化的B細胞在生發中心（germinal center）進行體細胞超突變（somatic hypermutation）",
+"和B-cell分泌IgE有關",
+"體細胞超突變（somatic hypermutation）需要 AID（activation-induced cytidine deaminase）一種脫胺酵素的參與，主要是作用在胞嘧啶（cytosine, C）上使之轉變為尿嘧啶（uridine, U），使DNA斷裂成單股之後連接另一個斷裂處的單股",
+"用RSS主導，能轉變IgM的基因"
+],
+"answer": [
+0,
+1
+],
+"explain": "AID 同時負責超突變與類別轉換，所以 IgE 的產生也要它。C 把超突變和類別轉換的步驟混在一起；RSS 是 V(D)J 用的。",
+"any": 1,
+"note": "113 級整理的答案是 A。B 也正確，都算對。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "mid-113-58",
+"source": "113 級期中記題",
+"num": 58,
+"stem": "親合力成熟作用（affinity maturation）是抗體對抗原的親合力增強的主要原因，有關親合力成熟作用的敘述，何者錯誤？",
+"options": [
+"活化的B細胞在生發中心（germinal center）進行體細胞超突變（somatic hypermutation），在Ig基因的變異區（variable region）和固定區（constant region）造成胺基酸序列的改變",
+"體細胞超突變（somatic hypermutation）需要AID（activation-induced cytidine deaminase）一種脫胺酵素的參與，主要是作用在胞嘧啶（cytosine, C）上使之轉變為尿嘧啶（uridine, U），再經過DNA修復作用引起突變",
+"活化的B細胞的抗原接受器（BCR）會因為超突變的結果造成對抗原親合力的改變，可能會減弱BCR對抗原的結合力，但也可能會增加親合力",
+"經過濾泡樹突細胞（follicular dendritic cell）上抗原的篩選後，只有親合力高的B細胞存活並大量增生，其餘親合力弱的B細胞則由於缺乏抗原刺激而凋亡"
+],
+"answer": 0,
+"explain": "超突變只改**可變區**。改固定區的是類別轉換。",
+"rep": [
+"113 級期中記題 第 68 題"
+],
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "mid-113-72",
+"source": "113 級期中記題",
+"num": 72,
+"stem": "關於抗體，下列敘述何者錯誤?",
+"options": [
+"IgM能通過胎盤提供嬰兒被動免疫",
+"成熟的B淋巴球可製造特異性的免疫球蛋白",
+"IgE濃度增加代表個體產生過敏或受寄生蟲感染",
+"抗體均由兩對多肽鏈組成，包括兩條重鏈兩條輕鏈"
+],
+"answer": 0,
+"explain": "IgM 太大過不了胎盤，過胎盤的是 IgG。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+},
+{
+"id": "mid-113-73",
+"source": "113 級期中記題",
+"num": 73,
+"stem": "V(D)J重組過程有許多蛋白參與，有關這些蛋白的敘述何者錯誤?",
+"options": [
+"RAG-1 和 RAG-2: 辨識RSS後產生DNA斷裂",
+"Artemis: 具 nuclease activity 可打開 DNA hairpin 產生 P-nucleotide",
+"TdT: 可標記 DNA 斷裂點或異常結構",
+"DNA Ligase IV: 連結 DNA 斷裂點"
+],
+"answer": 2,
+"explain": "TdT 是在接頭**隨機加入 N 核苷酸**。辨識斷裂端的是 Ku70/80。",
+"note": "今年投影片有同一題。",
+"tags": [
+"抗體與 B 細胞發育"
+]
+}
+]

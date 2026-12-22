@@ -1,0 +1,59 @@
+> **依據：** 今年共筆 W18-1（授課老師黃姿雯）與近兩年期中記題。
+
+## 一頁重點
+
+【必懂】感染順序：==進入 → 黏附 → 侵入或定殖 → 逃避免疫 → 造成傷害 → 離開==。
+
+【必背】黏附靠==adhesin==（多在 fimbriae）。黏上後做==biofilm==，數量夠了用==quorum sensing==一起開始做毒力因子。
+
+【必背】A-B toxin：==A 有酵素活性==、==B 負責結合==。G(+) 與 G(−) ==都會做==。
+
+【必背】Superantigen 把==MHC II 與 TCR Vβ==直接夾住，==非專一性==活化大量 T 細胞。代表：==TSST-1、SpeA、葡萄球菌腸毒素==。
+
+【必懂】內毒素 = ==Lipid A== → LBP → ==CD14／TLR4== → ==IL-1、TNF-α、IL-6== → 發燒、休克。用==鱟試劑 (LAL)==檢測。
+
+【必背】致病島（pathogenicity island）：毒力基因集中的==染色體區段==，可以==水平轉移==。
+
+【易錯陷阱】==β-lactamase==對付的是抗生素，不算逃避免疫。
+
+## 外毒素與內毒素
+
+| 項目 | 外毒素 | 內毒素 |
+|---|---|---|
+| 成分 | 蛋白質 | LPS 的 Lipid A |
+| 來源 | G(+) 與 G(−) | 只有 G(−) |
+| 釋放 | 主動分泌 | 菌死亡裂解時 |
+| 耐熱 | 多數不耐熱 | 耐熱 |
+| 毒性 | 很強、有專一性 | 較弱、反應都相似 |
+| 能做成類毒素 | 可以 | 不行 |
+
+【易錯陷阱】外毒素多半怕熱，例外是==葡萄球菌腸毒素==、==B. cereus 嘔吐毒素==、==ETEC 的 ST==、==腸炎弧菌 TDH==。
+
+## A-B toxin 一次整理
+
+| 毒素 | 作用 | 結果 |
+|---|---|---|
+| 白喉毒素、綠膿桿菌 Exotoxin A | ADP 核糖化 EF-2 | 停止蛋白質合成 |
+| Shiga toxin | 切 28S rRNA | 停止蛋白質合成 |
+| 霍亂毒素、ETEC LT | 活化 Gs | cAMP 上升、水瀉 |
+| 百日咳毒素 | 抑制 Gi | cAMP 上升 |
+| 炭疽 edema toxin | 本身就是 adenylate cyclase | cAMP 上升、水腫 |
+| 破傷風毒素 | 擋 GABA／glycine | 痙攣 |
+| 肉毒毒素 | 擋 acetylcholine | 弛緩麻痺 |
+
+## 怎麼躲過免疫
+
+| 手法 | 例子 |
+|---|---|
+| 莢膜抗吞噬 | 肺炎鏈球菌、Hib、腦膜炎雙球菌 |
+| 假裝成人體 | GAS 的 hyaluronic acid 莢膜 |
+| 換外表（抗原變異） | 淋病雙球菌 |
+| 切 IgA | Neisseria、Hib、肺炎鏈球菌 |
+| 把抗體裝反 | S. aureus 的 protein A |
+| 切 C5a | S. pyogenes |
+| 阻止吞噬體與溶酶體融合 | 結核菌 |
+| 逃到細胞質 | Listeria、Shigella |
+| 分解 H₂O₂ | S. aureus 的 catalase |
+| 築牆 | S. aureus 的 coagulase |
+
+【必懂】侵入有兩種：==Zipper==（黏很多受體，讓細胞自己吞）與==Trigger==（用 ==T3SS== 注射蛋白，改變細胞骨架，例如 Salmonella）。
