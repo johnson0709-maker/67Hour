@@ -9,7 +9,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#17252a">
 <link rel="apple-touch-icon" href="assets/icon-192.png">
-<script>try{document.documentElement.dataset.mode=JSON.parse(localStorage.getItem("bs")||"{}").mode||"calm"}catch(e){}</script>
+<script>try{var b=JSON.parse(localStorage.getItem("bs")||"{}"),d=document.documentElement.dataset;d.mode=b.mode||"calm";d.theme=(b.theme&&b.theme!=="auto"?b.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches)?"dark":"light"}catch(e){}</script>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -17,7 +17,7 @@
 <header>
   <a class="brand" href="#/">67Hour</a>
   <div id="mode" role="group" aria-label="學習模式"><button value="calm">平時</button><button value="sprint">衝刺</button></div>
-  <nav aria-label="主選單"><span id="links"></span><button id="mbtn" aria-expanded="false" aria-controls="music">音樂</button></nav>
+  <nav aria-label="主選單"><span id="links"></span><button id="theme" type="button">深色</button><button id="mbtn" aria-expanded="false" aria-controls="music">音樂</button></nav>
 </header>
 <main id="main" tabindex="-1"><p>載入中…</p></main>
 <aside id="music" aria-label="音樂播放器" hidden></aside>
