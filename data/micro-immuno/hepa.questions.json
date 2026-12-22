@@ -230,7 +230,7 @@
 "The nucleocapsid of HDV contains single stranded (-), circular RNA",
 "Transmission of HDV can occur either via coinfection with HBV or superinfection on hepatitis B carrier state",
 "HDV is a defective virus, because it needs a helper virus to supply polymerase for viral genome replication",
-"HDV may have originated from a class of plant pathogens called viroid （第"
+"HDV may have originated from a class of plant pathogens called viroid"
 ],
 "answer": 2,
 "explain": "HDV 向 HBV 借的是**表面抗原 HBsAg** 當外套，不是聚合酶。它的 RNA 由宿主 RNA polymerase II 複製。",
