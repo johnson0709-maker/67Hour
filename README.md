@@ -31,6 +31,15 @@
 - `index.json` 科目的 `sets` 是考前題組：`slide`（`slide:1` 的題目）、`rep`（有 `rep`）、`f114`（來源含「114 期末」）。
 - 題目的 `id` 用過就不要改，實力表靠它累積紀錄。
 
+## 搜尋
+
+任何頁面按 `Ctrl K` 或 `/` 打開。程式在 `assets/search.js`，沒有用外部套件。
+
+- 結果分成章節、重點、圖解、考古題、練習題、國考題，目前學期和這次考試範圍排前面。
+- 右側直接看內容，題目按 Enter 才顯示答案；手機改成點一下展開。
+- 英文從字首比對，全大寫縮寫要整個字相同；拼錯時會提示最接近的字。
+- `#/find/考古題/關鍵字` 可以把搜到的題目整組拿來練。
+
 ## 公開與私人教材
 
 這個 repo 是公開的，放進來的內容任何人都看得到。站長選擇公開自己班上的共筆整理與考古題；共筆作者的姓名、信箱、學號，以及教科書圖片和老師投影片原檔都不收。
@@ -80,7 +89,6 @@
 | [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) | 複習排程 | MIT |
 | [markmap](https://github.com/markmap/markmap) | 心智圖 | MIT |
 | [D3](https://github.com/d3/d3) | markmap 的繪圖基礎 | ISC |
-| [MiniSearch](https://github.com/lucaong/minisearch) | 全文搜尋 | MIT |
 | [marked](https://github.com/markedjs/marked) | Markdown | MIT |
 | [DOMPurify](https://github.com/cure53/DOMPurify) | 過濾匯入內容 | Apache-2.0／MPL-2.0 |
 

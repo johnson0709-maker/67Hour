@@ -279,16 +279,19 @@ function music(){
   function toggle(on){box.hidden=!on;btn.setAttribute("aria-expanded",String(on));if(!on)btn.focus()}
 }
 
+/* 自己畫的線條圖示 */
+const PATH={search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/>',"":'<path d="M4 5.5c3-1 5.500-.5 8 1.500 2.500-2 5-2.500 8-1.500v13c-3-1-5.500-.5-8 1.500-2.500-2-5-2.500-8-1.500z"/><path d="M12 7v13"/>',practice:'<path d="m5 19 1-4L16.500 4.500l3 3L9 18z"/><path d="M13 20h7"/>',review:'<path d="M4.500 12a7.500 7.500 0 1 0 2.300-5.400"/><path d="M4 4v4h4"/><path d="M12 8v4.500l3 1.500"/>',exam:'<circle cx="12" cy="13.500" r="7"/><path d="M12 10v3.500l2.500 1.500M10 3h4"/>',power:'<path d="M5 20v-6M12 20V5M19 20v-9"/>',hot:'<path d="M12 3c1 4 5 5.500 5 10.500a5 5 0 0 1-10 0c0-2 1-3 2-4 .5 1.500 1.500 2 2 2 .5-3-.5-5 1-8.500z"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600 7 7M17 17l1.400 1.400M5.600 18.400 7 17M17 7l1.400-1.400"/>',moon:'<path d="M19 14.500A7.500 7.500 0 0 1 9.500 5a7.500 7.500 0 1 0 9.500 9.500z"/>',music:'<path d="M9 18V6l10-2v12"/><circle cx="6.500" cy="18" r="2.500"/><circle cx="16.500" cy="16" r="2.500"/>'};
+const ICON=n=>{const s=el("span",{class:"ic","aria-hidden":"true"});s.innerHTML=`<svg viewBox="0 0 24 24">${PATH[n]}</svg>`;return s};
 /* 兩個模式：calm 平時（一章一章讀完整）、sprint 衝刺（只看考點） */
-const NAV={calm:[["#/","學習"],["#/practice","練習"],["#/review","複習"],["#/exam","模擬考"],["#/power","實力"],["#/search","搜尋"],["#/data","教材"]],sprint:[["#/","衝刺"],["#/hot","高頻"],["#/practice","練習"],["#/exam","模擬考"],["#/power","實力"],["#/search","搜尋"],["#/data","教材"]]};
+const NAV={calm:[["#/","學習"],["#/practice","練習"],["#/review","複習"],["#/exam","模擬考"],["#/power","實力"]],sprint:[["#/","衝刺"],["#/hot","高頻"],["#/practice","練習"],["#/exam","模擬考"],["#/power","實力"]]};
 const sysDark=matchMedia("(prefers-color-scheme:dark)");
 const dark=()=>S.theme==="auto"?sysDark.matches:S.theme==="dark";
 function mode(m){
   if(m){S.mode=m;save()}
   const D=document.documentElement.dataset;D.mode=S.mode;D.theme=dark()?"dark":"light";
-  const th=$("#theme");th.hidden=S.mode==="sprint";th.textContent=dark()?"淺色":"深色";th.setAttribute("aria-label","切換成"+th.textContent);
+  const th=$("#theme");th.hidden=S.mode==="sprint";th.replaceChildren(ICON(dark()?"sun":"moon"));th.title=dark()?"切換成淺色":"切換成深色";th.setAttribute("aria-label",th.title);
   $('meta[name=theme-color]')?.setAttribute("content",S.mode==="sprint"?"#0d0d0f":dark()?"#111a1d":"#f6f8f8");
-  $("#links").replaceChildren(...NAV[S.mode].map(([h,t])=>el("a",{href:h},t,h==="#/review"?el("span",{id:"due"}):null)));
+  $("#links").replaceChildren(...NAV[S.mode].map(([h,t])=>el("a",{href:h},ICON(h.slice(2)),el("span",{class:"lb"},t),h==="#/review"?el("span",{id:"due"}):null)));
   document.querySelectorAll("#mode button").forEach(b=>b.setAttribute("aria-pressed",String(b.value===S.mode)));badge();
 }
 
@@ -632,27 +635,12 @@ const V={
     const total=Object.keys(S.cards).length;
     return [el("h1",{},"今日複習"),items.length?drill(items.slice(0,60),()=>badge()):el("p",{},total?`今天沒有到期的項目。排程裡有 ${total} 項，到期當天會出現在這裡。`:"還沒有複習排程。做過的題目和必背卡會自動排進來。"),items.length?null:el("a",{class:"btn",href:"#/"},"回首頁")];
   },
-  async search(){
-    await lib("assets/vendor/minisearch.js");
-    const out=el("div",{"aria-live":"polite"});
-    /* 英文用單字、中文用相鄰兩字切詞，英文可容許少量拼錯 */
-    const tok=t=>(t.toLowerCase().match(/[a-z0-9β-]+|[\u4e00-\u9fff]+/g)||[]).flatMap(w=>/[\u4e00-\u9fff]/.test(w)&&w.length>1?Array.from({length:w.length-1},(_,i)=>w.slice(i,i+2)):[w]);
-    const ms=new MiniSearch({fields:["t"],storeFields:["t","u","c"],tokenize:tok,processTerm:x=>x}),docs=[];
-    await Promise.all(allReady().map(({s,c})=>chapter(s.id,c.id)));for(const {s,c} of allReady()){const d=await chapter(s.id,c.id),u=`#/${s.id}/${c.id}`;
-      d.notes.split("\n").filter(l=>/[\w\u4e00-\u9fff]/.test(l)).forEach(l=>docs.push({t:l.replace(/==|[*#>|]/g," ").replace(/\s+/g," ").trim(),u,c:c.title}));
-      d.qs.forEach(q=>docs.push({t:q.stem+" "+(q.zh?q.zh+" ":"")+q.options.join(" "),u:u+"/quiz",c:"選擇題"}))}
-    ms.addAll(docs.map((d,id)=>({id,...d})));
-    const inp=el("input",{type:"search",id:"s",placeholder:"例如：等容收縮、isovolumic、EF",oninput(){
-      const w=inp.value.trim();if(!w){out.replaceChildren();return}
-      const l=ms.search(w,{prefix:true,combineWith:"AND",fuzzy:t=>/^[a-z]{5,}$/.test(t)?.2:false}).slice(0,20);
-      out.replaceChildren(l.length?el("ul",{class:"rows"},l.map(x=>el("li",{},el("a",{href:x.u},el("span",{},x.t.length>110?x.t.slice(0,109)+"…":x.t),el("small",{},x.c))))):el("p",{},"找不到符合的內容，換一個關鍵字試試。"));
-    }});
-    setTimeout(()=>inp.focus());return [el("h1",{},el("label",{for:"s"},"搜尋重點與題目")),inp,out];
-  },
+  async search(){setTimeout(()=>Find.open());return V.home()},
+  async find(g,v){g=decodeURIComponent(g||"");v=decodeURIComponent(v||"");const l=await Find.set(g,v);return [el("h1",{},g==="one"?"練這一題":`「${v}」的${g}`),l.length?drill(l.map(q=>({q}))):el("p",{},"找不到這些題目。",el("button",{class:"btn",onclick:()=>Find.open(g==="one"?"":v)},"重新搜尋"))]},
   data(){
     const msg=el("p",{class:"msg","aria-live":"polite"});
     const say=(t,e)=>{msg.className="msg"+(e?" err":"");msg.textContent=t};
-    const fresh=async t=>{await loadPacks();for(const k in cache)delete cache[k];await route();$(".msg").textContent=t};
+    const fresh=async t=>{await loadPacks();for(const k in cache)delete cache[k];Find.reset();await route();$(".msg").textContent=t};
     return [el("h1",{},"教材與備份"),el("p",{},"講義、共筆和考古做成教材包（.json）後從這裡匯入。檔案只存在這台裝置的瀏覽器，不會上傳，也不會出現在公開網站上。"),
       el("h2",{},el("label",{for:"pk"},"匯入教材包（可一次選多個）")),el("input",{type:"file",id:"pk",accept:".json",multiple:true,async onchange(){
         const ok=[];for(const f of this.files){let p;try{p=JSON.parse(await f.text())}catch{say(`「${f.name}」不是有效的 JSON 檔案。`,1);return}
@@ -694,14 +682,14 @@ let turn=0;
 async function route(){
   const me=++turn,[a,b,t]=location.hash.replace(/^#\/?/,"").split("/");let v;
   if(a==="cram"&&S.mode!=="sprint")mode("sprint");
-  try{v=await(!a?V.home():["set","mix","weak","fav","sheet","analysis","topic"].includes(a)?(subject(b)?V[a](b,t):V.none()):["practice","exam"].includes(a)?V[a](b,t):["cram","review","search","data","power","hot","roots","account"].includes(a)?V[a]():!subject(a)?V.none():b?V.chapter(subject(a),b,t):V.subject(subject(a)))}
+  try{v=await(!a?V.home():["set","mix","weak","fav","sheet","analysis","topic"].includes(a)?(subject(b)?V[a](b,t):V.none()):["practice","exam","find"].includes(a)?V[a](b,t):["cram","review","search","data","power","hot","roots","account"].includes(a)?V[a]():!subject(a)?V.none():b?V.chapter(subject(a),b,t):V.subject(subject(a)))}
   catch(e){v=[el("h1",{},"這一頁載入失敗"),el("p",{},e.message+"。請確認網路後重新整理。")]}
   if(me!==turn)return;
   main.replaceChildren(...v.filter(Boolean));document.querySelectorAll("#links a").forEach(x=>x.getAttribute("href")==="#/"+(a==="cram"?"":a||"")?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));
   document.title=(main.querySelector("h1")?.textContent||"")+"｜"+IX.title;badge();
 }
-addEventListener("hashchange",()=>{route().then(()=>{scrollTo(0,0);main.focus({preventScroll:true})})});
+addEventListener("hashchange",()=>{route().then(()=>{scrollTo(0,0);main.focus({preventScroll:true});Find.land()})});
 $(".skip").onclick=e=>{e.preventDefault();main.focus()};
 if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
-(async()=>{try{IX=await get("data/index.json",1);BASE=IX.subjects;$(".brand").textContent=IX.title;await loadPacks();try{QT=await get("data/quotes.json",1)}catch{}const acc=$("#acc"),lab=()=>{acc.textContent=!Cloud.user?"登入":{busy:"同步中",err:"同步失敗",ok:"已同步"}[Cloud.state]||"帳號"};try{Cloud.init(await get("data/cloud.json",1),lab)}catch{}acc.hidden=!Cloud.ready;lab();window.IXok=1;Cloud.sync(S,m=>{S={...S,...m};save();route()}).catch(()=>{});$("#mbtn").onclick=music;$("#theme").onclick=()=>{S.theme=dark()?"light":"dark";save();mode();if(/\/map$/.test(location.hash))route()};sysDark.onchange=()=>mode();mode();
-  addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){e.preventDefault();location.hash="#/search"}});document.querySelectorAll("#mode button").forEach(b=>b.onclick=()=>{mode(b.value);if(location.hash==="#/"||!location.hash)route();else location.hash="#/"});await route()}catch(e){main.textContent="網站資料載入失敗，請重新整理。"}})();
+(async()=>{try{IX=await get("data/index.json",1);BASE=IX.subjects;$(".brand").textContent=IX.title;await loadPacks();try{QT=await get("data/quotes.json",1)}catch{}const acc=$("#acc"),lab=()=>{acc.textContent=!Cloud.user?"登入":{busy:"同步中",err:"同步失敗",ok:"已同步"}[Cloud.state]||"帳號"};try{Cloud.init(await get("data/cloud.json",1),lab)}catch{}acc.hidden=!Cloud.ready;lab();window.IXok=1;Cloud.sync(S,m=>{S={...S,...m};save();route()}).catch(()=>{});$("#mbtn").onclick=music;$("#mbtn").replaceChildren(ICON("music"));$("#sbtn").prepend(ICON("search"));$("#sbtn").onclick=()=>Find.open();$("#sbtn").onpointerenter=()=>Find.build().catch(()=>{});$("#theme").onclick=()=>{S.theme=dark()?"light":"dark";save();mode();if(/\/map$/.test(location.hash))route()};sysDark.onchange=()=>mode();mode();
+  addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"||e.key==="/"&&!e.target.matches("input,textarea,select")&&!document.querySelector("dialog[open]")){e.preventDefault();Find.open()}});document.querySelectorAll("#mode button").forEach(b=>b.onclick=()=>{mode(b.value);if(location.hash==="#/"||!location.hash)route();else location.hash="#/"});await route()}catch(e){main.textContent="網站資料載入失敗，請重新整理。"}})();
